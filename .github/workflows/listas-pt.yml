@@ -1,0 +1,169 @@
+name: codigos
+
+on:
+  schedule:
+    - cron: "41 5,17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: codigos
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: plt dependencias
+        run: pip install pillow numpy rapidocr-onnxruntime
+      - name: logos
+        run: python3 automation/extrair_logos.py
+      - name: sl estado
+        run: |
+          if [ ! -f estado-sl.json ] && [ -f estado-st.json ]; then cp estado-st.json estado-sl.json; fi
+          for par in "automation/grelhas-proprias-st.json automation/grelhas-proprias-sl.json" "automation/provado-pt-st.json automation/provado-pt-sl.json" "automation/excluido-st.json automation/excluido-sl.json"; do set -- $par; if [ ! -f "$2" ] && [ -f "$1" ]; then mv "$1" "$2"; elif [ -f "$1" ]; then rm -f "$1"; fi; done
+      - name: rk lugo
+        run: python3 automation/gerar_listas_pt.py
+      - name: sm
+        run: python3 automation/gerar_sm_epg.py
+      - name: plt
+        run: python3 automation/gerar_plt_epg.py
+      - name: plt logos
+        run: python3 automation/gerar_plt_logos.py
+      - name: ro
+        run: python3 automation/gerar_ro_epg.py
+      - name: rk sm ro lugo sl
+        run: python3 automation/gerar_listas_servicos.py
+      - name: mpt
+        run: python3 automation/gerar_mpt.py
+      - name: sm recusas
+        run: |
+          python3 - << 'PY'
+          import json
+          e = json.load(open("estado-sm.json", encoding="utf-8"))
+          for r in e.get("recusados_detalhe", []):
+              print(r["nome"], "|", (r.get("erro") or "")[:200])
+          PY
+      - name: verificar codigos
+        run: |
+          python3 - << 'PY'
+          import json, gzip, re, xml.etree.ElementTree as ET
+          r = json.load(open("last-run.json", encoding="utf-8"))
+          for servico, ficheiro in [("rk", "rk-epg.xml.gz"), ("lugo", "lugo-epg.xml.gz")]:
+              root = ET.fromstring(gzip.decompress(open(ficheiro, "rb").read()))
+              canais = len(root.findall("channel"))
+              assert canais >= 20, (servico, canais)
+              print(servico, "canais no guia:", canais)
+          for lista, minimo in [("canais-rk", 50), ("canais-sm", 100), ("canais-ro", 100), ("canais-lugo", 50), ("canais-sl", 50), ("canais-dt", 200), ("canais-mpt", 250)]:
+              txt = open(lista, encoding="utf-8", errors="ignore").read()
+              n = txt.count("#EXTINF")
+              assert n >= minimo, (lista, n)
+              assert "jmp2.uk/stvp" not in txt, lista
+              print(lista, ":", n, "canais")
+          es = json.load(open("estado-sm-guia.json", encoding="utf-8"))
+          root = ET.fromstring(gzip.decompress(open("sm-epg.xml.gz", "rb").read()))
+          tags = [el.tag for el in root]
+          canais_s = tags.count("channel")
+          primeiro_prog = tags.index("programme") if "programme" in tags else len(tags)
+          registo_sm_42 = json.load(open("automation/streams-sm-pt.json", encoding="utf-8"))
+          assert primeiro_prog == canais_s, (primeiro_prog, canais_s)
+          entradas_cor = [c for c in root.findall("channel") if (c.get("id") or "").endswith(".cor")]
+          assert len(entradas_cor) * 2 == canais_s, (len(entradas_cor), canais_s)
+          assert all((c.findtext("display-name") or "").endswith(" (Color)") for c in entradas_cor)
+          ids_pt = set(registo_sm_42["canais"])
+          assert all(c.find("icon") is not None for c in root.findall("channel") if (c.get("id") or "").removesuffix(".cor") in ids_pt)
+          print("sm sem icon:", sum(1 for c in root.findall("channel") if c.find("icon") is None))
+          print("sm:", canais_s, "canais,", tags.count("programme"), "programas, estado:", es["estado"])
+          from datetime import datetime, timezone
+          registo_sm = json.load(open("automation/streams-sm-pt.json", encoding="utf-8"))
+          ids_guia = {c.get("id") for c in root.findall("channel")}
+          agora = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
+          futuros = {}
+          for p in root.findall("programme"):
+              if (p.get("stop") or "")[:14] > agora:
+                  futuros[p.get("channel")] = futuros.get(p.get("channel"), 0) + 1
+          for tid, dados in registo_sm["canais"].items():
+              assert tid in ids_guia, ("pt sem canal no guia", tid)
+              if dados.get("fonte_epg"):
+                  assert futuros.get(tid, 0) > 0, ("pt sem programas futuros", tid)
+          txt_sm = open("canais-sm", encoding="utf-8").read()
+          ids_sm = re.findall(r'tvg-id="([^"]+)"', txt_sm)
+          assert ids_sm[:len(registo_sm["canais"])] and set(ids_sm[:len(registo_sm["canais"])]) == set(registo_sm["canais"]), "portugal primeiro na sm"
+          assert len(ids_sm) > len(registo_sm["canais"]), len(ids_sm)
+          assert canais_s == 2 * len(ids_sm), (canais_s, len(ids_sm))
+          assert not any("[" in l or "{{" in l for l in txt_sm.splitlines() if l.startswith("http")), "campos por preencher na sm"
+          print("sm portugal primeiro:", len(registo_sm["canais"]), "portugal,", len(ids_sm) - len(registo_sm["canais"]), "brasil,", es.get("pt", {}).get("programas"), "programas pt,", es.get("br", {}).get("programas"), "programas br")
+          ep = json.load(open("estado-plt.json", encoding="utf-8"))
+          root = ET.fromstring(gzip.decompress(open("plt-epg.xml.gz", "rb").read()))
+          tags = [el.tag for el in root]
+          canais_p = tags.count("channel")
+          primeiro_prog = tags.index("programme") if "programme" in tags else len(tags)
+          assert canais_p >= 2000, canais_p
+          assert primeiro_prog == canais_p, (primeiro_prog, canais_p)
+          print("plt:", canais_p, "canais,", tags.count("programme"), "programas, estado:", ep["estado"])
+          er = json.load(open("estado-ro-guia.json", encoding="utf-8"))
+          root = ET.fromstring(gzip.decompress(open("ro-epg.xml.gz", "rb").read()))
+          tags = [el.tag for el in root]
+          canais_r = tags.count("channel")
+          primeiro_prog = tags.index("programme") if "programme" in tags else len(tags)
+          assert canais_r >= 200, canais_r
+          assert primeiro_prog == canais_r, (primeiro_prog, canais_r)
+          print("ro:", canais_r, "canais,", tags.count("programme"), "programas, estado:", er["estado"])
+          for lista, guia in [("canais-rk","rk-epg.xml.gz"),("canais-sm","sm-epg.xml.gz"),("canais-ro","ro-epg.xml.gz"),("canais-lugo","lugo-epg.xml.gz"),("canais-sl","sl-epg.xml.gz"),("canais-mpt","mpt-epg.xml.gz")]:
+              cab = open(lista, encoding="utf-8").readline()
+              assert cab.count(guia) == 2, (lista, cab)
+              print(lista, "cabecalho so", guia)
+          import re
+          for lista, guia, permitir_cor in [("canais-rk","rk-epg.xml.gz",True),("canais-sm","sm-epg.xml.gz",True),("canais-ro","ro-epg.xml.gz",True),("canais-lugo","lugo-epg.xml.gz",True),("canais-sl","sl-epg.xml.gz",True),("canais-mpt","mpt-epg.xml.gz",True)]:
+              ids_lista = set(re.findall(r'tvg-id="([^"]+)"', open(lista, encoding="utf-8").read()))
+              raiz = ET.fromstring(gzip.decompress(open(guia, "rb").read()))
+              ids_guia = [c.get("id") for c in raiz.findall("channel")]
+              base_guia = {i[:-4] if permitir_cor and i.endswith(".cor") else i for i in ids_guia}
+              assert base_guia == ids_lista, (lista, guia, sorted(base_guia - ids_lista)[:10], sorted(ids_lista - base_guia)[:10])
+              assert len(ids_guia) == len(set(ids_guia)), (guia, "identificadores repetidos")
+              assert all((p.get("channel") in set(ids_guia)) for p in raiz.findall("programme")), (guia, "programa orfao")
+              print(guia, "so canais de", lista, len(ids_guia), "entradas")
+              if lista == "canais-lugo":
+                  nomes_lista = re.findall(r"#EXTINF[^\n]*,([^\n]+)", open(lista, encoding="utf-8").read())
+                  assert nomes_lista and not any(re.match(r"^\d+\s+", n) for n in nomes_lista), nomes_lista[:5]
+                  nomes_guia = [d.text or "" for c in raiz.findall("channel") for d in c.findall("display-name")]
+                  assert nomes_guia and not any(re.match(r"^\d+\s+", n) for n in nomes_guia), nomes_guia[:5]
+                  print(lista, "nomes sem numero inicial", len(nomes_lista), "lista", len(nomes_guia), "guia")
+          em = json.load(open("estado-mpt.json", encoding="utf-8"))
+          raiz = ET.fromstring(gzip.decompress(open("mpt-epg.xml.gz", "rb").read()))
+          assert em["guia_entradas"] == 2 * em["canais"]
+          assert len(raiz.findall("channel")) == em["guia_entradas"]
+          assert sum(1 for c in raiz.findall("channel") if (c.get("id") or "").endswith(".cor")) == em["canais"]
+          print("mpt:", em["canais"], "canais,", em["guia_entradas"], "entradas,", em["programas"], "programas")
+          el = json.load(open("estado-plt-logos.json", encoding="utf-8"))
+          print("plt logotipos:", el["contagem"], "icon no guia:", el["icon_tratados_no_guia"])
+          assert el["contagem"]["falhados"] == 0, el["falhados"][:5]
+          PY
+      - name: publicar codigos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          BASE=$(git rev-parse HEAD)
+          git fetch origin main
+          REMOTO=$(git rev-parse origin/main)
+          if [ "$BASE" != "$REMOTO" ]; then
+            echo "codigos: base alterada"
+            exit 1
+          fi
+          rm -f lg-pt-epg.xml.gz estado-pluto.json pluto-epg.xml.gz rakuten-pt-epg.xml.gz estado-roku.json roku-epg.xml.gz estado-samsung.json samsung-epg.xml.gz soul-epg.xml.gz distro-epg.xml.gz canais-dt dt-epg.xml.gz estado-dt.json automation/prova-pt-dt.json canais-st estado-st.json automation/gerar_pluto_epg.py automation/gerar_roku_epg.py automation/gerar_samsung_epg.py
+          for antigo in lg-pt-epg.xml.gz estado-pluto.json pluto-epg.xml.gz rakuten-pt-epg.xml.gz estado-roku.json roku-epg.xml.gz estado-samsung.json samsung-epg.xml.gz soul-epg.xml.gz distro-epg.xml.gz canais-dt dt-epg.xml.gz estado-dt.json automation/prova-pt-dt.json canais-st estado-st.json automation/gerar_pluto_epg.py automation/gerar_roku_epg.py automation/gerar_samsung_epg.py; do
+            if [ -e "$antigo" ]; then echo "codigos: antigo presente $antigo"; exit 1; fi
+          done
+          git checkout --orphan publicacao
+          git add -A
+          git commit -m "codigos"
+          git push --force origin publicacao:main

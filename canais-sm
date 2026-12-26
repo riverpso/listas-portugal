@@ -1,0 +1,348 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/riverpso/listas-portugal/main/sm-epg.xml.gz" x-tvg-url="https://raw.githubusercontent.com/riverpso/listas-portugal/main/sm-epg.xml.gz"
+#EXTINF:-1 tvg-id="euronews-live-por" tvg-chno="4004" tvg-name="Euronews LIVE" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/afd1ed10-22b0-42b9-928b-a6621c4d1ea6.png" group-title="Notícias",Euronews LIVE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://euronews-live-por-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6572-restreaming/bitok/eyJzdGlkIjoiYjUyNzljZjMtNzE2MC00NjJjLWExNjQtZTg3MzdhZTE1YzljIiwibWt0IjoicHQiLCJjaCI6NjU3MiwicHRmIjo1fQ%3D%3D/live/eds/euronews-pt/26035/euronews-pt.m3u8
+#EXTINF:-1 tvg-id="young-hollywood" tvg-chno="4219" tvg-name="Young Hollywood" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos/sm-young-hollywood-branco.png" group-title="Entretenimento",Young Hollywood
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="wedotv-pele-salvagem" tvg-chno="4270" tvg-name="Piel Salvaje" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/51f08761-d5d1-4afa-9255-768279bfe5f8.png" group-title="Documentários",Piel Salvaje
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg00735-amg00735c49-rakuten-pt-8599.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamorpielsalvajepor-rakutenpt/playlist.m3u8
+#EXTINF:-1 tvg-id="documentaries-rakuten-tv" tvg-chno="4434" tvg-name="Documentários" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/59852d7d-c8fc-4967-962d-febe2e6897e2.png" group-title="Documentários",Documentários
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://documentaries-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6222-playout/master.m3u8
+#EXTINF:-1 tvg-id="travelxp-pt" tvg-chno="4524" tvg-name="Travelxp" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/b5eb4388-b705-425d-90f9-2e05491e1df2.png" group-title="Lifestyle",Travelxp
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://b3cc72d0160f4e168712e880c78c4dcc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pt_TravelXP/playlist.m3u8
+#EXTINF:-1 tvg-id="africanews-eng" tvg-chno="4563" tvg-name="Africanews" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/8e7c8df9-a7ff-4ed9-a8c1-760f8064ac0a.png" group-title="Notícias",Africanews
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://africanews-eng-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6576-restreaming/bitok/eyJzdGlkIjoiMzIzNTRmNWItYTlkZS00ZmY3LTlhZmYtNTBmMmUyZWVhMjM3IiwibWt0IjoicHQiLCJjaCI6NjU4MywicHRmIjo1fQ%3D%3D/live/eds/africanews-en/26036/africanews-en.m3u8
+#EXTINF:-1 tvg-id="bloomberg-tv-plus" tvg-chno="4572" tvg-name="Bloomberg TV+" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/eda4d06b-6685-44ea-887d-985839dd1463.png" group-title="Notícias",Bloomberg TV+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://86ebec83.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ1RWUGx1c19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="the-reuters-60" tvg-chno="4575" tvg-name="Reuters" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/6f3cdcb7-ad53-489a-b2f2-7e234189f90a.png" group-title="Notícias",Reuters
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="bloomberg-originals-new" tvg-chno="4590" tvg-name="Bloomberg Originals" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/8da643c7-9c7c-4a73-84b1-96824c200c6e.png" group-title="Notícias",Bloomberg Originals
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://e96a7526.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ09yaWdpbmFsc19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="tennis-plus" tvg-chno="4608" tvg-name="Tennis TV" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/24966fb1-d4f0-4d97-90a3-f7d50684feb0.png" group-title="Desporto",Tennis TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0165/playlist.m3u8
+#EXTINF:-1 tvg-id="red-bull-tv-eu-new" tvg-chno="4609" tvg-name="Red Bull TV" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/aa0ecafe-837f-4350-9de0-02cf0576182d.png" group-title="Desporto",Red Bull TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://5dd0aa61d6924de0a2558657f5beaef7.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-641-WORBEUENFAST-RAKUTEN_EU/641/rakuten/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="top-barca-eng" tvg-chno="4639" tvg-name="Barça 24H" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/d7e84c82-f43c-4de0-8d25-6d276f88ac8e.png" group-title="Desporto",Barça 24H
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="inter-24-7-eng" tvg-chno="4643" tvg-name="INTER 24/7" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/9863bd8c-3eec-475f-a4de-ff079eb1f771.png" group-title="Desporto",INTER 24/7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg27604-amg27604c1-amgplt0165.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0165/playlist.m3u8
+#EXTINF:-1 tvg-id="racer-international" tvg-chno="4660" tvg-name="MAVTV Motorsports Network" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/72a78bf8-e524-4c3b-aa8a-0cb53f10b1cd.png" group-title="Desporto",MAVTV Motorsports Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-id="metal-rocks" tvg-chno="4745" tvg-name="Metal.Rocks" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/a54c2bde-fc93-426c-a78b-6ad08a2affc6.png" group-title="Música e ambiente",Metal.Rocks
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg00771-amg00771c5-rakuten-gb-9713.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00771-kochfilmsfast-metalrocks-rakutengb/playlist.m3u8
+#EXTINF:-1 tvg-id="qwest-tv" tvg-chno="4754" tvg-name="Qwest TV" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/e416d800-d9aa-438f-a527-04dcaba97ec0.png" group-title="Música e ambiente",Qwest TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://qwest-jazz-rakuten-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="brat-tv" tvg-chno="4816" tvg-name="Brat TV" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos/sm-brat-tv.png" group-title="Entretenimento",Brat TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://brat-rakuten-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="barbie-friends-rakuten-tv" tvg-chno="4818" tvg-name="Barbie & Friends" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/30ea1160-54da-49ad-b690-bbe1d93976b4.png" group-title="Infantil",Barbie & Friends
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://barbie-friends-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7636-playout/master.m3u8
+#EXTINF:-1 tvg-id="pingu-rakuten-tv" tvg-chno="4820" tvg-name="Pingu" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/e06b8708-3564-42dc-ac57-985bb3c42a45.png" group-title="Infantil",Pingu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://pingu-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7632-playout/master.m3u8
+#EXTINF:-1 tvg-id="family-rakuten-tv" tvg-chno="4842" tvg-name="Em Família" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/476faeb2-0128-4709-8a60-67c1b253a55e.png" group-title="Séries de TV",Em Família
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://family-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6213-playout/master.m3u8
+#EXTINF:-1 tvg-id="top-movies-rakuten-tv" tvg-chno="4998" tvg-name="Top Movies" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/b92a85cc-d53a-4ccd-af24-b985ce3db702.png" group-title="Filmes",Top Movies
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://top-movies-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6741-playout/master.m3u8
+#EXTINF:-1 tvg-id="smbr-sbt-news" tvg-chno="6001" tvg-name="SBT News" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/sbt-news.png" group-title="Notícias",SBT News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/QRST/Amagi/SBT/SBTNews_BR/SBTNews.m3u8
+#EXTINF:-1 tvg-id="smbr-jovem-pan-news" tvg-chno="6002" tvg-name="Jovem Pan News" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/jovem-pan-news.png" group-title="Notícias",Jovem Pan News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Jovem_Pan/Jovem_Pan_News_BR/Jovem_Pan_News.m3u8
+#EXTINF:-1 tvg-id="smbr-cnn-brasil" tvg-chno="6003" tvg-name="CNN Brasil" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/cnn-brasil.png" group-title="Notícias",CNN Brasil
+https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8
+#EXTINF:-1 tvg-id="smbr-bandnews-fm" tvg-chno="6004" tvg-name="BandNews FM" tvg-logo="" group-title="Notícias",BandNews FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://pb-qdlphgd0nvd7v.akamaized.net/BandnewsFM.m3u8
+#EXTINF:-1 tvg-id="smbr-metropoles-via-lg" tvg-chno="6005" tvg-name="Metropoles (Via LG)" tvg-logo="" group-title="Notícias",Metropoles (Via LG)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg30834-amg30834c1-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg30834-amg30834c1-amgplt0026/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-oeste-tv" tvg-chno="6006" tvg-name="Oeste TV" tvg-logo="" group-title="Notícias",Oeste TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cc-ugbqi59nx461h.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-tvt-news" tvg-chno="6007" tvg-name="TVT News" tvg-logo="" group-title="Notícias",TVT News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://pb-k6qlbl6pc1xqh.akamaized.net/TVTNews.m3u8
+#EXTINF:-1 tvg-id="smbr-veja-mais" tvg-chno="6009" tvg-name="Veja Mais" tvg-logo="" group-title="Notícias",Veja Mais
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja_h265.m3u8
+#EXTINF:-1 tvg-id="smbr-canal-uol" tvg-chno="6010" tvg-name="Canal UOL" tvg-logo="" group-title="Notícias",Canal UOL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
+#EXTINF:-1 tvg-id="smbr-nbc-news-now" tvg-chno="6012" tvg-name="NBC News Now" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/nbc-news-now.png" group-title="Notícias",NBC News Now
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://d1si3n1st4nkgb.cloudfront.net/10000/88876010/hls/master.m3u8?ads.xumo_channelId=88876010
+#EXTINF:-1 tvg-id="smbr-breaking-news-by-leadstory" tvg-chno="6013" tvg-name="Breaking News By Leadstory" tvg-logo="" group-title="Notícias",Breaking News By Leadstory
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/LeadStory/Breaking_News_BR/Breaking_News.m3u8
+#EXTINF:-1 tvg-id="smbr-tv-aparecida" tvg-chno="6014" tvg-name="TV Aparecida" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/tv-aparecida.png" group-title="Entretenimento",TV Aparecida
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/TV_Aparecida/TV_Aparecida_BR/TV_Aparecida.m3u8
+#EXTINF:-1 tvg-id="smbr-redevida" tvg-chno="6015" tvg-name="Redevida" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/redevida.png" group-title="Entretenimento",Redevida
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/QRST/Amagi/Redevida/Redevida_BR/Redevida.m3u8
+#EXTINF:-1 tvg-id="smbr-canal-rural" tvg-chno="6016" tvg-name="Canal Rural" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/canal-rural.png" group-title="Lifestyle",Canal Rural
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg26188-amg26188c2-amgplt0005.playout.now3.amagi.tv/playlist/amg26188-amg26188c2-amgplt0005/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-br-in-tv" tvg-chno="6017" tvg-name="BR IN TV" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/br-in-tv.png" group-title="Entretenimento",BR IN TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg26188-amg26188c1-amgplt0026.playout.now3.amagi.tv/playlist/amg26188-amg26188c1-amgplt0026/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-cultne-tv" tvg-chno="6019" tvg-name="Cultne.tv" tvg-logo="" group-title="Documentários",Cultne.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cc-wn1j3f2wnu5lr.akamaized.net/manifest.m3u8
+#EXTINF:-1 tvg-id="smbr-reis" tvg-chno="6020" tvg-name="Reis" tvg-logo="" group-title="Novelas",Reis
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Samsung/Os_Dez_Mandamentos_BR/Os_Dez_Mandamentos.m3u8
+#EXTINF:-1 tvg-id="smbr-malhacao-fast" tvg-chno="6021" tvg-name="Malhação Fast" tvg-logo="" group-title="Novelas",Malhação Fast
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/Malhacao_Fast_BR/Malhacao_Fast.m3u8
+#EXTINF:-1 tvg-id="smbr-amor-de-aluguel-by-noverama" tvg-chno="6022" tvg-name="Amor de Aluguel by Noverama" tvg-logo="" group-title="Novelas",Amor de Aluguel by Noverama
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://pb-fl34n9hbwzj2v.akamaized.net/AmorDeAluguel.m3u8
+#EXTINF:-1 tvg-id="smbr-pluto-tv-masterchef" tvg-chno="6024" tvg-name="Pluto TV MasterChef" tvg-logo="" group-title="Reality e concursos",Pluto TV MasterChef
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/Banijay_Rights/Masterchef_Brasil_BR/Masterchef_Brasil.m3u8
+#EXTINF:-1 tvg-id="smbr-topa-ou-nao-topa-eua" tvg-chno="6025" tvg-name="Topa ou Não Topa EUA" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/topa-ou-nao-topa-eua.png" group-title="Reality e concursos",Topa ou Não Topa EUA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Banijay/DealOrNoDeal_BR/DealOrNoDeal.m3u8
+#EXTINF:-1 tvg-id="smbr-negocio-fechado" tvg-chno="6026" tvg-name="Negocio Fechado" tvg-logo="" group-title="Reality e concursos",Negocio Fechado
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Banijay/HardcorePawn_BR/HardcorePawn.m3u8
+#EXTINF:-1 tvg-id="smbr-60-dias-infiltrados-na-prisao" tvg-chno="6027" tvg-name="60 Dias infiltrados na prisão" tvg-logo="" group-title="Reality e concursos",60 Dias infiltrados na prisão
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://pb-rgoucsi31222d.akamaized.net/60DaysIn.m3u8
+#EXTINF:-1 tvg-id="smbr-pequenas-grandes-mulheres-la" tvg-chno="6028" tvg-name="Pequenas Grandes Mulheres LA" tvg-logo="" group-title="Reality e concursos",Pequenas Grandes Mulheres LA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://pb-ht1r2nvqla54n.akamaized.net/LittleWomenLA.m3u8
+#EXTINF:-1 tvg-id="smbr-receitas-fast" tvg-chno="6029" tvg-name="Receitas Fast" tvg-logo="" group-title="Culinária",Receitas Fast
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/Receitas_Fast_BR/Receitas_Fast.m3u8
+#EXTINF:-1 tvg-id="smbr-tastemade" tvg-chno="6031" tvg-name="Tastemade" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/tastemade.png" group-title="Culinária",Tastemade
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/IJKL/Amagi/Tastemade/Tastemade_BR/Tastemade.m3u8
+#EXTINF:-1 tvg-id="smbr-tastemade-casa" tvg-chno="6032" tvg-name="Tastemade Casa" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/tastemade-casa.png" group-title="Culinária",Tastemade Casa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Tastemade/TastemadeHome_BR/TastemadeHome.m3u8
+#EXTINF:-1 tvg-id="smbr-homeful" tvg-chno="6033" tvg-name="Homeful" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/homeful.png" group-title="Lifestyle",Homeful
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992530&ads.xumo_streamId=99992530
+#EXTINF:-1 tvg-id="smbr-tastemade-viagem" tvg-chno="6034" tvg-name="Tastemade Viagem" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/tastemade-viagem.png" group-title="Culinária",Tastemade Viagem
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Tastemade/TastemadeTravel_BR/TastemadeTravel.m3u8
+#EXTINF:-1 tvg-id="smbr-demand-africa" tvg-chno="6036" tvg-name="Demand Africa" tvg-logo="" group-title="Documentários",Demand Africa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/samsungbr-demand-africa-por-samsungbrazil/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-salon-line" tvg-chno="6037" tvg-name="Salon Line" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/salon-line.png" group-title="Lifestyle",Salon Line
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/SalonLine/SalonLine_BR/SalonLine.m3u8
+#EXTINF:-1 tvg-id="smbr-zenlife-by-stingray" tvg-chno="6038" tvg-name="Zenlife by Stingray" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/zenlife-by-stingray.png" group-title="Natureza e animais",Zenlife by Stingray
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungbr/master.m3u8
+#EXTINF:-1 tvg-id="smbr-luxe-fireplace-vibes" tvg-chno="6039" tvg-name="Luxe Fireplace Vibes" tvg-logo="" group-title="Natureza e animais",Luxe Fireplace Vibes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cc-6cs96sqhen1kk.akamaized.net/mt/samsungtv/973/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-stingray-naturescape" tvg-chno="6041" tvg-name="Stingray Naturescape" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/stingray-naturescape.png" group-title="Natureza e animais",Stingray Naturescape
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://lotus.stingray.com/manifest/naturescape-a003s-montreal/samsungbr/master.m3u8
+#EXTINF:-1 tvg-id="smbr-love-nature" tvg-chno="6042" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/love-nature.png" group-title="Natureza e animais",Love Nature
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://d1si3n1st4nkgb.cloudfront.net/10000/88876007/hls/master.m3u8?ads.xumo_channelId=88876007
+#EXTINF:-1 tvg-id="smbr-wild-earth" tvg-chno="6043" tvg-name="Wild Earth" tvg-logo="" group-title="Natureza e animais",Wild Earth
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cc-0573ljsgymaix.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-weather-spy" tvg-chno="6044" tvg-name="Weather Spy" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/weather-spy.png" group-title="Natureza e animais",Weather Spy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://jukin-weatherspy-2-br.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-3-palavrinhas" tvg-chno="6045" tvg-name="3 Palavrinhas" tvg-logo="" group-title="Infantil",3 Palavrinhas
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6207
+#EXTINF:-1 tvg-id="smbr-toon-goggles" tvg-chno="6047" tvg-name="Toon Goggles" tvg-logo="" group-title="Infantil",Toon Goggles
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://tg-tg-br-samsung.otteravision.com/tg/tg_br_h265/tg_br_h265.m3u8
+#EXTINF:-1 tvg-id="smbr-pluto-tv-moraguinhos" tvg-chno="6048" tvg-name="Pluto TV Moraguinhos" tvg-logo="" group-title="Entretenimento",Pluto TV Moraguinhos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://jmp2.uk/plu-63eba189c111bc0008ff59c5.m3u8
+#EXTINF:-1 tvg-id="smbr-nickelodeon-bob-esponja-calca-quadrada" tvg-chno="6049" tvg-name="Nickelodeon Bob Esponja Calça Quadrada" tvg-logo="" group-title="Infantil",Nickelodeon Bob Esponja Calça Quadrada
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
+#EXTINF:-1 tvg-id="smbr-sonic" tvg-chno="6050" tvg-name="Sonic" tvg-logo="" group-title="Infantil",Sonic
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://d1si3n1st4nkgb.cloudfront.net/10000/88876021/hls/master.m3u8?ads.xumo_channelId=88876021
+#EXTINF:-1 tvg-id="smbr-d-p-a-fast" tvg-chno="6051" tvg-name="D.P.A Fast" tvg-logo="" group-title="Infantil",D.P.A Fast
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/DPA_Fast_BR/DPA_Fast.m3u8
+#EXTINF:-1 tvg-id="smbr-nick-classico" tvg-chno="6052" tvg-name="Nick Clássico" tvg-logo="" group-title="Infantil",Nick Clássico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8
+#EXTINF:-1 tvg-id="smbr-nick-junior-club" tvg-chno="6053" tvg-name="Nick Junior Club" tvg-logo="" group-title="Infantil",Nick Junior Club
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
+#EXTINF:-1 tvg-id="smbr-pokemon" tvg-chno="6054" tvg-name="Pokemon" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/pokemon.png" group-title="Anime",Pokemon
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://jmp2.uk/plu-687007a8ee4155e89a8f6d67.m3u8
+#EXTINF:-1 tvg-id="smbr-boruto-next-generation" tvg-chno="6055" tvg-name="Boruto Next Generation" tvg-logo="" group-title="Anime",Boruto Next Generation
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://jmp2.uk/plu-656f389c3944b60008e5bdab.m3u8
+#EXTINF:-1 tvg-id="smbr-sato" tvg-chno="6056" tvg-name="Sato +" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/sato.png" group-title="Séries de TV",Sato +
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://sto-sat-samsung.otteravision.com/sto/sat/sat.m3u8
+#EXTINF:-1 tvg-id="smbr-ubisoft-tv" tvg-chno="6057" tvg-name="Ubisoft TV" tvg-logo="" group-title="Entretenimento",Ubisoft TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://ubl-ut-samsung.otteravision.com/ubl/ut/ut.m3u8
+#EXTINF:-1 tvg-id="smbr-canal-l-ke" tvg-chno="6058" tvg-name="Canal L!ke" tvg-logo="" group-title="Entretenimento",Canal L!ke
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cnl-cl-samsung.otteravision.com/cnl/cl_h265/cl_h265.m3u8
+#EXTINF:-1 tvg-id="smbr-diatv" tvg-chno="6059" tvg-name="DiaTV" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/diatv.png" group-title="Entretenimento",DiaTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/DiaEstudio/Dia_TV_BR/Dia_TV.m3u8
+#EXTINF:-1 tvg-id="smbr-caras-tv" tvg-chno="6060" tvg-name="Caras TV" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/caras-tv.png" group-title="Entretenimento",Caras TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/IJKL/Amagi/Caras/CarasTV_BR/CarasTV.m3u8
+#EXTINF:-1 tvg-id="smbr-flow-tv" tvg-chno="6062" tvg-name="Flow TV" tvg-logo="" group-title="Entretenimento",Flow TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cc-l2unazbogzufr.akamaized.net/gpf/tvfl/tvfl_h265.m3u8
+#EXTINF:-1 tvg-id="smbr-ge-tv" tvg-chno="6063" tvg-name="GE TV" tvg-logo="" group-title="Desporto",GE TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
+#EXTINF:-1 tvg-id="smbr-canal-goat" tvg-chno="6067" tvg-name="Canal Goat" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/canal-goat.png" group-title="Desporto",Canal Goat
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cng-cngt-samsungtvplus-br.otteravision.com/cng/cngt/cngt.m3u8
+#EXTINF:-1 tvg-id="smbr-fifa-plus" tvg-chno="6069" tvg-name="Fifa Plus" tvg-logo="" group-title="Desporto",Fifa Plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://e834459f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1icl9GSUZBUGx1c1BvcnR1Z3Vlc2VfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-xsports" tvg-chno="6070" tvg-name="Xsports" tvg-logo="" group-title="Desporto",Xsports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://pb-r54iiecsw1gj5.akamaized.net/XSports.m3u8
+#EXTINF:-1 tvg-id="smbr-top-barca" tvg-chno="6071" tvg-name="Top Barca" tvg-logo="" group-title="Desporto",Top Barca
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://jmp2.uk/plu-6888ee858f4a4aa11feb9430.m3u8
+#EXTINF:-1 tvg-id="smbr-woohoo-surf" tvg-chno="6073" tvg-name="Woohoo Surf" tvg-logo="" group-title="Desporto",Woohoo Surf
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/1edb59fc36da4004ba4452a3e00993b2/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-fuel-tv" tvg-chno="6074" tvg-name="Fuel TV" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/fuel-tv.png" group-title="Desporto",Fuel TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvbr-samsungbr/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-ufc" tvg-chno="6075" tvg-name="UFC" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/ufc.png" group-title="Desporto",UFC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://pb-drwvokx73qpxg.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-racer-brasil" tvg-chno="6080" tvg-name="Racer Brasil" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/racer-brasil.png" group-title="Desporto",Racer Brasil
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/7N_Sports/MAVTV_Brasil_BR/MAVTV_Brasil.m3u8
+#EXTINF:-1 tvg-id="smbr-people-are-awesome" tvg-chno="6081" tvg-name="People Are Awesome" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/people-are-awesome.png" group-title="Entretenimento",People Are Awesome
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://jukin-peopleareawesome-2-br.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-world-poker-tour-em-portuguese" tvg-chno="6082" tvg-name="World Poker Tour em Portuguese" tvg-logo="" group-title="Desporto",World Poker Tour em Portuguese
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/WPT/World_Poker_Tour_BR/World_Poker_Tour.m3u8
+#EXTINF:-1 tvg-id="smbr-world-poker-tour-portuguese" tvg-chno="6083" tvg-name="World Poker Tour Portuguese" tvg-logo="" group-title="Desporto",World Poker Tour Portuguese
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/466.m3u8
+#EXTINF:-1 tvg-id="smbr-qello-concerts-by-stingray" tvg-chno="6084" tvg-name="Qello Concerts by Stingray" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/qello-concerts-by-stingray.png" group-title="Música e ambiente",Qello Concerts by Stingray
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplusbr/master.m3u8
+#EXTINF:-1 tvg-id="smbr-trace-brasil" tvg-chno="6085" tvg-name="Trace Brasil" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/trace-brasil.png" group-title="Música e ambiente",Trace Brasil
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Trace/Trace_Brasil_BR/Trace_Brasil.m3u8
+#EXTINF:-1 tvg-id="smbr-stingray-classica" tvg-chno="6086" tvg-name="Stingray Classica" tvg-logo="" group-title="Música e ambiente",Stingray Classica
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsung-br/master.m3u8
+#EXTINF:-1 tvg-id="smbr-porta-tv" tvg-chno="6087" tvg-name="Porta TV" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/porta-tv.png" group-title="Entretenimento",Porta TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg00740-sofa-amg00740c22-lg-br-9875.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-portatv-lgbr/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-mr-bean-live-action" tvg-chno="6088" tvg-name="Mr Bean Live Action" tvg-logo="" group-title="Infantil",Mr Bean Live Action
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Banijay/MrBeanLiveAction_BR/MrBeanLiveAction.m3u8
+#EXTINF:-1 tvg-id="smbr-mr-bean-animated" tvg-chno="6089" tvg-name="Mr Bean Animated" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/mr-bean-animated.png" group-title="Infantil",Mr Bean Animated
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/Banijay/Mr_Bean_BR/Mr_Bean.m3u8
+#EXTINF:-1 tvg-id="smbr-just-for-laughs-gags" tvg-chno="6090" tvg-name="Just for Laughs Gags" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/just-for-laughs-gags.png" group-title="Entretenimento",Just for Laughs Gags
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://distributionsjustepourrire-justforlaughsgags-1-br.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-manual-do-mundo" tvg-chno="6091" tvg-name="Manual Do Mundo" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/manual-do-mundo.png" group-title="Documentários",Manual Do Mundo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Offgrid/Manual_do_Mundo_BR/Manual_do_Mundo.m3u8
+#EXTINF:-1 tvg-id="smbr-mark-rober-tv" tvg-chno="6092" tvg-name="Mark Rober TV" tvg-logo="" group-title="Documentários",Mark Rober TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://pb-slu3sr0tscoho.akamaized.net/MarkRoberTV.m3u8
+#EXTINF:-1 tvg-id="smbr-ideias-incriveis" tvg-chno="6093" tvg-name="Ideias Incríveis" tvg-logo="" group-title="Documentários",Ideias Incríveis
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/The_Soul_Publishing/Ideias_Incriveis_BR/Ideias_Incriveis.m3u8
+#EXTINF:-1 tvg-id="smbr-canal-do-artesanato" tvg-chno="6094" tvg-name="Canal do Artesanato" tvg-logo="" group-title="Lifestyle",Canal do Artesanato
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://ogc-cda.otteravision.com/ogc/cda/cda.m3u8
+#EXTINF:-1 tvg-id="smbr-royalworld-nobreza-e-dinastias" tvg-chno="6096" tvg-name="Royalworld Nobreza e Dinastias" tvg-logo="" group-title="Séries de TV",Royalworld Nobreza e Dinastias
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cc-4e6doav3fdfaw.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-heartland" tvg-chno="6097" tvg-name="Heartland" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/heartland.png" group-title="Séries de TV",Heartland
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg00353-amg00353c61-samsung-br-8766.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-the-chosen" tvg-chno="6098" tvg-name="The Chosen" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/the-chosen.png" group-title="Séries de TV",The Chosen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg00353-amg00353c84-samsung-br-11495.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-western-bound-em-portuges" tvg-chno="6099" tvg-name="Western Bound em Portugês" tvg-logo="" group-title="Filmes",Western Bound em Portugês
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16614
+#EXTINF:-1 tvg-id="smbr-rookie-blue" tvg-chno="6100" tvg-name="Rookie Blue" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/rookie-blue.png" group-title="Séries de TV",Rookie Blue
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg00353-amg00353c63-samsung-br-8947.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-sony-one-emocoes" tvg-chno="6101" tvg-name="Sony One - Emoções" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/sony-one-emocoes.png" group-title="Séries de TV",Sony One - Emoções
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-grjingo-filmes-de-faroeste" tvg-chno="6102" tvg-name="Grjingo Filmes de Faroeste" tvg-logo="" group-title="Filmes",Grjingo Filmes de Faroeste
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cc-4dvoxbmwicuqr.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-runtime-acao" tvg-chno="6103" tvg-name="Runtime Ação" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/runtime-acao.png" group-title="Filmes",Runtime Ação
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://run-rt-ra-samsung.otteravision.com/run/rt_ra_h265/rt_ra_h265.m3u8
+#EXTINF:-1 tvg-id="smbr-adrenalina-pura-tv" tvg-chno="6104" tvg-name="Adrenalina Pura TV" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/adrenalina-pura-tv.png" group-title="Filmes",Adrenalina Pura TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg00740-sofa-amg00740c7-tcl-us-7126.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-adrenalina-pura-tv-halloween" tvg-chno="6105" tvg-name="Adrenalina Pura TV Halloween" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/adrenalina-pura-tv-halloween.png" group-title="Filmes",Adrenalina Pura TV Halloween
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://amg00740-sofa-amg00740c15-tcl-us-8747.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-cindie-lite-portuguese" tvg-chno="6106" tvg-name="Cindie Lite Portuguese" tvg-logo="" group-title="Filmes",Cindie Lite Portuguese
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
+#EXTINF:-1 tvg-id="smbr-mytime-movie-network" tvg-chno="6107" tvg-name="MyTime Movie Network" tvg-logo="" group-title="Filmes",MyTime Movie Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00500-studiocitypictu-mytimemovie-samsungbr/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-film-plus-tv" tvg-chno="6108" tvg-name="Film Plus TV" tvg-logo="" group-title="Filmes",Film Plus TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://pb-7dac9juxe0240.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-spark-tv" tvg-chno="6109" tvg-name="Spark TV" tvg-logo="" group-title="Filmes",Spark TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://d25usgadhphvwi.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sr15nxkp06uk9/playlist.m3u8
+#EXTINF:-1 tvg-id="smbr-filmelier-esperanca" tvg-chno="6110" tvg-name="Filmelier Esperanca" tvg-logo="" group-title="Filmes",Filmelier Esperanca
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/SofaDigital/FilmelierEsperanca_BR/FilmelierEsperanca.m3u8
+#EXTINF:-1 tvg-id="smbr-vida-real" tvg-chno="6111" tvg-name="Vida Real" tvg-logo="" group-title="Filmes",Vida Real
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/SofaDigital/FilmelierVidaReal_BR/FilmelierVidaReal.m3u8
+#EXTINF:-1 tvg-id="smbr-filmelier-tv" tvg-chno="6112" tvg-name="Filmelier TV" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/filmelier-tv.png" group-title="Filmes",Filmelier TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/Sofa_Digital/Filmelier_TV_BR/Filmelier_TV.m3u8
+#EXTINF:-1 tvg-id="smbr-runtime-tv-e-filmes" tvg-chno="6113" tvg-name="Runtime TV e Filmes" tvg-logo="" group-title="Filmes",Runtime TV e Filmes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://d3vx6kwn4pkd9t.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fj2q06aizeppd-prod/run/rt_br/rt_br.m3u8
+#EXTINF:-1 tvg-id="smbr-moviesphere" tvg-chno="6115" tvg-name="Moviesphere" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-smbr/moviesphere.png" group-title="Filmes",Moviesphere
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/538.1 (KHTML, like Gecko) SamsungBrowser/4.0 TV Safari/538.1
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-moviespherebrazil-samsungbr/playlist.m3u8

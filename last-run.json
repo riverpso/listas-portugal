@@ -1,0 +1,1206 @@
+{
+ "gerado_em_utc": "2026-12-26T16:06:49.510589+00:00",
+ "servicos": {
+  "rakuten": {
+   "lista": "https://www.apsattv.com/rakuten_pt.m3u",
+   "canais_lista": 70,
+   "canais_com_guia": 70,
+   "programas": 12254,
+   "sem_guia": [],
+   "estado": "ok",
+   "detalhe": [
+    {
+     "nome": "5-Minute Crafts",
+     "fonte": "gizmo_pt",
+     "programas": 120
+    },
+    {
+     "nome": "Africanews",
+     "fonte": "gizmo_pt",
+     "programas": 145
+    },
+    {
+     "nome": "BABY SHARK TV",
+     "fonte": "gizmo_pt",
+     "programas": 140
+    },
+    {
+     "nome": "Barbie & Friends",
+     "fonte": "gizmo_pt",
+     "programas": 135
+    },
+    {
+     "nome": "Barça 24H English",
+     "fonte": "gizmo_pt",
+     "programas": 71
+    },
+    {
+     "nome": "Bloomberg Originals",
+     "fonte": "gizmo_pt",
+     "programas": 37
+    },
+    {
+     "nome": "Bloomberg TV+",
+     "fonte": "gizmo_pt",
+     "programas": 102
+    },
+    {
+     "nome": "CGTN",
+     "fonte": "gizmo_pt",
+     "programas": 133
+    },
+    {
+     "nome": "CGTN Documentary",
+     "fonte": "gizmo_pt",
+     "programas": 97
+    },
+    {
+     "nome": "Daystar Español",
+     "fonte": "gizmo_pt",
+     "programas": 131
+    },
+    {
+     "nome": "Daystar TV",
+     "fonte": "gizmo_pt",
+     "programas": 135
+    },
+    {
+     "nome": "Deluxe Lounge HD",
+     "fonte": "gizmo_pt",
+     "programas": 13
+    },
+    {
+     "nome": "Detetives Médicos",
+     "fonte": "gizmo_pt",
+     "programas": 157
+    },
+    {
+     "nome": "Documentários - Rakuten TV",
+     "fonte": "gizmo_pt",
+     "programas": 50
+    },
+    {
+     "nome": "DW",
+     "fonte": "gizmo_pt",
+     "programas": 72
+    },
+    {
+     "nome": "Em família - Rakuten TV",
+     "fonte": "gizmo_pt",
+     "programas": 168
+    },
+    {
+     "nome": "Euronews LIVE",
+     "fonte": "gizmo_pt",
+     "programas": 145
+    },
+    {
+     "nome": "Fail Army",
+     "fonte": "gizmo_pt",
+     "programas": 123
+    },
+    {
+     "nome": "Fashion TV",
+     "fonte": "gizmo_pt",
+     "programas": 145
+    },
+    {
+     "nome": "FIFA+",
+     "fonte": "gizmo_pt",
+     "programas": 45
+    },
+    {
+     "nome": "France 24 FAST English",
+     "fonte": "gizmo_pt",
+     "programas": 198
+    },
+    {
+     "nome": "Free Live Sports",
+     "fonte": "gizmo_pt",
+     "programas": 87
+    },
+    {
+     "nome": "Global Champions Tour",
+     "fonte": "gizmo_pt",
+     "programas": 72
+    },
+    {
+     "nome": "GLORY Kickboxing",
+     "fonte": "gizmo_pt",
+     "programas": 14
+    },
+    {
+     "nome": "Gusto TV",
+     "fonte": "gizmo_pt",
+     "programas": 117
+    },
+    {
+     "nome": "INTER 24/7",
+     "fonte": "gizmo_pt",
+     "programas": 69
+    },
+    {
+     "nome": "Lone Star",
+     "fonte": "gizmo_pt",
+     "programas": 74
+    },
+    {
+     "nome": "Man City 24/7",
+     "fonte": "gizmo_pt",
+     "programas": 94
+    },
+    {
+     "nome": "Metal.Rocks",
+     "fonte": "gizmo_pt",
+     "programas": 19
+    },
+    {
+     "nome": "Movie Music By Stingray",
+     "fonte": "gizmo_pt",
+     "programas": 73
+    },
+    {
+     "nome": "Mr. Bean - Live Action",
+     "fonte": "gizmo_pt",
+     "programas": 144
+    },
+    {
+     "nome": "NASCAR",
+     "fonte": "gizmo_pt",
+     "programas": 95
+    },
+    {
+     "nome": "NewsWorld",
+     "fonte": "gizmo_pt",
+     "programas": 145
+    },
+    {
+     "nome": "O Homem que Veio do Céu",
+     "fonte": "gizmo_pt",
+     "programas": 73
+    },
+    {
+     "nome": "O Reino Infantil",
+     "fonte": "gizmo_pt",
+     "programas": 40
+    },
+    {
+     "nome": "People Are Awesome",
+     "fonte": "gizmo_pt",
+     "programas": 136
+    },
+    {
+     "nome": "PFL MMA",
+     "fonte": "gizmo_pt",
+     "programas": 46
+    },
+    {
+     "nome": "Pingu",
+     "fonte": "gizmo_pt",
+     "programas": 225
+    },
+    {
+     "nome": "PortaTV",
+     "fonte": "gizmo_pt",
+     "programas": 95
+    },
+    {
+     "nome": "Qello Concerts by Stingray",
+     "fonte": "lg_pt",
+     "programas": 3
+    },
+    {
+     "nome": "Qwest TV",
+     "fonte": "gizmo_pt",
+     "programas": 72
+    },
+    {
+     "nome": "RACER International",
+     "fonte": "gizmo_pt",
+     "programas": 92
+    },
+    {
+     "nome": "Rakuten VIKI",
+     "fonte": "gizmo_pt",
+     "programas": 63
+    },
+    {
+     "nome": "Red Bull TV",
+     "fonte": "gizmo_pt",
+     "programas": 124
+    },
+    {
+     "nome": "Revry",
+     "fonte": "gizmo_pt",
+     "programas": 94
+    },
+    {
+     "nome": "Stingray Fado Classics",
+     "fonte": "gizmo_pt",
+     "programas": 37
+    },
+    {
+     "nome": "Stingray Greatest Hits",
+     "fonte": "gizmo_pt",
+     "programas": 19
+    },
+    {
+     "nome": "Stingray Naturescape",
+     "fonte": "samsung_all",
+     "programas": 7
+    },
+    {
+     "nome": "Stingray Total Hits Portugal",
+     "fonte": "gizmo_pt",
+     "programas": 37
+    },
+    {
+     "nome": "Stingray: Remember the 80’s",
+     "fonte": "gizmo_pt",
+     "programas": 19
+    },
+    {
+     "nome": "Tennis+",
+     "fonte": "gizmo_pt",
+     "programas": 40
+    },
+    {
+     "nome": "That's 80s",
+     "fonte": "gizmo_pt",
+     "programas": 43
+    },
+    {
+     "nome": "That's 90s00s",
+     "fonte": "gizmo_pt",
+     "programas": 40
+    },
+    {
+     "nome": "that's Christmas",
+     "fonte": "gizmo_pt",
+     "programas": 43
+    },
+    {
+     "nome": "That's ROCK",
+     "fonte": "gizmo_pt",
+     "programas": 41
+    },
+    {
+     "nome": "The Design Network",
+     "fonte": "gizmo_pt",
+     "programas": 142
+    },
+    {
+     "nome": "The Pet Collective",
+     "fonte": "gizmo_pt",
+     "programas": 138
+    },
+    {
+     "nome": "The Reuters 60",
+     "fonte": "gizmo_pt",
+     "programas": 40
+    },
+    {
+     "nome": "Top Movies - Rakuten TV",
+     "fonte": "gizmo_pt",
+     "programas": 39
+    },
+    {
+     "nome": "Travelxp",
+     "fonte": "gizmo_pt",
+     "programas": 145
+    },
+    {
+     "nome": "Weather Spy",
+     "fonte": "gizmo_pt",
+     "programas": 123
+    },
+    {
+     "nome": "wedo Big Stories",
+     "fonte": "gizmo_pt",
+     "programas": 116
+    },
+    {
+     "nome": "wedotv Pele Salvagem",
+     "fonte": "gizmo_pt",
+     "programas": 80
+    },
+    {
+     "nome": "Winx Club TV",
+     "fonte": "gizmo_pt",
+     "programas": 148
+    },
+    {
+     "nome": "World Billiards TV",
+     "fonte": "gizmo_pt",
+     "programas": 45
+    },
+    {
+     "nome": "World of Freesports",
+     "fonte": "gizmo_pt",
+     "programas": 113
+    },
+    {
+     "nome": "World Poker Tour",
+     "fonte": "gizmo_pt",
+     "programas": 57
+    },
+    {
+     "nome": "World Surf League 24/7",
+     "fonte": "gizmo_pt",
+     "programas": 61
+    },
+    {
+     "nome": "Z Nation",
+     "fonte": "gizmo_pt",
+     "programas": 82
+    },
+    {
+     "nome": "Eurovision Sport",
+     "fonte": "gizmo_uk",
+     "programas": 44
+    }
+   ]
+  },
+  "lg": {
+   "lista": "https://www.apsattv.com/ptlg.m3u",
+   "canais_lista": 166,
+   "canais_com_guia": 166,
+   "programas": 2590,
+   "sem_guia": [],
+   "estado": "ok",
+   "detalhe": [
+    {
+     "nome": "225 Em família - Rakuten TV",
+     "fonte": "lg_pt",
+     "programas": 15
+    },
+    {
+     "nome": "230 Documentários - Rakuten TV",
+     "fonte": "lg_pt",
+     "programas": 5
+    },
+    {
+     "nome": "240 Nolly Africa",
+     "fonte": "lg_pt",
+     "programas": 6
+    },
+    {
+     "nome": "340 K-DRAMA by MBC",
+     "fonte": "lg_pt",
+     "programas": 7
+    },
+    {
+     "nome": "425 FailArmy",
+     "fonte": "lg_pt",
+     "programas": 13
+    },
+    {
+     "nome": "426 The Pet Collective",
+     "fonte": "lg_pt",
+     "programas": 12
+    },
+    {
+     "nome": "427 People Are Awesome",
+     "fonte": "lg_pt",
+     "programas": 13
+    },
+    {
+     "nome": "515 Crime Scene TV",
+     "fonte": "lg_pt",
+     "programas": 7
+    },
+    {
+     "nome": "537 Jade Fever",
+     "fonte": "lg_pt",
+     "programas": 13
+    },
+    {
+     "nome": "538 Ice Pilots NWT",
+     "fonte": "lg_pt",
+     "programas": 7
+    },
+    {
+     "nome": "570 SPEEDVISION",
+     "fonte": "lg_pt",
+     "programas": 13
+    },
+    {
+     "nome": "610 Go Wild",
+     "fonte": "lg_pt",
+     "programas": 7
+    },
+    {
+     "nome": "665 Space Live",
+     "fonte": "lg_pt",
+     "programas": 2
+    },
+    {
+     "nome": "670 Gusto TV",
+     "fonte": "lg_pt",
+     "programas": 13
+    },
+    {
+     "nome": "675 Daystar TV",
+     "fonte": "lg_pt",
+     "programas": 13
+    },
+    {
+     "nome": "680 WeatherSpy",
+     "fonte": "lg_pt",
+     "programas": 13
+    },
+    {
+     "nome": "700 FIFA+",
+     "fonte": "lg_pt",
+     "programas": 6
+    },
+    {
+     "nome": "710 Tennis TV",
+     "fonte": "lg_pt",
+     "programas": 3
+    },
+    {
+     "nome": "711 Pacdel Time TV",
+     "fonte": "lg_pt",
+     "programas": 8
+    },
+    {
+     "nome": "716 MTRSPT1",
+     "fonte": "lg_pt",
+     "programas": 8
+    },
+    {
+     "nome": "720 MMA TV",
+     "fonte": "lg_pt",
+     "programas": 6
+    },
+    {
+     "nome": "740 Triton Poker",
+     "fonte": "lg_pt",
+     "programas": 4
+    },
+    {
+     "nome": "741 World Billiards TV",
+     "fonte": "lg_pt",
+     "programas": 5
+    },
+    {
+     "nome": "750 eClutch Access",
+     "fonte": "lg_pt",
+     "programas": 29
+    },
+    {
+     "nome": "751 eClutch Live1",
+     "fonte": "lg_pt",
+     "programas": 22
+    },
+    {
+     "nome": "752 eClutch Live2",
+     "fonte": "lg_pt",
+     "programas": 21
+    },
+    {
+     "nome": "800 My Sassy Girl",
+     "fonte": "lg_pt",
+     "programas": 6
+    },
+    {
+     "nome": "801 The Heirs",
+     "fonte": "lg_pt",
+     "programas": 6
+    },
+    {
+     "nome": "802 Something in the Rain",
+     "fonte": "lg_pt",
+     "programas": 5
+    },
+    {
+     "nome": "803 Fiery Priest",
+     "fonte": "lg_pt",
+     "programas": 6
+    },
+    {
+     "nome": "804 Strong Girl Bong-soon",
+     "fonte": "lg_pt",
+     "programas": 5
+    },
+    {
+     "nome": "805 While You Were Sleeping",
+     "fonte": "lg_pt",
+     "programas": 6
+    },
+    {
+     "nome": "806 Lovers of the Red Sky",
+     "fonte": "lg_pt",
+     "programas": 6
+    },
+    {
+     "nome": "807 The Secret Romantic Guesthouse",
+     "fonte": "lg_pt",
+     "programas": 6
+    },
+    {
+     "nome": "808 Where Stars Land",
+     "fonte": "lg_pt",
+     "programas": 11
+    },
+    {
+     "nome": "809 Graceful Family",
+     "fonte": "lg_pt",
+     "programas": 5
+    },
+    {
+     "nome": "841 Kongsuni",
+     "fonte": "lg_pt",
+     "programas": 15
+    },
+    {
+     "nome": "842 TOBOT",
+     "fonte": "lg_pt",
+     "programas": 14
+    },
+    {
+     "nome": "843 Robocar POLI",
+     "fonte": "lg_pt",
+     "programas": 14
+    },
+    {
+     "nome": "856 Winx Club TV",
+     "fonte": "lg_pt",
+     "programas": 12
+    },
+    {
+     "nome": "890 @K-MUSIC",
+     "fonte": "lg_pt",
+     "programas": 8
+    },
+    {
+     "nome": "891 YG TV",
+     "fonte": "lg_pt",
+     "programas": 6
+    },
+    {
+     "nome": "892 SBS Inkigayo",
+     "fonte": "lg_pt",
+     "programas": 6
+    },
+    {
+     "nome": "950 Free Riding",
+     "fonte": "lg_pt",
+     "programas": 3
+    },
+    {
+     "nome": "951 Loupe Art",
+     "fonte": "lg_pt",
+     "programas": 13
+    },
+    {
+     "nome": "952 Stingray Cityscapes",
+     "fonte": "lg_pt",
+     "programas": 13
+    },
+    {
+     "nome": "953 Stingray Cozy Cafe",
+     "fonte": "lg_pt",
+     "programas": 4
+    },
+    {
+     "nome": "954 Stingray Stargaze",
+     "fonte": "lg_pt",
+     "programas": 13
+    },
+    {
+     "nome": "960 that's 80s",
+     "fonte": "lg_pt",
+     "programas": 5
+    },
+    {
+     "nome": "961 that’s christmas",
+     "fonte": "lg_pt",
+     "programas": 4
+    },
+    {
+     "nome": "963 Qwest TV",
+     "fonte": "lg_pt",
+     "programas": 3
+    },
+    {
+     "nome": "964 Stingray Total Hits Portugal",
+     "fonte": "lg_pt",
+     "programas": 7
+    },
+    {
+     "nome": "965 Stingray Hit List",
+     "fonte": "lg_pt",
+     "programas": 2
+    },
+    {
+     "nome": "966 Stingray Greatest Holiday Hits",
+     "fonte": "lg_pt",
+     "programas": 2
+    },
+    {
+     "nome": "967 Stingray Pop Adult",
+     "fonte": "lg_pt",
+     "programas": 2
+    },
+    {
+     "nome": "968 Stingray Rock Alternative",
+     "fonte": "lg_pt",
+     "programas": 2
+    },
+    {
+     "nome": "969 Stingray Classic Rock",
+     "fonte": "lg_pt",
+     "programas": 2
+    },
+    {
+     "nome": "970 Stingray Nothin' but '90s",
+     "fonte": "lg_pt",
+     "programas": 7
+    },
+    {
+     "nome": "971 Stingray Remember the 80s",
+     "fonte": "lg_pt",
+     "programas": 2
+    },
+    {
+     "nome": "972 Stingray Hot Country Christmas",
+     "fonte": "lg_pt",
+     "programas": 2
+    },
+    {
+     "nome": "973 Stingray Hip Hop",
+     "fonte": "lg_pt",
+     "programas": 2
+    },
+    {
+     "nome": "974 Stingray Soul Storm Christmas",
+     "fonte": "lg_pt",
+     "programas": 7
+    },
+    {
+     "nome": "975 Qello Concerts by Stingray",
+     "fonte": "lg_pt",
+     "programas": 3
+    },
+    {
+     "nome": "976 Stingray Easy Listening",
+     "fonte": "lg_pt",
+     "programas": 7
+    },
+    {
+     "nome": "977 Stingray Exitos del Momento",
+     "fonte": "lg_pt",
+     "programas": 2
+    },
+    {
+     "nome": "978 Stingray Fado Classics",
+     "fonte": "lg_pt",
+     "programas": 7
+    },
+    {
+     "nome": "980 NBC News NOW",
+     "fonte": "lg_pt",
+     "programas": 5
+    },
+    {
+     "nome": "981 Bloomberg TV+",
+     "fonte": "lg_pt",
+     "programas": 7
+    },
+    {
+     "nome": "982 Bloomberg Originals",
+     "fonte": "lg_pt",
+     "programas": 4
+    },
+    {
+     "nome": "990 DW",
+     "fonte": "lg_pt",
+     "programas": 16
+    },
+    {
+     "nome": "994 CNBC",
+     "fonte": "lg_pt",
+     "programas": 9
+    },
+    {
+     "nome": "995 CNN Headlines International",
+     "fonte": "lg_pt",
+     "programas": 7
+    },
+    {
+     "nome": "996 Breaking News",
+     "fonte": "lg_pt",
+     "programas": 19
+    },
+    {
+     "nome": "997 Breaking Sports News",
+     "fonte": "lg_pt",
+     "programas": 19
+    },
+    {
+     "nome": "998 Top Movies - Rakuten TV",
+     "fonte": "lg_pt",
+     "programas": 4
+    },
+    {
+     "nome": "126 Veja+",
+     "fonte": "lg_br",
+     "programas": 8
+    },
+    {
+     "nome": "CNN Brasil",
+     "fonte": "lg_br",
+     "programas": 1
+    },
+    {
+     "nome": "134 Times Brasil",
+     "fonte": "lg_br",
+     "programas": 5
+    },
+    {
+     "nome": "135 Bandeirantes",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "141 USA TODAY News",
+     "fonte": "lg_br",
+     "programas": 11
+    },
+    {
+     "nome": "146 Superfinanças",
+     "fonte": "lg_br",
+     "programas": 6
+    },
+    {
+     "nome": "147 AuriVerde Brasil",
+     "fonte": "lg_br",
+     "programas": 1
+    },
+    {
+     "nome": "150 NewBrasil",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "151 Terraviva",
+     "fonte": "lg_br",
+     "programas": 3
+    },
+    {
+     "nome": "154 Fish TV",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "160 The Walking Dead by AMC",
+     "fonte": "lg_br",
+     "programas": 8
+    },
+    {
+     "nome": "162 FilmRise Séries Gratuitas",
+     "fonte": "lg_br",
+     "programas": 7
+    },
+    {
+     "nome": "164 Misty",
+     "fonte": "lg_br",
+     "programas": 5
+    },
+    {
+     "nome": "165 ROMCOM K-Drama",
+     "fonte": "lg_br",
+     "programas": 6
+    },
+    {
+     "nome": "166 PlayTV",
+     "fonte": "lg_br",
+     "programas": 17
+    },
+    {
+     "nome": "190 Kwai",
+     "fonte": "lg_br",
+     "programas": 6
+    },
+    {
+     "nome": "193 Podpah",
+     "fonte": "lg_br",
+     "programas": 6
+    },
+    {
+     "nome": "205 AdoroCinema",
+     "fonte": "lg_br",
+     "programas": 11
+    },
+    {
+     "nome": "209 TVPS",
+     "fonte": "lg_br",
+     "programas": 7
+    },
+    {
+     "nome": "231 Sabor & Arte",
+     "fonte": "lg_br",
+     "programas": 13
+    },
+    {
+     "nome": "237 NEW KFOOD",
+     "fonte": "lg_br",
+     "programas": 7
+    },
+    {
+     "nome": "240 TRAVEL PLUS",
+     "fonte": "lg_br",
+     "programas": 14
+    },
+    {
+     "nome": "243 FashionTV",
+     "fonte": "lg_br",
+     "programas": 13
+    },
+    {
+     "nome": "244 WhE Play",
+     "fonte": "lg_br",
+     "programas": 9
+    },
+    {
+     "nome": "245 This Old House",
+     "fonte": "lg_br",
+     "programas": 12
+    },
+    {
+     "nome": "246 JOURNY TV",
+     "fonte": "lg_br",
+     "programas": 15
+    },
+    {
+     "nome": "247 Trace Sport Stars",
+     "fonte": "lg_br",
+     "programas": 13
+    },
+    {
+     "nome": "282 My Little Pet",
+     "fonte": "lg_br",
+     "programas": 11
+    },
+    {
+     "nome": "285 We Play",
+     "fonte": "lg_br",
+     "programas": 6
+    },
+    {
+     "nome": "301 Nature Time",
+     "fonte": "lg_br",
+     "programas": 7
+    },
+    {
+     "nome": "313 WedoAmorPielSalvaje",
+     "fonte": "lg_br",
+     "programas": 8
+    },
+    {
+     "nome": "379 Fatos Desconhecidos",
+     "fonte": "lg_br",
+     "programas": 17
+    },
+    {
+     "nome": "420 Weekly Idol",
+     "fonte": "lg_br",
+     "programas": 7
+    },
+    {
+     "nome": "421 SMTOWN",
+     "fonte": "lg_br",
+     "programas": 5
+    },
+    {
+     "nome": "521 PBS Digital Studios",
+     "fonte": "lg_br",
+     "programas": 7
+    },
+    {
+     "nome": "523 NatureVision",
+     "fonte": "lg_br",
+     "programas": 5
+    },
+    {
+     "nome": "524 Arirang",
+     "fonte": "lg_br",
+     "programas": 11
+    },
+    {
+     "nome": "525 YTN",
+     "fonte": "lg_br",
+     "programas": 5
+    },
+    {
+     "nome": "526 Newsmax2",
+     "fonte": "lg_br",
+     "programas": 9
+    },
+    {
+     "nome": "531 Highway To Heaven Brazil",
+     "fonte": "lg_br",
+     "programas": 8
+    },
+    {
+     "nome": "537 NEW KPOP",
+     "fonte": "lg_br",
+     "programas": 5
+    },
+    {
+     "nome": "538 This Is Happening",
+     "fonte": "lg_br",
+     "programas": 10
+    },
+    {
+     "nome": "540 Powernation",
+     "fonte": "lg_br",
+     "programas": 14
+    },
+    {
+     "nome": "541 K-STAR GOLF",
+     "fonte": "lg_br",
+     "programas": 6
+    },
+    {
+     "nome": "542 Refresh my Soul CBS",
+     "fonte": "lg_br",
+     "programas": 9
+    },
+    {
+     "nome": "545 KBS World",
+     "fonte": "lg_br",
+     "programas": 7
+    },
+    {
+     "nome": "602 Turma Da Monica",
+     "fonte": "lg_br",
+     "programas": 7
+    },
+    {
+     "nome": "604 El Reino Infantil POR",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "605 Dove Channel",
+     "fonte": "lg_br",
+     "programas": 5
+    },
+    {
+     "nome": "609 Nick Jr. Club",
+     "fonte": "lg_br",
+     "programas": 13
+    },
+    {
+     "nome": "613 Nickelodeon Clássico",
+     "fonte": "lg_br",
+     "programas": 13
+    },
+    {
+     "nome": "614 Baby Einstein",
+     "fonte": "lg_br",
+     "programas": 17
+    },
+    {
+     "nome": "620 Cocobi",
+     "fonte": "lg_br",
+     "programas": 12
+    },
+    {
+     "nome": "651 Good Game",
+     "fonte": "lg_br",
+     "programas": 17
+    },
+    {
+     "nome": "801 N Sports",
+     "fonte": "lg_br",
+     "programas": 12
+    },
+    {
+     "nome": "802 Desimpedidos",
+     "fonte": "lg_br",
+     "programas": 10
+    },
+    {
+     "nome": "804 CazeTV",
+     "fonte": "lg_br",
+     "programas": 5
+    },
+    {
+     "nome": "811 GPTV",
+     "fonte": "lg_br",
+     "programas": 3
+    },
+    {
+     "nome": "812 Acelerados",
+     "fonte": "lg_br",
+     "programas": 10
+    },
+    {
+     "nome": "814 Red Bull TV",
+     "fonte": "lg_br",
+     "programas": 5
+    },
+    {
+     "nome": "817 EASL TV",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "820 Fit Dance",
+     "fonte": "lg_br",
+     "programas": 5
+    },
+    {
+     "nome": "825 Billiard TV",
+     "fonte": "lg_br",
+     "programas": 8
+    },
+    {
+     "nome": "826 Waypoint TV",
+     "fonte": "lg_br",
+     "programas": 13
+    },
+    {
+     "nome": "829 GLORY Kickboxing",
+     "fonte": "lg_br",
+     "programas": 2
+    },
+    {
+     "nome": "838 Mubeat",
+     "fonte": "lg_br",
+     "programas": 14
+    },
+    {
+     "nome": "845 Show Champion",
+     "fonte": "lg_br",
+     "programas": 6
+    },
+    {
+     "nome": "847 K-ASMR",
+     "fonte": "lg_br",
+     "programas": 12
+    },
+    {
+     "nome": "848 essential;",
+     "fonte": "lg_br",
+     "programas": 7
+    },
+    {
+     "nome": "852 Stingray Hinos de Futebol",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "855 Stingray Today's Latin Pop",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "861 Tik Tok Radio By Stingray Brasil",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "883 Minha Vênus",
+     "fonte": "lg_br",
+     "programas": 6
+    },
+    {
+     "nome": "884 Friendly Rivalry",
+     "fonte": "lg_br",
+     "programas": 11
+    },
+    {
+     "nome": "885 Mi identificación es Belleza de Gangnam",
+     "fonte": "lg_br",
+     "programas": 6
+    },
+    {
+     "nome": "886 Herdeiros",
+     "fonte": "lg_br",
+     "programas": 6
+    },
+    {
+     "nome": "890 K-Vibe",
+     "fonte": "lg_br",
+     "programas": 7
+    },
+    {
+     "nome": "897 Xumo Filmes Grátis",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "898 NEW KMOVIES",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "899 American Classics",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "900 Dark Matter TV Brazil",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "916 CinEspanto",
+     "fonte": "lg_br",
+     "programas": 5
+    },
+    {
+     "nome": "917 Runtime Crime",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "918 Runtime Romance",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "919 Runtime Familia",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "920 Runtime Comédia",
+     "fonte": "lg_br",
+     "programas": 5
+    },
+    {
+     "nome": "923 Sessao Trash",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "924 Cindie TV",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "925 Filmelier TV Vida Real",
+     "fonte": "lg_br",
+     "programas": 3
+    },
+    {
+     "nome": "927 Filmelier TV Paixão",
+     "fonte": "lg_br",
+     "programas": 4
+    },
+    {
+     "nome": "940 Sony One Cinema",
+     "fonte": "lg_br",
+     "programas": 5
+    }
+   ]
+  }
+ },
+ "fontes_falhadas": []
+}

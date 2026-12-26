@@ -1,0 +1,1049 @@
+{
+ "lista": "canais-sl",
+ "guia": "sl-epg.xml.gz",
+ "total_fonte": 79,
+ "aceites_teste_completo": 74,
+ "geo_pt_sem_teste_local": 1,
+ "incluidos_decisao": 0,
+ "geo_recusados": 1,
+ "recusados": 4,
+ "retidos_falhas": 0,
+ "excluidos_decisao": 0,
+ "canais": [
+  {
+   "nome": "TV Meio",
+   "tvg_id": "soul-218",
+   "stream": "https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/redemeio/index.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "ISTV",
+   "tvg_id": "soul-74",
+   "stream": "https://cdn-tiva-video10-logicahost-com-br.soultv.com.br/redeistv/redeistv/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Vivax",
+   "tvg_id": "soul-265",
+   "stream": "https://cdn-tiva-video11-logicahost-com-br.soultv.com.br/redevivaxtv/redevivaxtv/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "NOVA QTV",
+   "tvg_id": "soul-349",
+   "stream": "https://stmv7.samcast.com.br/armando4403/armando4403/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Play TV",
+   "tvg_id": "soul-233",
+   "stream": "https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/playtv/index.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV DA QUEBRADA",
+   "tvg_id": "soul-348",
+   "stream": "https://cdn-tiva-stmv2-samcast-com-br.soultv.com.br/davi2252/davi2252/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Judaica",
+   "tvg_id": "soul-332",
+   "stream": "https://cdn-tiva-br5093-streamingdevideo-com-br.soultv.com.br/tvjudaica/tvjudaica/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV IN",
+   "tvg_id": "soul-327",
+   "stream": "https://live.tvinterior.com.br/hls/stream.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Sonata",
+   "tvg_id": "soul-105",
+   "stream": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   },
+   "provado_pt": true,
+   "contador_saida": false
+  },
+  {
+   "nome": "AWTV",
+   "tvg_id": "soul-149",
+   "stream": "https://awtv.nuvemplay.live/hls/stream.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "AG Tv",
+   "tvg_id": "soul-115",
+   "stream": "https://cdn-tiva-video01-brascast-com.soultv.com.br/grezzana1839/grezzana1839/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Kids Mais",
+   "tvg_id": "soul-183",
+   "stream": "https://cdn-tiva-stmv1-transmissaodigital-com.soultv.com.br/tvkidmais/tvkidmais/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Infantil",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Tv Grande Natal HDTV",
+   "tvg_id": "soul-61",
+   "stream": "https://cdn-tiva-tvgrandenatalhdtv-duckdns-org.soultv.com.br/hls/live.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "prova_falha_pt": "nao abre em Portugal (404 confirmado)",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Tv Estilo",
+   "tvg_id": "soul-90",
+   "stream": "https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvestilo/tvestilo/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Rede QDM",
+   "tvg_id": "soul-111",
+   "stream": "https://cdn-tiva-stmv1-transmissaodigital-com.soultv.com.br/redeqdm/redeqdm/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV MAX",
+   "tvg_id": "soul-55",
+   "stream": "https://cdn-tiva-video09-logicahost-com-br.soultv.com.br/tvmax/tvmax/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Assim é Portugal",
+   "tvg_id": "soul-54",
+   "stream": "https://cdn-tiva-video04-logicahost-com-br.soultv.com.br/assimeportugal/assimeportugal/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Rede UTV Brasil",
+   "tvg_id": "soul-77",
+   "stream": "https://cdn-tiva-utvsoultv-acessaradios-com-br.soultv.com.br/utvsoultv/utvsoultv.stream/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Q Tal Channel",
+   "tvg_id": "soul-110",
+   "stream": "https://cdn-tiva-stmv1-transmissaodigital-com.soultv.com.br/qtalchannel/qtalchannel/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Alternativa",
+   "tvg_id": "soul-117",
+   "stream": "https://cdn-tiva-stmv5-samcast-com-br.soultv.com.br/wagner7919/wagner7919/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Amazon Sat",
+   "tvg_id": "soul-57",
+   "stream": "https://cdn-tiva-amazonsat-brasilstream-com-br.soultv.com.br/hls/amazonsat/index.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV CNB",
+   "tvg_id": "soul-127",
+   "stream": "https://cdn-tiva-5cf4a2c2512a2-streamlock-net.soultv.com.br/tvcnb/tvcnb/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Tv Adorar",
+   "tvg_id": "soul-236",
+   "stream": "https://cdn-tiva-isaocorp-cloudecast-com.soultv.com.br/tvadorar/index.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Rede Brasil",
+   "tvg_id": "soul-245",
+   "stream": "https://cdn-tiva-video09-logicahost-com-br.soultv.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "prova_falha_pt": "nao abre em Portugal (404 na variante)",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Tv Life America",
+   "tvg_id": "soul-129",
+   "stream": "https://cdn-tiva-streaming-cloudecast-com.soultv.com.br/hls/tvlifeamerica/index.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Primer TV",
+   "tvg_id": "soul-132",
+   "stream": "https://cdn-tiva-177-74-174-57.soultv.com.br/hls/primertv.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Florida",
+   "tvg_id": "soul-140",
+   "stream": "https://cdn-tiva-srv6-zcast-com-br.soultv.com.br/tvfloridausa/tvfloridausa/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Adesso TV",
+   "tvg_id": "soul-126",
+   "stream": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "VRT Channel",
+   "tvg_id": "soul-69",
+   "stream": "https://cdn-tiva-sistemavrt2023-vrtchannel-tv-br.soultv.com.br/hybrid/play.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Difusão",
+   "tvg_id": "soul-226",
+   "stream": "https://cdn-tiva-tvdsoultv-acessaradios-com-br.soultv.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Rede Mais Familia",
+   "tvg_id": "soul-288",
+   "stream": "https://cdn-tiva-video09-logicahost-com-br.soultv.com.br/redefamilia/redefamilia/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Infantil",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Folha do Campo",
+   "tvg_id": "soul-237",
+   "stream": "https://cdn-tiva-stmv1-transmissaodigital-com.soultv.com.br/folha-do-campo/folha-do-campo/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Estilo de vida",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "RS SPORTS",
+   "tvg_id": "soul-155",
+   "stream": "https://cdn-tiva-video07-logicahost-com-br.soultv.com.br/rssports01/rssports01/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "RS SPORTS 2",
+   "tvg_id": "soul-156",
+   "stream": "https://cdn-tiva-video07-logicahost-com-br.soultv.com.br/rssports02/rssports02/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Astral TV",
+   "tvg_id": "soul-137",
+   "stream": "https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/astraltv/index.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "WTV Brasil",
+   "tvg_id": "soul-148",
+   "stream": "https://cdn-tiva-stmv7-samcast-com-br.soultv.com.br/wtvbrasil/wtvbrasil/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "RS SPORTS 3",
+   "tvg_id": "soul-180",
+   "stream": "https://cdn-tiva-video07-logicahost-com-br.soultv.com.br/rssports03/rssports03/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "America TV",
+   "tvg_id": "soul-181",
+   "stream": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12962/playlist/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Clube",
+   "tvg_id": "soul-214",
+   "stream": "https://cdn-tiva-stream-ecast-com-br.soultv.com.br/jonas-silva/index.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Votorantim",
+   "tvg_id": "soul-177",
+   "stream": "https://cdn-tiva-br5093-streamingdevideo-com-br.soultv.com.br/tvv/tvv/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "CNB American TV",
+   "tvg_id": "soul-174",
+   "stream": "https://cdn-tiva-5cf4a2c2512a2-streamlock-net.soultv.com.br/tvcnbamerican/tvcnbamerican/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "OK TV",
+   "tvg_id": "soul-204",
+   "stream": "https://cdn-tiva-stmv2-srvsh-com-br.soultv.com.br/douglas5010/douglas5010/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Portuguesa",
+   "tvg_id": "soul-220",
+   "stream": "https://tvportuguesa.myemail.pt:8888/live/stream1_aac/index.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Veza TV",
+   "tvg_id": "soul-235",
+   "stream": "https://vezatv.cdn.cportal.com.br/live/stream.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Séries Classic",
+   "tvg_id": "soul-240",
+   "stream": "https://cdn-tiva-video10-logicahost-com-br.soultv.com.br/serieclassic/serieclassic/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Tv Mogiana",
+   "tvg_id": "soul-241",
+   "stream": "https://cdn-tiva-a-cdni-live.soultv.com.br/mogianaonline4773/mogianaonline4773/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "CANAL START",
+   "tvg_id": "soul-242",
+   "stream": "https://cdn-tiva-srv5-zcast-com-br.soultv.com.br/canalstart/canalstart/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Mais Brasil",
+   "tvg_id": "soul-193",
+   "stream": "https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvmaisbrasil/tvmaisbrasil/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Bem Melhor",
+   "tvg_id": "soul-66",
+   "stream": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/bemmelhor/bemmelhor/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Estilo de vida",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Canal TVC",
+   "tvg_id": "soul-229",
+   "stream": "https://cdn-tiva-stmv1-voxtvhd-com-br.soultv.com.br/canaltvc/canaltvc/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "40 gtv",
+   "tvg_id": "soul-215",
+   "stream": "https://40gtv-aovivo.nuvemplay.live/hls/stream.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Rede TV Paraná",
+   "tvg_id": "soul-250",
+   "stream": "https://cdn-tiva-tv01-zas-media.soultv.com.br/redetvparana/redetvparana/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "POA Streaming TV",
+   "tvg_id": "soul-221",
+   "stream": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/poastreaming/poastreaming/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Tenda TV",
+   "tvg_id": "soul-249",
+   "stream": "https://cdn-tiva-tv02-zas-media.soultv.com.br/tendatv/tendatv/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Diário do Sertão",
+   "tvg_id": "soul-238",
+   "stream": "https://cdn-tiva-5ffab78b24f94-streamlock-net.soultv.com.br/pdsertaotv/pdsertaotv/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Alagoinha",
+   "tvg_id": "soul-224",
+   "stream": "https://cdn-tiva-stmv-jnbhost-com-br.soultv.com.br/tvalagoinha/tvalagoinha/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Tv Nordestina",
+   "tvg_id": "soul-60",
+   "stream": "https://cdn-tiva-5ad482a77183d-streamlock-net.soultv.com.br/estudiosabiliojosegmail.com/estudiosabiliojosegmail.com/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Marcheti",
+   "tvg_id": "soul-257",
+   "stream": "https://cdn-tiva-stmv1-samcast-com-br.soultv.com.br/junior4319/junior4319/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FMTV",
+   "tvg_id": "soul-263",
+   "stream": "https://cdn-tiva-video08-logicahost-com-br.soultv.com.br/fmtvbr/fmtvbr/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Pet Lovers TV",
+   "tvg_id": "soul-212",
+   "stream": "https://cdn-tiva-video04-logicahost-com-br.soultv.com.br/petloverstv/petloverstv/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Estilo de vida",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Canal do Boi",
+   "tvg_id": "soul-123",
+   "stream": "https://cdn-tiva-aovivo3-equipea-com-br.soultv.com.br/aovivort/streams/FGPjVZA1EidEnBCn5502382962900440.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Estilo de vida",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Tv História",
+   "tvg_id": "soul-296",
+   "stream": "https://cdn-tiva-video10-logicahost-com-br.soultv.com.br/tvhistoria/tvhistoria/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Atitude New",
+   "tvg_id": "soul-266",
+   "stream": "https://cdn-tiva-stmv1-transmissaodigital-com.soultv.com.br/tvatitudenew/tvatitudenew/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Tv Nova Nordeste",
+   "tvg_id": "soul-231",
+   "stream": "https://cdn-tiva-stream-ecast-com-br.soultv.com.br/nova-tv/index.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV + Pet",
+   "tvg_id": "soul-284",
+   "stream": "https://cdn-tiva-stmv5-samcast-com-br.soultv.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Estilo de vida",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "RIT TV",
+   "tvg_id": "soul-286",
+   "stream": "https://cdn-tiva-acesso-ecast-site.soultv.com.br/live/ritlive.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "SBC",
+   "tvg_id": "soul-313",
+   "stream": "https://cdn-tiva-video01-brascast-com.soultv.com.br/rede1250/rede1250/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV PAMPA",
+   "tvg_id": "soul-28",
+   "stream": "https://cdn-tiva-video04-logicahost-com-br.soultv.com.br/tvpampa/tvpampa/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Rede SDP TV",
+   "tvg_id": "soul-172",
+   "stream": "https://cdn-tiva-video01-brascast-com.soultv.com.br/rede8652/rede8652/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Onda Digital TV",
+   "tvg_id": "soul-118",
+   "stream": "https://cdn-tiva-live-ondadigitaltv-com.soultv.com.br/ODTV/index.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Peru Channel",
+   "tvg_id": "soul-114",
+   "stream": "https://cdn-tiva-video04-logicahost-com-br.soultv.com.br/entertainmentplay/entertainmentplay/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "DM Kids TV",
+   "tvg_id": "soul-247",
+   "stream": "https://cdn-tiva-video03-logicahost-com-br.soultv.com.br/dmkidstv/dmkidstv/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Infantil",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Viva e Eduque",
+   "tvg_id": "soul-209",
+   "stream": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/vivaedeixeviver/vivaedeixeviver/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Latina TEST INTERNO",
+   "tvg_id": "soul-319",
+   "stream": "https://jireh-5-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8?dpssid=f9a1a2fa53ae03fa661a018b91154208&sid=ba5t1l1xb219765137496823a472d5e82&ndvc=0",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 200,
+    "via": "curl"
+   },
+   "provado_pt": true,
+   "contador_saida": false
+  },
+  {
+   "nome": "Hip Hop Vai Além TV",
+   "tvg_id": "soul-258",
+   "stream": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": "provado-pt",
+   "provado_pt": true,
+   "contador_saida": false,
+   "erro_teste_local": "curl: master 403 | HTTP Error 403: Forbidden | HTTP Error 403: Forbidden | HTTP Error 403: Forbidden"
+  }
+ ],
+ "recusados_detalhe": [
+  {
+   "nome": "TV A Folha",
+   "tvg_id": "soul-87",
+   "stream": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
+   "falhas_consecutivas": 59,
+   "origem": "",
+   "grupo": "Música",
+   "prova_falha_pt": "nao abre em Portugal (404 na variante)",
+   "erro": "curl: variante 404 | HTTP Error 404: Not Found | HTTP Error 404: Not Found | HTTP Error 404: Not Found",
+   "contador_saida": true
+  },
+  {
+   "nome": "SescTV",
+   "tvg_id": "soul-269",
+   "stream": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "prova_falha_pt": "nao abre em Portugal (403)",
+   "teste": "geo-recusado",
+   "erro": "curl: master 403 | HTTP Error 403: Forbidden | HTTP Error 403: Forbidden | HTTP Error 403: Forbidden",
+   "contador_saida": false,
+   "motivo": "recusa_geografica_403_sem_contador"
+  },
+  {
+   "nome": "Kanuca TV Brasil",
+   "tvg_id": "soul-290",
+   "stream": "https://cdn-tiva-video08-logicahost-com-br.soultv.com.br/kanucatv/kanucatv/playlist.m3u8",
+   "falhas_consecutivas": 23,
+   "origem": "",
+   "grupo": "Infantil",
+   "erro": "curl: variante 404 | HTTP Error 404: Not Found | HTTP Error 404: Not Found | HTTP Error 404: Not Found",
+   "contador_saida": true
+  },
+  {
+   "nome": "Canal 25",
+   "tvg_id": "soul-304",
+   "stream": "https://cdn-tiva-stream01-msolutionbrasil-com-br.soultv.com.br/hls/canal25/live.m3u8",
+   "falhas_consecutivas": 23,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "erro": "curl: master 404 | HTTP Error 404: Not Found | HTTP Error 404: Not Found | HTTP Error 404: Not Found",
+   "contador_saida": true
+  }
+ ],
+ "excluidos_detalhe": [],
+ "guia_so_lista": {
+  "canais": 150,
+  "retirados": 8,
+  "acrescentados": 0,
+  "programas": 9646,
+  "nomes_limpos": 0
+ },
+ "nomes_guia_limpos": 0
+}

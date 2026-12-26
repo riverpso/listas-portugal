@@ -1,0 +1,16 @@
+{
+ "gerado_em_utc": "2026-12-26T16:09:44.010298+00:00",
+ "fonte": "https://i.mjh.nz/Roku/all.xml.gz",
+ "estado": "ok",
+ "canais_anterior": 526,
+ "canais": 750,
+ "resumos": {
+  "presentes": 68367,
+  "vazios": 0,
+  "so_espacos": 0,
+  "sem_elemento": 1189,
+  "com_categoria": 0,
+  "titulos_vazios": 0
+ },
+ "programas": 69556
+}

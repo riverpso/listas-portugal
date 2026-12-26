@@ -1,0 +1,3443 @@
+{
+ "lista": "canais-ro",
+ "guia": "ro-epg.xml.gz",
+ "total_fonte": 263,
+ "aceites_teste_completo": 263,
+ "geo_pt_sem_teste_local": 0,
+ "incluidos_decisao": 0,
+ "geo_recusados": 0,
+ "recusados": 0,
+ "retidos_falhas": 0,
+ "excluidos_decisao": 0,
+ "canais": [
+  {
+   "nome": "Unbeaten Sports",
+   "tvg_id": "98cafb7f4b01848a967fda4bd2225bd7",
+   "stream": "https://jmp2.uk/rok-98cafb7f4b01848a967fda4bd2225bd7.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Curiosity Explora",
+   "tvg_id": "23cf98a043e9d1336c958e6b707f81dc",
+   "stream": "https://jmp2.uk/rok-23cf98a043e9d1336c958e6b707f81dc.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Dog Whisperer With Cesar Millan",
+   "tvg_id": "075852fcb99dfe2d55978f807de974ed",
+   "stream": "https://jmp2.uk/rok-075852fcb99dfe2d55978f807de974ed.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Love Nature English",
+   "tvg_id": "479fe0d11f3f5132a3f36b617547da3b",
+   "stream": "https://jmp2.uk/rok-479fe0d11f3f5132a3f36b617547da3b.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "MagellanTV Wildest",
+   "tvg_id": "0b88dcd80f6a5e838c83a67e7cfa4b3a",
+   "stream": "https://jmp2.uk/rok-0b88dcd80f6a5e838c83a67e7cfa4b3a.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Pet Collective",
+   "tvg_id": "69791edb54d953268aa8933e2cb29a32",
+   "stream": "https://jmp2.uk/rok-69791edb54d953268aa8933e2cb29a32.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "WildEarth",
+   "tvg_id": "7b9a45d26315568a98a2b136972bde8d",
+   "stream": "https://jmp2.uk/rok-7b9a45d26315568a98a2b136972bde8d.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Fairground AI TV",
+   "tvg_id": "b484db42f3d31b6dc2f604d453c694a0",
+   "stream": "https://jmp2.uk/rok-b484db42f3d31b6dc2f604d453c694a0.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Garfield",
+   "tvg_id": "c389cec44375fbb8881a2657daedf637",
+   "stream": "https://jmp2.uk/rok-c389cec44375fbb8881a2657daedf637.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Infantil",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Pitufo TV",
+   "tvg_id": "2bc36154da3310eaa692d0ea141ef8e0",
+   "stream": "https://jmp2.uk/rok-2bc36154da3310eaa692d0ea141ef8e0.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Infantil",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Sonic The Hedgehog",
+   "tvg_id": "498b53f6f63455bbba27754ceb5fcefc",
+   "stream": "https://jmp2.uk/rok-498b53f6f63455bbba27754ceb5fcefc.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Super Mario Brothers",
+   "tvg_id": "a3c405bfca9b525983054aa761b10dfb",
+   "stream": "https://jmp2.uk/rok-a3c405bfca9b525983054aa761b10dfb.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Crunchyroll",
+   "tvg_id": "307b3b9ea321539b9688148fc97a8bfd",
+   "stream": "https://jmp2.uk/rok-307b3b9ea321539b9688148fc97a8bfd.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "The Bob Ross Channel",
+   "tvg_id": "1d3f60995d80521882a379fc06e47679",
+   "stream": "https://jmp2.uk/rok-1d3f60995d80521882a379fc06e47679.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Bargain Hunt",
+   "tvg_id": "95f8b0c975d1ed29578b6d499928cbd1",
+   "stream": "https://jmp2.uk/rok-95f8b0c975d1ed29578b6d499928cbd1.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Mecum TV",
+   "tvg_id": "11b69d01eadbc0259b0d05042a49f842",
+   "stream": "https://jmp2.uk/rok-11b69d01eadbc0259b0d05042a49f842.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "PBS Antiques Roadshow",
+   "tvg_id": "856fca464da0544784204ba8f6161dac",
+   "stream": "https://jmp2.uk/rok-856fca464da0544784204ba8f6161dac.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Storage Wars by A&E",
+   "tvg_id": "091bf303c7fd2bc2ec6683b1dbbadae1",
+   "stream": "https://jmp2.uk/rok-091bf303c7fd2bc2ec6683b1dbbadae1.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FloRacing 24/7",
+   "tvg_id": "58e6bfd1c4819af32ead547dbc82e1f8",
+   "stream": "https://jmp2.uk/rok-58e6bfd1c4819af32ead547dbc82e1f8.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Highway Thru Hell",
+   "tvg_id": "0b8a86b44ef0780c3b3226a63be07e0f",
+   "stream": "https://jmp2.uk/rok-0b8a86b44ef0780c3b3226a63be07e0f.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Monster Jam",
+   "tvg_id": "a361d429db9e46665be277da42af89a4",
+   "stream": "https://jmp2.uk/rok-a361d429db9e46665be277da42af89a4.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "POWERNATION",
+   "tvg_id": "ca25dfba8ba45a1bb277c8b0ca8f56c4",
+   "stream": "https://jmp2.uk/rok-ca25dfba8ba45a1bb277c8b0ca8f56c4.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Bowling TV",
+   "tvg_id": "aefe55d5eb7e49a25b2c17513be6f1e1",
+   "stream": "https://jmp2.uk/rok-aefe55d5eb7e49a25b2c17513be6f1e1.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Triton Poker",
+   "tvg_id": "3b1bd759566ea4c0fe9d7d6eb354d23d",
+   "stream": "https://jmp2.uk/rok-3b1bd759566ea4c0fe9d7d6eb354d23d.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Super Simple Songs",
+   "tvg_id": "9aff620ece2457a3a7572886ecae0495",
+   "stream": "https://jmp2.uk/rok-9aff620ece2457a3a7572886ecae0495.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "ALF",
+   "tvg_id": "fac7a914e241bef68c80c2f6e549458e",
+   "stream": "https://jmp2.uk/rok-fac7a914e241bef68c80c2f6e549458e.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Always Funny Videos",
+   "tvg_id": "86c08261fc015a58866210bea63eb8f4",
+   "stream": "https://jmp2.uk/rok-86c08261fc015a58866210bea63eb8f4.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Caracol Mix",
+   "tvg_id": "c5c6a54fbd0328b108453e2537b7eee1",
+   "stream": "https://jmp2.uk/rok-c5c6a54fbd0328b108453e2537b7eee1.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Degrassi",
+   "tvg_id": "d89b6124edce5dc0a4dfe42a8026353a",
+   "stream": "https://jmp2.uk/rok-d89b6124edce5dc0a4dfe42a8026353a.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Ebony",
+   "tvg_id": "d0c6ac240cb8529992ee3340e5b7f102",
+   "stream": "https://jmp2.uk/rok-d0c6ac240cb8529992ee3340e5b7f102.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Fluffy TV",
+   "tvg_id": "5f6683cf9d615b5cb8b8545307bb86fb",
+   "stream": "https://jmp2.uk/rok-5f6683cf9d615b5cb8b8545307bb86fb.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Ghosts",
+   "tvg_id": "36d277b3bb5b51890d55fa2c72ccf324",
+   "stream": "https://jmp2.uk/rok-36d277b3bb5b51890d55fa2c72ccf324.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "GREAT Comedy",
+   "tvg_id": "efdf5e2effd5aa4cee1792593d9cc629",
+   "stream": "https://jmp2.uk/rok-efdf5e2effd5aa4cee1792593d9cc629.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Lifetime Love & Drama",
+   "tvg_id": "8d8befc9060e861eb1bdd5b21c0403b3",
+   "stream": "https://jmp2.uk/rok-8d8befc9060e861eb1bdd5b21c0403b3.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Séries",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "LOL Network",
+   "tvg_id": "52c137ae3cdc50768ad7ea3cdaf0f2f4",
+   "stream": "https://jmp2.uk/rok-52c137ae3cdc50768ad7ea3cdaf0f2f4.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Sam and Colby",
+   "tvg_id": "46967ee2691c134faa248a86293e9a0f",
+   "stream": "https://jmp2.uk/rok-46967ee2691c134faa248a86293e9a0f.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Stokes Twins",
+   "tvg_id": "be6338f82720cc9d9548acfa377a2aab",
+   "stream": "https://jmp2.uk/rok-be6338f82720cc9d9548acfa377a2aab.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "The Carol Burnett Show",
+   "tvg_id": "e3cd976116d5578ab9be32baa738ade2",
+   "stream": "https://jmp2.uk/rok-e3cd976116d5578ab9be32baa738ade2.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TV Amor",
+   "tvg_id": "bdb3cb29453a137748dfaeadae2f9d2b",
+   "stream": "https://jmp2.uk/rok-bdb3cb29453a137748dfaeadae2f9d2b.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "ViX Cine Club",
+   "tvg_id": "017397f76bae510a8a9800c4b94eaa40",
+   "stream": "https://jmp2.uk/rok-017397f76bae510a8a9800c4b94eaa40.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Hell's Kitchen | Kitchen Nightmares",
+   "tvg_id": "b8c4f2efe56a512890042011e5cc0884",
+   "stream": "https://jmp2.uk/rok-b8c4f2efe56a512890042011e5cc0884.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Estilo de vida",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Iron Chef",
+   "tvg_id": "692ba555e89934599480f8a076f3f949",
+   "stream": "https://jmp2.uk/rok-692ba555e89934599480f8a076f3f949.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Estilo de vida",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Iron Chef en español",
+   "tvg_id": "37ac7c2cc65f7fff8199119c422f7744",
+   "stream": "https://jmp2.uk/rok-37ac7c2cc65f7fff8199119c422f7744.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Estilo de vida",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "So... Real",
+   "tvg_id": "b41118f76d1a5abcb701b9cc0a035c5b",
+   "stream": "https://jmp2.uk/rok-b41118f76d1a5abcb701b9cc0a035c5b.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Archivos Forenses",
+   "tvg_id": "f668a99498363fe999f54cb097ae4163",
+   "stream": "https://jmp2.uk/rok-f668a99498363fe999f54cb097ae4163.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "COPS en Español",
+   "tvg_id": "5b18fd4082c85d698f6f71702d82be28",
+   "stream": "https://jmp2.uk/rok-5b18fd4082c85d698f6f71702d82be28.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Crímenes verdaderos",
+   "tvg_id": "c7fa77b283b35873aa6f08cf73d75b5f",
+   "stream": "https://jmp2.uk/rok-c7fa77b283b35873aa6f08cf73d75b5f.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Séries",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Dr. G: Medical Examiner",
+   "tvg_id": "845b77875b6056d192401e10949948d2",
+   "stream": "https://jmp2.uk/rok-845b77875b6056d192401e10949948d2.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FilmRise Mysteries",
+   "tvg_id": "16722bc43ef05012afa2297def830266",
+   "stream": "https://jmp2.uk/rok-16722bc43ef05012afa2297def830266.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FilmRise True Crime",
+   "tvg_id": "ebb810a8868251f18ac64056834c749a",
+   "stream": "https://jmp2.uk/rok-ebb810a8868251f18ac64056834c749a.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "First 48",
+   "tvg_id": "add7a09bd437e6598057a7c7fc55a81d",
+   "stream": "https://jmp2.uk/rok-add7a09bd437e6598057a7c7fc55a81d.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Forensic Files",
+   "tvg_id": "62945e18ab825bfd8b4995d9bd14917b",
+   "stream": "https://jmp2.uk/rok-62945e18ab825bfd8b4995d9bd14917b.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "JAIL",
+   "tvg_id": "645518dc5f92519688baed84d025b14e",
+   "stream": "https://jmp2.uk/rok-645518dc5f92519688baed84d025b14e.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Live PD: Presents",
+   "tvg_id": "b3ad0323cd466f4bb0c04ef9bee54543",
+   "stream": "https://jmp2.uk/rok-b3ad0323cd466f4bb0c04ef9bee54543.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Real Crime",
+   "tvg_id": "cc72c25b76295e07862192d21bbff05b",
+   "stream": "https://jmp2.uk/rok-cc72c25b76295e07862192d21bbff05b.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Séries",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Runtime Sangre Fría",
+   "tvg_id": "c39d021ed8c95682a82ce6077ac0ab47",
+   "stream": "https://jmp2.uk/rok-c39d021ed8c95682a82ce6077ac0ab47.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Unsolved Mysteries",
+   "tvg_id": "4ecf313b40975382b983c183bf7d86f0",
+   "stream": "https://jmp2.uk/rok-4ecf313b40975382b983c183bf7d86f0.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Britbox Mysteries",
+   "tvg_id": "0141916713c53d074650f14e2c9ff61e",
+   "stream": "https://jmp2.uk/rok-0141916713c53d074650f14e2c9ff61e.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Los asesinatos de Midsomer",
+   "tvg_id": "b1c18b035b9f77a0cfeb169a61a8cc82",
+   "stream": "https://jmp2.uk/rok-b1c18b035b9f77a0cfeb169a61a8cc82.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Mórbido TV",
+   "tvg_id": "a46e0aed15be88afdbc560324da36d60",
+   "stream": "https://jmp2.uk/rok-a46e0aed15be88afdbc560324da36d60.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Astro Ciencia",
+   "tvg_id": "3ee48530e00e0abe8eb40c71fc819aa0",
+   "stream": "https://jmp2.uk/rok-3ee48530e00e0abe8eb40c71fc819aa0.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Kelsi Davies: Paranormal Investigations",
+   "tvg_id": "004bc9ca41ae0ffb848a75f33b34ad4a",
+   "stream": "https://jmp2.uk/rok-004bc9ca41ae0ffb848a75f33b34ad4a.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Naturaleza Salvaje",
+   "tvg_id": "098bce44be895630a3e437516fe70853",
+   "stream": "https://jmp2.uk/rok-098bce44be895630a3e437516fe70853.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Nature Moments",
+   "tvg_id": "b182852fa5860ed0017de42c7b9ce05a",
+   "stream": "https://jmp2.uk/rok-b182852fa5860ed0017de42c7b9ce05a.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Paranormal Chronicles",
+   "tvg_id": "62fc9a6990970240178dae0203ef63e8",
+   "stream": "https://jmp2.uk/rok-62fc9a6990970240178dae0203ef63e8.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TruBlu Crime Channel",
+   "tvg_id": "aee4056540505e84a2196b4d2263b745",
+   "stream": "https://jmp2.uk/rok-aee4056540505e84a2196b4d2263b745.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Séries",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Space Live",
+   "tvg_id": "4d62b7d4fc91fbc2b528eb10857d7ab8",
+   "stream": "https://jmp2.uk/rok-4d62b7d4fc91fbc2b528eb10857d7ab8.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "This Old House",
+   "tvg_id": "7e9fe2b4c7ba5869af6d60adbf4b7c86",
+   "stream": "https://jmp2.uk/rok-7e9fe2b4c7ba5869af6d60adbf4b7c86.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "This Old House Classic",
+   "tvg_id": "c7825e03df4a5bf4bdc87d65b7e3cdbb",
+   "stream": "https://jmp2.uk/rok-c7825e03df4a5bf4bdc87d65b7e3cdbb.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "This Old House Shorts",
+   "tvg_id": "ccfcc3307fa908684a95bf9643b1b935",
+   "stream": "https://jmp2.uk/rok-ccfcc3307fa908684a95bf9643b1b935.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "EarthDay 365",
+   "tvg_id": "0a4f2ecbb9d3f127aa5fc5f31be22842",
+   "stream": "https://jmp2.uk/rok-0a4f2ecbb9d3f127aa5fc5f31be22842.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Dove",
+   "tvg_id": "d93912b4b21158fd95af2ceb8979c586",
+   "stream": "https://jmp2.uk/rok-d93912b4b21158fd95af2ceb8979c586.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Joel Osteen Network",
+   "tvg_id": "e35e1503bdf85e0fbb406b4663137473",
+   "stream": "https://jmp2.uk/rok-e35e1503bdf85e0fbb406b4663137473.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "BUZZR",
+   "tvg_id": "562baf35c5da56cc91cdea41537b43f9",
+   "stream": "https://jmp2.uk/rok-562baf35c5da56cc91cdea41537b43f9.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Let's Make a Deal",
+   "tvg_id": "ffe5d9e0480d1c5e1dcead3abd966ac7",
+   "stream": "https://jmp2.uk/rok-ffe5d9e0480d1c5e1dcead3abd966ac7.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Supermarket Sweep",
+   "tvg_id": "62b4eba68f3051c68d2beb22dc94ebbc",
+   "stream": "https://jmp2.uk/rok-62b4eba68f3051c68d2beb22dc94ebbc.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "The Price Is Right: The Barker Era",
+   "tvg_id": "4ad47ace83b25065955adca3f8e9bdcf",
+   "stream": "https://jmp2.uk/rok-4ad47ace83b25065955adca3f8e9bdcf.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "World Of Love Island",
+   "tvg_id": "dacd8aab4ff68232ed9d452aa706e2e6",
+   "stream": "https://jmp2.uk/rok-dacd8aab4ff68232ed9d452aa706e2e6.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Preston & Brianna",
+   "tvg_id": "e88ce0afc4f05acc1c35e625128c43e5",
+   "stream": "https://jmp2.uk/rok-e88ce0afc4f05acc1c35e625128c43e5.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "The Doctors",
+   "tvg_id": "1a2266aeb6892914c687ebb3b58c2324",
+   "stream": "https://jmp2.uk/rok-1a2266aeb6892914c687ebb3b58c2324.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Untold Stories Of The ER",
+   "tvg_id": "28b13463c3cf9b26eb0f87ff11c2a8ec",
+   "stream": "https://jmp2.uk/rok-28b13463c3cf9b26eb0f87ff11c2a8ec.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Lionsgate Holiday Collection",
+   "tvg_id": "7172d686bbbc0f65bca3ecb0b8661e28",
+   "stream": "https://jmp2.uk/rok-7172d686bbbc0f65bca3ecb0b8661e28.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Places & Spaces",
+   "tvg_id": "65506c44c9535b3787d255f333e7b1f7",
+   "stream": "https://jmp2.uk/rok-65506c44c9535b3787d255f333e7b1f7.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Danger TV",
+   "tvg_id": "f453cee9c6f4a39304c55c5993e44070",
+   "stream": "https://jmp2.uk/rok-f453cee9c6f4a39304c55c5993e44070.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FreeTV Terror",
+   "tvg_id": "624f67e783acee9909159694148f04bc",
+   "stream": "https://jmp2.uk/rok-624f67e783acee9909159694148f04bc.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Lassie",
+   "tvg_id": "8c36c765b4415db78a85078c37df4a5f",
+   "stream": "https://jmp2.uk/rok-8c36c765b4415db78a85078c37df4a5f.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Mi Miedo Canal",
+   "tvg_id": "3030ce6ed7c092f0b6780f05d10405f9",
+   "stream": "https://jmp2.uk/rok-3030ce6ed7c092f0b6780f05d10405f9.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Scares by Shudder",
+   "tvg_id": "349e0f0840cf21b888bff327b41a2413",
+   "stream": "https://jmp2.uk/rok-349e0f0840cf21b888bff327b41a2413.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Dreamfair",
+   "tvg_id": "1d217afd4368f6d221c9b4190be34382",
+   "stream": "https://jmp2.uk/rok-1d217afd4368f6d221c9b4190be34382.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FreeTV Hits",
+   "tvg_id": "842a871b7e9a7817c72209b689e43254",
+   "stream": "https://jmp2.uk/rok-842a871b7e9a7817c72209b689e43254.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "iHeartCountry Classics",
+   "tvg_id": "3395d3b6c6e895a495fd12a2c719b21c",
+   "stream": "https://jmp2.uk/rok-3395d3b6c6e895a495fd12a2c719b21c.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "LaMúsica TV",
+   "tvg_id": "17ee6c346f0888dbb217971516686d56",
+   "stream": "https://jmp2.uk/rok-17ee6c346f0888dbb217971516686d56.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Shades of Black",
+   "tvg_id": "34e2d8f442ab5fa3aed29436c2f8ed63",
+   "stream": "https://jmp2.uk/rok-34e2d8f442ab5fa3aed29436c2f8ed63.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TikTok Radio",
+   "tvg_id": "8e04e4c0e2cd5fe49b087a6ce5fd0d91",
+   "stream": "https://jmp2.uk/rok-8e04e4c0e2cd5fe49b087a6ce5fd0d91.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "ABC7 Sarasota",
+   "tvg_id": "50b18dea9c5c51568c1343fcd3d88ec9",
+   "stream": "https://jmp2.uk/rok-50b18dea9c5c51568c1343fcd3d88ec9.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Arizona's Family",
+   "tvg_id": "ec2faed50af3503e934f0c342a7952fe",
+   "stream": "https://jmp2.uk/rok-ec2faed50af3503e934f0c342a7952fe.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Atlanta News First",
+   "tvg_id": "1672824c4fd55e5dbfcb57f147910270",
+   "stream": "https://jmp2.uk/rok-1672824c4fd55e5dbfcb57f147910270.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Azteca Noticias",
+   "tvg_id": "46eb1feb60da2bc45bee66f313b564de",
+   "stream": "https://jmp2.uk/rok-46eb1feb60da2bc45bee66f313b564de.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "C4 en Alerta",
+   "tvg_id": "5cbb91d07dbd5b92ae3ef3e37be7f2ce",
+   "stream": "https://jmp2.uk/rok-5cbb91d07dbd5b92ae3ef3e37be7f2ce.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "CBC News",
+   "tvg_id": "8db0f9f4abf6542ba95f97a545f98513",
+   "stream": "https://jmp2.uk/rok-8db0f9f4abf6542ba95f97a545f98513.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Channel 3 Eyewitness News",
+   "tvg_id": "307cbde3d30957828ff68b3b979d6958",
+   "stream": "https://jmp2.uk/rok-307cbde3d30957828ff68b3b979d6958.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Cleveland 19 News Plus",
+   "tvg_id": "d0d9af56b7735c318b66afe21089d028",
+   "stream": "https://jmp2.uk/rok-d0d9af56b7735c318b66afe21089d028.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Estrella News",
+   "tvg_id": "0af429c36c6b517e8df2025e809b3964",
+   "stream": "https://jmp2.uk/rok-0af429c36c6b517e8df2025e809b3964.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Estrella TV",
+   "tvg_id": "91dff2b8a62b5fe1bdf64de721032cba",
+   "stream": "https://jmp2.uk/rok-91dff2b8a62b5fe1bdf64de721032cba.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Euronews Español",
+   "tvg_id": "8acb4f9b8a255216966db355daaa1749",
+   "stream": "https://jmp2.uk/rok-8acb4f9b8a255216966db355daaa1749.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Euronews World",
+   "tvg_id": "dafd06b712a35fbe9935d4c04c2e8b53",
+   "stream": "https://jmp2.uk/rok-dafd06b712a35fbe9935d4c04c2e8b53.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "First Alert 4 St. Louis",
+   "tvg_id": "e8f8972f377a598590592ecd079e7cc4",
+   "stream": "https://jmp2.uk/rok-e8f8972f377a598590592ecd079e7cc4.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FOX Weather",
+   "tvg_id": "0838d5ccb1d5564d98fb804ab314c85e",
+   "stream": "https://jmp2.uk/rok-0838d5ccb1d5564d98fb804ab314c85e.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "KPTV FOX 12 Oregon News",
+   "tvg_id": "5c8d77c2f6b85da3a7e74223b769ef5c",
+   "stream": "https://jmp2.uk/rok-5c8d77c2f6b85da3a7e74223b769ef5c.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Law & Crime",
+   "tvg_id": "8ba514251e1a58b7b53368177baa1041",
+   "stream": "https://jmp2.uk/rok-8ba514251e1a58b7b53368177baa1041.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Séries",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "LiveNOW from FOX",
+   "tvg_id": "f9c0d48b540a55dcb98b04d2cc8abf25",
+   "stream": "https://jmp2.uk/rok-f9c0d48b540a55dcb98b04d2cc8abf25.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "N+ Univision 24/7",
+   "tvg_id": "5a28fbf15c135b51b3638e8bd02d6577",
+   "stream": "https://jmp2.uk/rok-5a28fbf15c135b51b3638e8bd02d6577.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "News 12 New York",
+   "tvg_id": "6abe7dcc96d5d834853c8d1c93d97230",
+   "stream": "https://jmp2.uk/rok-6abe7dcc96d5d834853c8d1c93d97230.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Newsmax 2",
+   "tvg_id": "28844a800a4e54909eec9695aa3762b2",
+   "stream": "https://jmp2.uk/rok-28844a800a4e54909eec9695aa3762b2.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Noticias Telemundo AHORA",
+   "tvg_id": "e6f5a623c45d5757a50e602eb0591f62",
+   "stream": "https://jmp2.uk/rok-e6f5a623c45d5757a50e602eb0591f62.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "OAN Plus",
+   "tvg_id": "e29e205ea1fb529f996ad862a2d6724e",
+   "stream": "https://jmp2.uk/rok-e29e205ea1fb529f996ad862a2d6724e.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "RCN Noticias",
+   "tvg_id": "a9aae4e62e6fd8e401033cd14ceeaaa2",
+   "stream": "https://jmp2.uk/rok-a9aae4e62e6fd8e401033cd14ceeaaa2.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Scripps News",
+   "tvg_id": "d3f36d4a35fa5f40a24b96a51556b9b5",
+   "stream": "https://jmp2.uk/rok-d3f36d4a35fa5f40a24b96a51556b9b5.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Telediario Now",
+   "tvg_id": "ceb64d994c7756c2a8f09ace94c3e43f",
+   "stream": "https://jmp2.uk/rok-ceb64d994c7756c2a8f09ace94c3e43f.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "WBTV News 3",
+   "tvg_id": "bf7ee95e6a905222a1d24174120cc106",
+   "stream": "https://jmp2.uk/rok-bf7ee95e6a905222a1d24174120cc106.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "WSMV 4 News",
+   "tvg_id": "d53b1fb8c41f574387cde82d084515ea",
+   "stream": "https://jmp2.uk/rok-d53b1fb8c41f574387cde82d084515ea.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "BABY SHARK TV",
+   "tvg_id": "40d73ba5be775428a377908b02033b4c",
+   "stream": "https://jmp2.uk/rok-40d73ba5be775428a377908b02033b4c.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Infantil",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Like Nastya",
+   "tvg_id": "c0de867f29485305b9197b14cd08240f",
+   "stream": "https://jmp2.uk/rok-c0de867f29485305b9197b14cd08240f.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Moonbug Kids",
+   "tvg_id": "b5cde121f98257329346020e2a60295a",
+   "stream": "https://jmp2.uk/rok-b5cde121f98257329346020e2a60295a.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Infantil",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Ninja Kidz TV",
+   "tvg_id": "9dd23031622757d1944e4782b2a192ef",
+   "stream": "https://jmp2.uk/rok-9dd23031622757d1944e4782b2a192ef.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Ryan and Friends",
+   "tvg_id": "d1bfe824cfee5369a493d7a8bbd96ec1",
+   "stream": "https://jmp2.uk/rok-d1bfe824cfee5369a493d7a8bbd96ec1.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Haunt TV",
+   "tvg_id": "285f3ba210e8561fa5261af0871ace90",
+   "stream": "https://jmp2.uk/rok-285f3ba210e8561fa5261af0871ace90.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "CW Presents WWE NXT",
+   "tvg_id": "ac0caef9123a35df3b884b139340a597",
+   "stream": "https://jmp2.uk/rok-ac0caef9123a35df3b884b139340a597.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Cine Romantico",
+   "tvg_id": "79eb3a43680e5a9f9689fee074502a3b",
+   "stream": "https://jmp2.uk/rok-79eb3a43680e5a9f9689fee074502a3b.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "SPARK TV",
+   "tvg_id": "eb1dbd690001553eacdf32d7b155b933",
+   "stream": "https://jmp2.uk/rok-eb1dbd690001553eacdf32d7b155b933.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "ViX Novelas de romance",
+   "tvg_id": "396f57d10b5d5ec98648f810dcbe1f11",
+   "stream": "https://jmp2.uk/rok-396f57d10b5d5ec98648f810dcbe1f11.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Séries",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Amazon Live",
+   "tvg_id": "59f34ca303a95065f9c740f1763db945",
+   "stream": "https://jmp2.uk/rok-59f34ca303a95065f9c740f1763db945.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Estilo de vida",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "QVC en Español",
+   "tvg_id": "89388f7d7bf2910da37d47fa897096bd",
+   "stream": "https://jmp2.uk/rok-89388f7d7bf2910da37d47fa897096bd.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Estilo de vida",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Bassmaster",
+   "tvg_id": "9210a8fbeab66e9d1ce20c187804ee7d",
+   "stream": "https://jmp2.uk/rok-9210a8fbeab66e9d1ce20c187804ee7d.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Baywatch",
+   "tvg_id": "ab47c5037be851e6a929a4d09daafeac",
+   "stream": "https://jmp2.uk/rok-ab47c5037be851e6a929a4d09daafeac.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Billiard TV",
+   "tvg_id": "0b4814b9a5e53029e2b9aba64ddc1df0",
+   "stream": "https://jmp2.uk/rok-0b4814b9a5e53029e2b9aba64ddc1df0.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "CHGO Sports",
+   "tvg_id": "b238edf1869657abb47970bc9b7bfce1",
+   "stream": "https://jmp2.uk/rok-b238edf1869657abb47970bc9b7bfce1.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Cindie TV",
+   "tvg_id": "42f8b22cbf239c576a05fe9a2f2a8233",
+   "stream": "https://jmp2.uk/rok-42f8b22cbf239c576a05fe9a2f2a8233.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "DEPORTES ESTRELLATV",
+   "tvg_id": "b3c06fdf730b2bc048507d096111d6c5",
+   "stream": "https://jmp2.uk/rok-b3c06fdf730b2bc048507d096111d6c5.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "DraftKings",
+   "tvg_id": "5976983fa00953dab911a0ebea932943",
+   "stream": "https://jmp2.uk/rok-5976983fa00953dab911a0ebea932943.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "El Rey Rebel",
+   "tvg_id": "31d5929928835b90af7bee669e6dd217",
+   "stream": "https://jmp2.uk/rok-31d5929928835b90af7bee669e6dd217.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Electric Now",
+   "tvg_id": "15cc44e50d8453e18f21ea37713319c5",
+   "stream": "https://jmp2.uk/rok-15cc44e50d8453e18f21ea37713319c5.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FILMEX",
+   "tvg_id": "1e2a4ec82eb65f729ad7484337c0bcd4",
+   "stream": "https://jmp2.uk/rok-1e2a4ec82eb65f729ad7484337c0bcd4.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FILMEX Clásico",
+   "tvg_id": "50cd4d6c632d5172834eb5b77fa395c6",
+   "stream": "https://jmp2.uk/rok-50cd4d6c632d5172834eb5b77fa395c6.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FilmRise Western",
+   "tvg_id": "c5a72a598a355db4b1781ca075280773",
+   "stream": "https://jmp2.uk/rok-c5a72a598a355db4b1781ca075280773.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FOX Sports",
+   "tvg_id": "0fc01f1136055d89bae495ba92eff445",
+   "stream": "https://jmp2.uk/rok-0fc01f1136055d89bae495ba92eff445.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FreeTV Acción",
+   "tvg_id": "9fc6583c28985e15b3f05b46f5d77957",
+   "stream": "https://jmp2.uk/rok-9fc6583c28985e15b3f05b46f5d77957.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FreeTV Asia",
+   "tvg_id": "9b3f0b588b03c9126a053d3eebfc58db",
+   "stream": "https://jmp2.uk/rok-9b3f0b588b03c9126a053d3eebfc58db.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FreeTV Clásico",
+   "tvg_id": "b29445028909978c06411a954c4b955e",
+   "stream": "https://jmp2.uk/rok-b29445028909978c06411a954c4b955e.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Fubo Sports Network",
+   "tvg_id": "b4273871759a5631bd536d2214f175e5",
+   "stream": "https://jmp2.uk/rok-b4273871759a5631bd536d2214f175e5.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FUEL TV",
+   "tvg_id": "10b859e5e8a1e710680c11dfdfb85c11",
+   "stream": "https://jmp2.uk/rok-10b859e5e8a1e710680c11dfdfb85c11.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "In The Heat of the Night",
+   "tvg_id": "108bd1c824eaca47592ec02c00f0a18a",
+   "stream": "https://jmp2.uk/rok-108bd1c824eaca47592ec02c00f0a18a.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Maverick Black Cinema",
+   "tvg_id": "834e2a09799752b3be7ecaab726b7242",
+   "stream": "https://jmp2.uk/rok-834e2a09799752b3be7ecaab726b7242.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Movie Hub",
+   "tvg_id": "d32267711c6a5cf36520716c96b5b3fa",
+   "stream": "https://jmp2.uk/rok-d32267711c6a5cf36520716c96b5b3fa.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Movie Hub Action",
+   "tvg_id": "c5cbd4129753f5732d7160596440404f",
+   "stream": "https://jmp2.uk/rok-c5cbd4129753f5732d7160596440404f.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "NHRA TV",
+   "tvg_id": "82bd10ceb52152a7adb6bdc5d776e794",
+   "stream": "https://jmp2.uk/rok-82bd10ceb52152a7adb6bdc5d776e794.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Pam Grier's Soul Flix",
+   "tvg_id": "e7b30e2a58409242100d0edd2bfebbfd",
+   "stream": "https://jmp2.uk/rok-e7b30e2a58409242100d0edd2bfebbfd.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "PFL MMA",
+   "tvg_id": "e46ac8cd0299b4c5f1403d999a432561",
+   "stream": "https://jmp2.uk/rok-e46ac8cd0299b4c5f1403d999a432561.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "PHLY Sports",
+   "tvg_id": "9ec48964d9b9502396f19fcb3a527074",
+   "stream": "https://jmp2.uk/rok-9ec48964d9b9502396f19fcb3a527074.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "PopCorn Central",
+   "tvg_id": "a208207740dabd5e846e107b84db9123",
+   "stream": "https://jmp2.uk/rok-a208207740dabd5e846e107b84db9123.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Red Bull TV",
+   "tvg_id": "c5e8a74546771de365652cd053f73351",
+   "stream": "https://jmp2.uk/rok-c5e8a74546771de365652cd053f73351.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Ski & Snowboard World Cup",
+   "tvg_id": "fce0a9a6ddc2ab7d44ecfea7037180b3",
+   "stream": "https://jmp2.uk/rok-fce0a9a6ddc2ab7d44ecfea7037180b3.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "SPORTSGRID",
+   "tvg_id": "62f1cd0d4c395a2a8ab72cff688666a0",
+   "stream": "https://jmp2.uk/rok-62f1cd0d4c395a2a8ab72cff688666a0.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Stargate",
+   "tvg_id": "11c7c3660c6b6f18a21838fd404a7a1d",
+   "stream": "https://jmp2.uk/rok-11c7c3660c6b6f18a21838fd404a7a1d.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Swerve Combat",
+   "tvg_id": "8c48bcf59acd57779977b83a41fac919",
+   "stream": "https://jmp2.uk/rok-8c48bcf59acd57779977b83a41fac919.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Swerve Sports Talk",
+   "tvg_id": "8886bc5cea175ba011a228c63b22e0d5",
+   "stream": "https://jmp2.uk/rok-8886bc5cea175ba011a228c63b22e0d5.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Swerve Women’s Sports",
+   "tvg_id": "51dea927355343df5a6f26545d07adc8",
+   "stream": "https://jmp2.uk/rok-51dea927355343df5a6f26545d07adc8.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Team USA TV",
+   "tvg_id": "257afd66cee15a1ca2125fc377e87cc2",
+   "stream": "https://jmp2.uk/rok-257afd66cee15a1ca2125fc377e87cc2.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TNA Wrestling Channel",
+   "tvg_id": "6d8659091f745b8b864f438f06c56fae",
+   "stream": "https://jmp2.uk/rok-6d8659091f745b8b864f438f06c56fae.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Todo Cine",
+   "tvg_id": "b015fcbafb496320954672321e746f8a",
+   "stream": "https://jmp2.uk/rok-b015fcbafb496320954672321e746f8a.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Top Rank Classics",
+   "tvg_id": "c0b79a332cfd90b8eeb6d4a0dcb63674",
+   "stream": "https://jmp2.uk/rok-c0b79a332cfd90b8eeb6d4a0dcb63674.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Universal Westerns",
+   "tvg_id": "8346cc0f3d415e39875fca80b67fd951",
+   "stream": "https://jmp2.uk/rok-8346cc0f3d415e39875fca80b67fd951.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "ViX Lo Mejor de Liga MX",
+   "tvg_id": "35633f08c98857cb9e85c91eae17c0d5",
+   "stream": "https://jmp2.uk/rok-35633f08c98857cb9e85c91eae17c0d5.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Women's Sports Network",
+   "tvg_id": "11f70f2cc59750f4ad9a019d72ad17b1",
+   "stream": "https://jmp2.uk/rok-11f70f2cc59750f4ad9a019d72ad17b1.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Xena",
+   "tvg_id": "302d8d86738c0ab83d0ca3a5e2df3492",
+   "stream": "https://jmp2.uk/rok-302d8d86738c0ab83d0ca3a5e2df3492.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Z Nation",
+   "tvg_id": "f99fa811e587e924c1aeebfe3d7f575f",
+   "stream": "https://jmp2.uk/rok-f99fa811e587e924c1aeebfe3d7f575f.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "123GO! Español",
+   "tvg_id": "ec0039d409733d4b5c562980a3e1a21e",
+   "stream": "https://jmp2.uk/rok-ec0039d409733d4b5c562980a3e1a21e.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Acorn TV Mysteries",
+   "tvg_id": "fb8579bf16248ce630f42f129ed2e8d5",
+   "stream": "https://jmp2.uk/rok-fb8579bf16248ce630f42f129ed2e8d5.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Addicta TV",
+   "tvg_id": "39828aa713b8fbc2a21f1905e3ffc65c",
+   "stream": "https://jmp2.uk/rok-39828aa713b8fbc2a21f1905e3ffc65c.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "America's Got Talent",
+   "tvg_id": "3580b15015379c4256440b0e119d46ed",
+   "stream": "https://jmp2.uk/rok-3580b15015379c4256440b0e119d46ed.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "American Ninja Warrior",
+   "tvg_id": "eec9d131b4095083a23c485d804c8b2d",
+   "stream": "https://jmp2.uk/rok-eec9d131b4095083a23c485d804c8b2d.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Ancient Aliens",
+   "tvg_id": "fe08b9ce5c80c8a52c5253d026d9395c",
+   "stream": "https://jmp2.uk/rok-fe08b9ce5c80c8a52c5253d026d9395c.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "AYM Sports 3 USA",
+   "tvg_id": "45d1a1d195389ccd95894d31b7d8627d",
+   "stream": "https://jmp2.uk/rok-45d1a1d195389ccd95894d31b7d8627d.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Desporto",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Azteca Internacional",
+   "tvg_id": "5e709cfe55d955ec899903cde681a5a4",
+   "stream": "https://jmp2.uk/rok-5e709cfe55d955ec899903cde681a5a4.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Barça 24H",
+   "tvg_id": "b3eb95a883bfcd7b458d9ec965cedb35",
+   "stream": "https://jmp2.uk/rok-b3eb95a883bfcd7b458d9ec965cedb35.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "BBC Drama",
+   "tvg_id": "b303cec301d263aec839829966112628",
+   "stream": "https://jmp2.uk/rok-b303cec301d263aec839829966112628.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Séries",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Best of Dr. Phil",
+   "tvg_id": "6d4ae9d9d0df5122a0811cff961b24b2",
+   "stream": "https://jmp2.uk/rok-6d4ae9d9d0df5122a0811cff961b24b2.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Braxton Family Values",
+   "tvg_id": "83d43dc731781826c0e004c1fa879a5f",
+   "stream": "https://jmp2.uk/rok-83d43dc731781826c0e004c1fa879a5f.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Camino al Cielo",
+   "tvg_id": "b602b0edb0cd58a5a5be2b7554166c07",
+   "stream": "https://jmp2.uk/rok-b602b0edb0cd58a5a5be2b7554166c07.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Canal ViX",
+   "tvg_id": "e3823bb513585861904499a21a736c4f",
+   "stream": "https://jmp2.uk/rok-e3823bb513585861904499a21a736c4f.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Candyjar",
+   "tvg_id": "e9d183acab06314b2bcddbb7ed391e70",
+   "stream": "https://jmp2.uk/rok-e9d183acab06314b2bcddbb7ed391e70.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Caso Cerrado",
+   "tvg_id": "0de9839c79b758589c580dcdd4b40a8a",
+   "stream": "https://jmp2.uk/rok-0de9839c79b758589c580dcdd4b40a8a.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Chaos on Cam by A&E",
+   "tvg_id": "99e44ea6699928b32c444dce774b9b32",
+   "stream": "https://jmp2.uk/rok-99e44ea6699928b32c444dce774b9b32.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Cheaters",
+   "tvg_id": "363301aa078e555ebd034290488bc9cf",
+   "stream": "https://jmp2.uk/rok-363301aa078e555ebd034290488bc9cf.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Cheaters en español",
+   "tvg_id": "12bb30f85cfc69e4cfaa54c11d3d72ed",
+   "stream": "https://jmp2.uk/rok-12bb30f85cfc69e4cfaa54c11d3d72ed.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Cine en Español",
+   "tvg_id": "a4c928aa7928e5703f2918ef18904463",
+   "stream": "https://jmp2.uk/rok-a4c928aa7928e5703f2918ef18904463.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Complex TV",
+   "tvg_id": "2a243861dea754eabb13a92e1106a4af",
+   "stream": "https://jmp2.uk/rok-2a243861dea754eabb13a92e1106a4af.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Confess by Nosey",
+   "tvg_id": "390053bfbc6858999cb0d6354b57d938",
+   "stream": "https://jmp2.uk/rok-390053bfbc6858999cb0d6354b57d938.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Cuando Los Angeles Caen",
+   "tvg_id": "a61227fe8ede21ffc0e223763ccbe42f",
+   "stream": "https://jmp2.uk/rok-a61227fe8ede21ffc0e223763ccbe42f.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "El Señor de los Cielos",
+   "tvg_id": "5ae9fb0c6e015b0d951063f6a6b39ee5",
+   "stream": "https://jmp2.uk/rok-5ae9fb0c6e015b0d951063f6a6b39ee5.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "EMOCIÓN ATRES TV",
+   "tvg_id": "770c7e1794505869b1ce94c84905ecea",
+   "stream": "https://jmp2.uk/rok-770c7e1794505869b1ce94c84905ecea.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FGTeeV",
+   "tvg_id": "e63d49e8acd7557596d091b3fa262999",
+   "stream": "https://jmp2.uk/rok-e63d49e8acd7557596d091b3fa262999.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FilmRise British TV",
+   "tvg_id": "dead0e7a46da533c94c61c8710ef3418",
+   "stream": "https://jmp2.uk/rok-dead0e7a46da533c94c61c8710ef3418.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FilmRise Classic TV",
+   "tvg_id": "e2e10d08139b56aba73a448f5555b6fd",
+   "stream": "https://jmp2.uk/rok-e2e10d08139b56aba73a448f5555b6fd.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FilmRise Creators",
+   "tvg_id": "067e6b6fa36352ad8984a8d97c9a39d4",
+   "stream": "https://jmp2.uk/rok-067e6b6fa36352ad8984a8d97c9a39d4.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FilmRise Free Movies",
+   "tvg_id": "d6f71998860459eca1bed73db5988330",
+   "stream": "https://jmp2.uk/rok-d6f71998860459eca1bed73db5988330.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FilmRise Series gratis",
+   "tvg_id": "4010582bb66b58a69151a4f552de0823",
+   "stream": "https://jmp2.uk/rok-4010582bb66b58a69151a4f552de0823.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FreeTV Estelar",
+   "tvg_id": "beb2be3222295798a8828458bea458ba",
+   "stream": "https://jmp2.uk/rok-beb2be3222295798a8828458bea458ba.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "FreeTV Sureño",
+   "tvg_id": "59d2dbddc997559bb7b689a7c887cba4",
+   "stream": "https://jmp2.uk/rok-59d2dbddc997559bb7b689a7c887cba4.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Ghost Hunters",
+   "tvg_id": "e3a9171a7b9155ca89ba9f7f3e1a6bde",
+   "stream": "https://jmp2.uk/rok-e3a9171a7b9155ca89ba9f7f3e1a6bde.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Grit Xtra",
+   "tvg_id": "923cd8e7aa1e5a5898aad41fdf6a0f0f",
+   "stream": "https://jmp2.uk/rok-923cd8e7aa1e5a5898aad41fdf6a0f0f.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Growing Up Hip Hop WeTV",
+   "tvg_id": "a4d5fe37a0f5592dee5dbbb242d73fac",
+   "stream": "https://jmp2.uk/rok-a4d5fe37a0f5592dee5dbbb242d73fac.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Highway to Heaven",
+   "tvg_id": "dcecb48012b5c99824cb0b1667f4499c",
+   "stream": "https://jmp2.uk/rok-dcecb48012b5c99824cb0b1667f4499c.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Historias De Corazón",
+   "tvg_id": "3d9533a38c75251909c7ad0cd2e8ee71",
+   "stream": "https://jmp2.uk/rok-3d9533a38c75251909c7ad0cd2e8ee71.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Documentários",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Hot Ones",
+   "tvg_id": "fb29ccf15bc8583ca1db8c42902eeae8",
+   "stream": "https://jmp2.uk/rok-fb29ccf15bc8583ca1db8c42902eeae8.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Ideas en 5 Minutos",
+   "tvg_id": "3b429c397049f50787f4e75bbda14bab",
+   "stream": "https://jmp2.uk/rok-3b429c397049f50787f4e75bbda14bab.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "iShowSpeed TV",
+   "tvg_id": "0597d2a4b388b1497a9bf48812e5d070",
+   "stream": "https://jmp2.uk/rok-0597d2a4b388b1497a9bf48812e5d070.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Johnny Carson TV",
+   "tvg_id": "92b50144a69f5862a6d398c478fa6aa0",
+   "stream": "https://jmp2.uk/rok-92b50144a69f5862a6d398c478fa6aa0.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Estilo de vida",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Jorge Ramos: Asi Veo Las Cosas",
+   "tvg_id": "69e286e45a360c02a5966c668726172f",
+   "stream": "https://jmp2.uk/rok-69e286e45a360c02a5966c668726172f.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "JoySauce Network",
+   "tvg_id": "c286329d1f29a733310084d34ad01f3c",
+   "stream": "https://jmp2.uk/rok-c286329d1f29a733310084d34ad01f3c.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Latinus",
+   "tvg_id": "97db4de8d8568332f9743c3999e67b3e",
+   "stream": "https://jmp2.uk/rok-97db4de8d8568332f9743c3999e67b3e.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Life with Derek",
+   "tvg_id": "223627443ebe5007b1b9461cc1ea297e",
+   "stream": "https://jmp2.uk/rok-223627443ebe5007b1b9461cc1ea297e.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Mi Raza Canal",
+   "tvg_id": "91dded32965096a401ea15f3c9b86c81",
+   "stream": "https://jmp2.uk/rok-91dded32965096a401ea15f3c9b86c81.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Mi Raza Canal Plus",
+   "tvg_id": "bb4cb7662f7c1da1e9a46f9e398d57fa",
+   "stream": "https://jmp2.uk/rok-bb4cb7662f7c1da1e9a46f9e398d57fa.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Midsomer Murders",
+   "tvg_id": "d1e4e369eda359c897e1fdfd8286b19b",
+   "stream": "https://jmp2.uk/rok-d1e4e369eda359c897e1fdfd8286b19b.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "MrBeast",
+   "tvg_id": "bcd2f34b280f5bae874ed3b487a96e96",
+   "stream": "https://jmp2.uk/rok-bcd2f34b280f5bae874ed3b487a96e96.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Murdoch Mysteries",
+   "tvg_id": "93f5a4f02ad22cf28104ffc6726e9e82",
+   "stream": "https://jmp2.uk/rok-93f5a4f02ad22cf28104ffc6726e9e82.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "My Time Movie Network",
+   "tvg_id": "be3c81de355c56f89cbf99301735cfd2",
+   "stream": "https://jmp2.uk/rok-be3c81de355c56f89cbf99301735cfd2.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Nosey",
+   "tvg_id": "d216c2141a835cfcbe34a7d1b7d2e078",
+   "stream": "https://jmp2.uk/rok-d216c2141a835cfcbe34a7d1b7d2e078.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Novelísima",
+   "tvg_id": "b55fbe1ff60e55a688fdaa35dd790083",
+   "stream": "https://jmp2.uk/rok-b55fbe1ff60e55a688fdaa35dd790083.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Paternity Court",
+   "tvg_id": "ce8a61a75e94b71f52ad51ed92b1ec65",
+   "stream": "https://jmp2.uk/rok-ce8a61a75e94b71f52ad51ed92b1ec65.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Penn & Teller: Fool Us",
+   "tvg_id": "395e5ab16c63e8c58af0680395af35a6",
+   "stream": "https://jmp2.uk/rok-395e5ab16c63e8c58af0680395af35a6.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Real America's Voice en Español",
+   "tvg_id": "02aa7b1a311bf3dde1883ea9b1fc9ee5",
+   "stream": "https://jmp2.uk/rok-02aa7b1a311bf3dde1883ea9b1fc9ee5.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Reelz Famous and Infamous",
+   "tvg_id": "8abbea29b86a5a5da299c7ef2e288cab",
+   "stream": "https://jmp2.uk/rok-8abbea29b86a5a5da299c7ef2e288cab.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Runtime Español",
+   "tvg_id": "eaeb1f4ef8ed510e8bc2a3fd78510c30",
+   "stream": "https://jmp2.uk/rok-eaeb1f4ef8ed510e8bc2a3fd78510c30.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Ryan Trahan",
+   "tvg_id": "1b5977c99bc753ec4564fcbb3955c1aa",
+   "stream": "https://jmp2.uk/rok-1b5977c99bc753ec4564fcbb3955c1aa.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "SNL Vault",
+   "tvg_id": "9349c516ca6456b9b5ed7e20cb1c1384",
+   "stream": "https://jmp2.uk/rok-9349c516ca6456b9b5ed7e20cb1c1384.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Stingray Cityscapes",
+   "tvg_id": "73991aa61267bcc005a855c7b6303afc",
+   "stream": "https://jmp2.uk/rok-73991aa61267bcc005a855c7b6303afc.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Stingray Cozy Cafe",
+   "tvg_id": "f8f717f72440fb688192f83faa71a8ab",
+   "stream": "https://jmp2.uk/rok-f8f717f72440fb688192f83faa71a8ab.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Stingray Epoca Dorada del Cine Mexicano",
+   "tvg_id": "722672e3c9dafb6d2f9002caa9901ee3",
+   "stream": "https://jmp2.uk/rok-722672e3c9dafb6d2f9002caa9901ee3.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Stingray Naturescape",
+   "tvg_id": "d12329eda6e3dcc1f42ce2a350a4623d",
+   "stream": "https://jmp2.uk/rok-d12329eda6e3dcc1f42ce2a350a4623d.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Stingray Pop Mexicano 80s",
+   "tvg_id": "85cd1245cb426c4f6d1a98700b2a3ca1",
+   "stream": "https://jmp2.uk/rok-85cd1245cb426c4f6d1a98700b2a3ca1.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Stingray Stargaze",
+   "tvg_id": "8b564fb868f8f1d49a1986123724ef18",
+   "stream": "https://jmp2.uk/rok-8b564fb868f8f1d49a1986123724ef18.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Stingray Zen Life",
+   "tvg_id": "79876f8f79d0394ba8982259393e5e32",
+   "stream": "https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Música",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "The Dick Van Dyke Show",
+   "tvg_id": "b84d4953c086589c9d5202b7895552a7",
+   "stream": "https://jmp2.uk/rok-b84d4953c086589c9d5202b7895552a7.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "The Ed Sullivan Show",
+   "tvg_id": "707e6e216be8369fb30f6960f8cf667e",
+   "stream": "https://jmp2.uk/rok-707e6e216be8369fb30f6960f8cf667e.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "The Graham Norton Show",
+   "tvg_id": "5934441271a0583124d84d704f600bcc",
+   "stream": "https://jmp2.uk/rok-5934441271a0583124d84d704f600bcc.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "The Masked Singer",
+   "tvg_id": "34b686f999ecaacfbcd91bb5195c3124",
+   "stream": "https://jmp2.uk/rok-34b686f999ecaacfbcd91bb5195c3124.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Todo Familia",
+   "tvg_id": "85d65e049faebe10370660d3e1cab548",
+   "stream": "https://jmp2.uk/rok-85d65e049faebe10370660d3e1cab548.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Todo Novelas Más Pasiones",
+   "tvg_id": "db95a237643ea0eea113c6c024515df2",
+   "stream": "https://jmp2.uk/rok-db95a237643ea0eea113c6c024515df2.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Séries",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "TVOAI Channel",
+   "tvg_id": "a77b94bceefad7df653d27acc05ae420",
+   "stream": "https://jmp2.uk/rok-a77b94bceefad7df653d27acc05ae420.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Unspeakable",
+   "tvg_id": "11a0e337ea9b53d4b7a9517e219d7f5b",
+   "stream": "https://jmp2.uk/rok-11a0e337ea9b53d4b7a9517e219d7f5b.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Vas O No Vas USA",
+   "tvg_id": "cdfd1ee39343a406984976d2687e894d",
+   "stream": "https://jmp2.uk/rok-cdfd1ee39343a406984976d2687e894d.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Venevisión Internacional",
+   "tvg_id": "cc04d77fd589a818cd036c850b6be867",
+   "stream": "https://jmp2.uk/rok-cc04d77fd589a818cd036c850b6be867.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "ViX Grandes Parejas",
+   "tvg_id": "09430bcd30bf5b30a96ca22ecb87e3e1",
+   "stream": "https://jmp2.uk/rok-09430bcd30bf5b30a96ca22ecb87e3e1.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "ViX Jajaja",
+   "tvg_id": "c51c18ade0bd5b68b5e9bfa83410e372",
+   "stream": "https://jmp2.uk/rok-c51c18ade0bd5b68b5e9bfa83410e372.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "ViX Novelas de oro",
+   "tvg_id": "ab6cd6569bf6557a8c5d9798cfce202b",
+   "stream": "https://jmp2.uk/rok-ab6cd6569bf6557a8c5d9798cfce202b.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Séries",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "ViX Novelas en familia",
+   "tvg_id": "1d889b474b205fe385a2c552aa909b94",
+   "stream": "https://jmp2.uk/rok-1d889b474b205fe385a2c552aa909b94.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Séries",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "ViX Villanos de Novela",
+   "tvg_id": "7b5699f58b2b54be9da4d23fe354fb59",
+   "stream": "https://jmp2.uk/rok-7b5699f58b2b54be9da4d23fe354fb59.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Séries",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Watch AEW",
+   "tvg_id": "8346c21c4b5b032cca68a74933e7642b",
+   "stream": "https://jmp2.uk/rok-8346c21c4b5b032cca68a74933e7642b.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Xumo Her Movies",
+   "tvg_id": "b953c51bbdf5866b3816740c3da7c124",
+   "stream": "https://jmp2.uk/rok-b953c51bbdf5866b3816740c3da7c124.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Filmes",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Zona Investigación",
+   "tvg_id": "6c1c4deca59efc32a30d32244eafffac",
+   "stream": "https://jmp2.uk/rok-6c1c4deca59efc32a30d32244eafffac.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Entretenimento",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  },
+  {
+   "nome": "Weathernation",
+   "tvg_id": "a1e38b83ae2a56f09f4d2ee8ed206b35",
+   "stream": "https://jmp2.uk/rok-a1e38b83ae2a56f09f4d2ee8ed206b35.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "",
+   "grupo": "Notícias",
+   "teste": {
+    "master": 200,
+    "segmento": 206,
+    "via": "curl"
+   }
+  }
+ ],
+ "recusados_detalhe": [],
+ "excluidos_detalhe": [],
+ "guia_so_lista": {
+  "canais": 526,
+  "retirados": 487,
+  "acrescentados": 0,
+  "programas": 47976,
+  "nomes_limpos": 0
+ },
+ "nomes_guia_limpos": 0
+}
