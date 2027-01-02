@@ -1,0 +1,391 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/riverpso/listas-portugal/main/stg-epg.xml.gz" x-tvg-url="https://raw.githubusercontent.com/riverpso/listas-portugal/main/stg-epg.xml.gz"
+#EXTINF:-1 tvg-id="stg-earthday-365" tvg-name="EarthDay 365 (Canada)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/earthday-365.png" group-title="Ambiente",EarthDay 365 (Canada)
+https://lotus.stingray.com/manifest/earthday-earth001-montreal/lgchannels/046ddb9c-ed05-3651-8f2b-5039af944d09/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-earthday-earth001-paris" tvg-name="EarthDay 365 (France)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/earthday-365.png" group-title="Ambiente",EarthDay 365 (France)
+https://lotus.stingray.com/manifest/earthday-earth001-paris/samsungtvplus/40df9757-ec6c-37d6-adf5-3226a5de88f7/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="99989724" tvg-name="Loupe Art (Canada)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/loupe-art.png" group-title="Ambiente",Loupe Art (Canada)
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989724
+#EXTINF:-1 tvg-id="USBB1000002TK" tvg-name="Loupe 4K (Canada)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/loupe-4k.png" group-title="Ambiente",Loupe 4K (Canada)
+https://lotus.stingray.com/manifest/loupe-loupe001-montreal/samsungtvplus/fef20696-3e62-36ae-9b38-015d315d2aef/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-loupe-loupe001-paris" tvg-name="Loupe 4K (France)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/loupe-4k.png" group-title="Ambiente",Loupe 4K (France)
+https://lotus.stingray.com/manifest/loupe-loupe001-paris/samsungtvplus/42fe6fbf-ceda-3a4d-bf8d-2a62f6c972d4/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="naturevision-br" tvg-name="NatureVision" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/naturevision.png" group-title="Ambiente",NatureVision
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992137
+#EXTINF:-1 tvg-id="99989723" tvg-name="Cityscapes" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/cityscapes.png" group-title="Ambiente",Cityscapes
+https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live_720.m3u8
+#EXTINF:-1 tvg-id="99989721" tvg-name="Cozy Café" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/cozy-cafe.png" group-title="Ambiente",Cozy Café
+https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live_720.m3u8
+#EXTINF:-1 tvg-id="stg-cozycafe-cafe001-montreal" tvg-name="Cozy Café (Canada)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/cozy-cafe.png" group-title="Ambiente",Cozy Café (Canada)
+https://lotus.stingray.com/manifest/cozycafe-cafe001-montreal/samsungtvplus/80e783bf-21d8-369b-a5ea-fe906f2dba35/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stingray-holidayscapes" tvg-name="Holidayscapes (Canada)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/holidayscapes.png" group-title="Ambiente",Holidayscapes (Canada)
+https://lotus.stingray.com/manifest/holidayscapes-hol001ads_hol001-montreal/samsungtvplus/b0548d18-bc31-3d13-94b2-7461aeed6cbd/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-holidayscapes-hol003" tvg-name="Holidayscapes (Canada)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/holidayscapes-2.png" group-title="Ambiente",Holidayscapes (Canada)
+https://lotus.stingray.com/manifest/holidayscapes-hol003ads_hol003-montreal/samsungtvplus/5d972d3a-4dbb-3e7c-a87f-0fed82f2f9ba/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-holidayscapes-hol001-paris" tvg-name="Holidayscapes (France)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/holidayscapes.png" group-title="Ambiente",Holidayscapes (France)
+https://lotus.stingray.com/manifest/holidayscapes-hol001ads_hol001-paris/samsungtvplus/f0617cf0-fc8f-369c-8ff4-fa7d8c49d195/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-holidayscapes-hol001-sydney" tvg-name="Holidayscapes (Australia)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/holidayscapes.png" group-title="Ambiente",Holidayscapes (Australia)
+https://lotus.stingray.com/manifest/holidayscapes-hol001ads_hol001-sydney/samsungtvplus/9a8cd87a-ba61-3080-92a4-1aec2237e9eb/2564512/manifest.m3u8
+#EXTINF:-1 tvg-id="stingray-naturescape" tvg-name="Naturescape (Canada)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/naturescape.png" group-title="Ambiente",Naturescape (Canada)
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/f7ed86a4-b8ac-38e0-a745-710077a95be6/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-naturescape-es" tvg-name="Naturescape (Spain)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/naturescape-es.png" group-title="Ambiente",Naturescape (Spain)
+https://lotus.stingray.com/manifest/naturescape-a003s-montreal/vidaa/648a426c-2d9c-3203-b714-a32267003800/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="5f4fed840a2764000720d966" tvg-name="Paisajes" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/paisajes.png" group-title="Ambiente",Paisajes
+https://jmp2.uk/plu-5f4fed840a2764000720d966.m3u8
+#EXTINF:-1 tvg-id="604a8dedbca75b0007b1c753" tvg-name="Paisagens" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/paisagens.png" group-title="Ambiente",Paisagens
+https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8
+#EXTINF:-1 tvg-id="stingraynaturescape_cet" tvg-name="Naturescape (France)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/naturescape-cet.png" group-title="Ambiente",Naturescape (France)
+https://lotus.stingray.com/manifest/naturescape-a003-paris/whaletv/9852d258-b6ed-3587-893a-1d758da3c4a5/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-naturescape-a002" tvg-name="Naturescape (Canada)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/naturescape-2.png" group-title="Ambiente",Naturescape (Canada)
+https://lotus.stingray.com/manifest/naturescape-a002-montreal/samsungtvplus/4174c360-e44a-337e-b5c8-cb4a5c9e1269/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-naturescape-a003-dubai" tvg-name="Naturescape (UAE)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/naturescape.png" group-title="Ambiente",Naturescape (UAE)
+https://lotus.stingray.com/manifest/naturescape-a003-dubai/lgchannels/072955f1-8b75-3985-82fd-6b72c142bff5/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-naturescape-a003-losangeles" tvg-name="Naturescape (USA)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/naturescape.png" group-title="Ambiente",Naturescape (USA)
+https://lotus.stingray.com/manifest/naturescape-a003-losangeles/lgchannels/4be74cab-7253-3b37-84f6-8ed5b2f1d83b/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-naturescape-a005" tvg-name="Naturescape (Canada)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/naturescape.png" group-title="Ambiente",Naturescape (Canada)
+https://lotus.stingray.com/manifest/naturescape-a005-montreal/samsungtvplus/c746c416-e284-375c-a77b-2e8c540ab781/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-naturescape-a002-paris" tvg-name="Naturescape (France)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/naturescape-2.png" group-title="Ambiente",Naturescape (France)
+https://lotus.stingray.com/manifest/naturescape-a002-paris/samsungtvplus/b262e094-1dae-30c5-8557-797bec6b28cc/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-naturescape-a002-chicago" tvg-name="Naturescape (USA)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/naturescape-2.png" group-title="Ambiente",Naturescape (USA)
+https://lotus.stingray.com/manifest/naturescape-a002-chicago/samsungtvplus/59dea2c5-6826-3a29-904c-73ac4808ae71/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-naturescape-a002-saopaulo" tvg-name="Naturescape (Brazil)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/naturescape-2.png" group-title="Ambiente",Naturescape (Brazil)
+https://lotus.stingray.com/manifest/naturescape-a002-saopaulo/samsungtvplus/3b5b2a8c-1f18-39f3-913d-121499f52bc3/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-naturescape-a003-chicago" tvg-name="Naturescape (USA)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/naturescape.png" group-title="Ambiente",Naturescape (USA)
+https://lotus.stingray.com/manifest/naturescape-a003-chicago/samsungtvplus/248c07ab-9113-39c5-8ff4-ac37e5806bcb/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-naturescape-a003s-sydney" tvg-name="Naturescape (Australia)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/naturescape-es.png" group-title="Ambiente",Naturescape (Australia)
+https://lotus.stingray.com/manifest/naturescape-a003s-sydney/samsungtvplus/2144b19a-7bb1-3913-825a-0ba89cdcfc89/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="99989722" tvg-name="Stargaze" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/stargaze.png" group-title="Ambiente",Stargaze
+https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live_720.m3u8
+#EXTINF:-1 tvg-id="stg-stargaze-star001-dubai" tvg-name="Stargaze (UAE)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/stargaze.png" group-title="Ambiente",Stargaze (UAE)
+https://lotus.stingray.com/manifest/stargaze-402ads_star001-dubai/lgchannels/dc3b1117-f65f-372b-ac27-64074f45dadc/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stargaze-402ads_star001-montreal" tvg-name="Stargaze (Canada)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/stargaze.png" group-title="Ambiente",Stargaze (Canada)
+https://lotus.stingray.com/manifest/stargaze-402ads_star001-montreal/samsungtvplus/3d89ebb9-9bae-38c6-8c2c-9883503225f9/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stargaze-402ads_star001-paris" tvg-name="Stargaze (France)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/stargaze.png" group-title="Ambiente",Stargaze (France)
+https://lotus.stingray.com/manifest/stargaze-402ads_star001-paris/samsungtvplus/6fe3fff1-8536-39fb-8b22-9d3cf74b9f8f/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stargaze-star001-montreal" tvg-name="Stargaze (Canada)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/stargaze.png" group-title="Ambiente",Stargaze (Canada)
+https://lotus.stingray.com/manifest/stargaze-star001-montreal/samsungtvplus/a050b512-2b3c-340c-82db-e6510bcd534d/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="79876f8f79d0394ba8982259393e5e32" tvg-name="ZenLIFE (Canada)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/zenlife.png" group-title="Ambiente",ZenLIFE (Canada)
+https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/1b450527-bd41-3110-9caa-9c845955c056/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="zenlife_cet" tvg-name="ZenLIFE (France)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/zenlife-cet.png" group-title="Ambiente",ZenLIFE (France)
+https://lotus.stingray.com/manifest/zenlife-zen001-paris/whaletv/bff25e5e-af25-3c5a-811d-dc1baaaf0e87/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-zenlife-zen001-dubai" tvg-name="ZenLIFE (UAE)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/zenlife.png" group-title="Ambiente",ZenLIFE (UAE)
+https://lotus.stingray.com/manifest/zenlife-zen001-dubai/lgchannels/1bfb3dec-d7e3-361a-bec8-5aeee5508f40/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-zenlife-zen001-seoul" tvg-name="ZenLIFE (South Korea)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/zenlife.png" group-title="Ambiente",ZenLIFE (South Korea)
+https://lotus.stingray.com/manifest/zenlife-zen001-seoul/samsungtvplus/88a5678a-a4e0-3f13-985b-15d41989bfe5/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-zenlife-zen001-sydney" tvg-name="ZenLIFE (Australia)" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/zenlife.png" group-title="Ambiente",ZenLIFE (Australia)
+https://lotus.stingray.com/manifest/zenlife-zen001-sydney/samsungtvplus/cf82322e-31f2-3734-a96b-22e525a656e9/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="smbr-stingray-classica" tvg-name="Classica" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/classica.png" group-title="Clássica",Classica
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsung-br/655e062a-bca0-3417-9056-886336ec80d9/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-classica-cla001" tvg-name="Classica" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/classica-2.png" group-title="Clássica",Classica
+https://lotus.stingray.com/manifest/classica-cla001-montreal/samsungtvplus/6a7d0f5f-ec6a-3790-ac46-07a9a0359971/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="4462" tvg-name="Classica" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/classica.png" group-title="Clássica",Classica
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4462
+#EXTINF:-1 tvg-id="stg-classica-cla001-paris" tvg-name="Classica" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/classica-2.png" group-title="Clássica",Classica
+https://lotus.stingray.com/manifest/classica-cla001-paris/samsungtvplus/42049a2c-287b-3903-aaf2-ff89f4fed4a4/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-classica-cla008-paris" tvg-name="Classica" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/classica.png" group-title="Clássica",Classica
+https://lotus.stingray.com/manifest/classica-cla008-paris/samsungtvplus/0de759d6-4306-3716-81c0-593aa7b95b30/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-classica-cla001-london" tvg-name="Classica" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/classica-2.png" group-title="Clássica",Classica
+https://lotus.stingray.com/manifest/classica-cla001-london/samsungtvplus/bdc4a881-8ac4-3a8a-a3be-76fa6e05cd03/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-classica-cla001-saopaulo" tvg-name="Classica" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/classica-2.png" group-title="Clássica",Classica
+https://lotus.stingray.com/manifest/classica-cla001-saopaulo/samsungtvplus/643b10f1-20ba-3e63-ae13-929053906106/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-classica-cla008-chicago" tvg-name="Classica" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/classica.png" group-title="Clássica",Classica
+https://lotus.stingray.com/manifest/classica-cla008-chicago/samsungtvplus/c1f3a643-2771-3901-ac2c-6585d416f094/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-classica-cla008-sydney" tvg-name="Classica" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/classica.png" group-title="Clássica",Classica
+https://lotus.stingray.com/manifest/classica-cla008-sydney/samsungtvplus/a5ad74fb-4747-368e-b63d-515664aaec74/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="4522" tvg-name="Classica" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/classica.png" group-title="Clássica",Classica
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4522
+#EXTINF:-1 tvg-id="4022" tvg-name="Classica" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/classica.png" group-title="Clássica",Classica
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4022
+#EXTINF:-1 tvg-id="stingray-cmusic" tvg-name="CMusic" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/cmusic.png" group-title="Clássica",CMusic
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/dee3e3af-2706-3e77-a952-91b99f6d1819/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-cmusic-cme001" tvg-name="CMusic" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/cmusic-2.png" group-title="Clássica",CMusic
+https://lotus.stingray.com/manifest/cmusic-cme001-montreal/samsungtvplus/d9f64099-d027-3f2c-8ceb-30d929dc97e4/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="4521" tvg-name="CMusic" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/cmusic.png" group-title="Clássica",CMusic
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4521
+#EXTINF:-1 tvg-id="stg-cmusic-cme001-paris" tvg-name="CMusic" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/cmusic-2.png" group-title="Clássica",CMusic
+https://lotus.stingray.com/manifest/cmusic-cme001-paris/samsungtvplus/02f9b163-03e4-3296-b1d3-7f0244ec7282/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-cmusic-cme001-london" tvg-name="CMusic" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/cmusic-2.png" group-title="Clássica",CMusic
+https://lotus.stingray.com/manifest/cmusic-cme001-london/samsungtvplus/ffb3dc82-0eca-3cf8-a55c-0844d7f2aca6/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-cmusic-cme001-saopaulo" tvg-name="CMusic" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/cmusic-2.png" group-title="Clássica",CMusic
+https://lotus.stingray.com/manifest/cmusic-cme001-saopaulo/samsungtvplus/2f03d9dc-61a7-3b9e-9dad-78218e2cde8a/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-cmusic-cme004-chicago" tvg-name="CMusic" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/cmusic.png" group-title="Clássica",CMusic
+https://lotus.stingray.com/manifest/cmusic-cme004-chicago/samsungtvplus/4b33381e-a1e0-37f0-8b71-a0a42f6c4c09/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-cmusic-cme004-sydney" tvg-name="CMusic" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/cmusic.png" group-title="Clássica",CMusic
+https://lotus.stingray.com/manifest/cmusic-cme004-sydney/samsungtvplus/e6aa1fc2-db75-3baa-9f3c-da963c5bfc24/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="99989706" tvg-name="Qello Concerts" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/qello-concerts.png" group-title="Live",Qello Concerts
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989706
+#EXTINF:-1 tvg-id="4520" tvg-name="Qello Concerts Europe" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/qello-concerts-europe.png" group-title="Live",Qello Concerts Europe
+https://lotus.stingray.com/manifest/qello-qello002-paris/vidaa/b1333564-b7a8-3b4a-a924-3f46b76a6680/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="4592" tvg-name="Qello Concerts South" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/qello-concerts-south.png" group-title="Live",Qello Concerts South
+https://lotus.stingray.com/manifest/qello-qello003-montreal/vidaa/d6a3b714-5ec6-370b-9cfc-b64629ff2937/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="4594" tvg-name="Qello Concerts South" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/qello-concerts-south-paris.png" group-title="Live",Qello Concerts South
+https://lotus.stingray.com/manifest/qello-qello003-paris/vidaa/d090e4cd-1d55-3ae5-891f-dca7f4b8d912/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-qello-qello004" tvg-name="Qello Concerts" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/qello-concerts-2.png" group-title="Live",Qello Concerts
+https://lotus.stingray.com/manifest/qello-qello004-montreal/samsungtvplus/d96fefea-4ccb-3b32-9b19-d9585de28655/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="4464" tvg-name="Qello Concerts" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/qello-concerts.png" group-title="Live",Qello Concerts
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4464
+#EXTINF:-1 tvg-id="stg-qello-qello001" tvg-name="Qello Concerts" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/qello-concerts.png" group-title="Live",Qello Concerts
+https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/f3b3b889-e519-3156-810f-18850e58a304/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-qello-qello001-paris" tvg-name="Qello Concerts" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/qello-concerts.png" group-title="Live",Qello Concerts
+https://lotus.stingray.com/manifest/qello-qello001-paris/samsungtvplus/c3507bd2-9f3b-3b5f-807f-8d96032f6232/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-qello-qello002-montreal" tvg-name="Qello Concerts Europe" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/qello-concerts.png" group-title="Live",Qello Concerts Europe
+https://lotus.stingray.com/manifest/qello-qello002-montreal/samsungtvplus/1aa66a82-5dca-39c0-83fc-b7935665a21a/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-qello-qello001-chicago" tvg-name="Qello Concerts" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/qello-concerts.png" group-title="Live",Qello Concerts
+https://lotus.stingray.com/manifest/qello-qello001-chicago/samsungtvplus/3d7b56a3-f8b0-3bbe-9bce-064b823d8b09/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-qello-qello001-sydney" tvg-name="Qello Concerts" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/qello-concerts.png" group-title="Live",Qello Concerts
+https://lotus.stingray.com/manifest/qello-qello001-sydney/samsungtvplus/9f1b865c-5f2e-38b8-a049-93b16f450159/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-qello-qello002-london" tvg-name="Qello Concerts Europe" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/qello-concerts.png" group-title="Live",Qello Concerts Europe
+https://lotus.stingray.com/manifest/qello-qello002-london/samsungtvplus/5e5d81d9-d913-337f-8f4f-77988aac8033/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-qello-qello002-sydney" tvg-name="Qello Concerts Europe" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/qello-concerts.png" group-title="Live",Qello Concerts Europe
+https://lotus.stingray.com/manifest/qello-qello002-sydney/samsungtvplus/7d9d571d-96dd-3646-bc0f-29d2372d445a/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-conciertos-por-stingray" tvg-name="Conciertos" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/conciertos.png" group-title="Live",Conciertos
+https://jmp2.uk/plu-5f85ca40eda1b10007b967cd.m3u8
+#EXTINF:-1 tvg-id="604b91e0692f770007d9f33f" tvg-name="Shows" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/shows.png" group-title="Live",Shows
+https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8
+#EXTINF:-1 tvg-id="stingray-djazz" tvg-name="DJAZZ" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/djazz.png" group-title="Live",DJAZZ
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/73e02e1d-5121-3c33-b4f9-5fe1cc759880/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-djazz-dja003" tvg-name="DJAZZ" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/djazz-2.png" group-title="Live",DJAZZ
+https://lotus.stingray.com/manifest/djazz-dja003-montreal/samsungtvplus/8e44be6f-636f-367a-81fc-fc6aa258ca44/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="4463" tvg-name="DJAZZ" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/djazz.png" group-title="Live",DJAZZ
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4463
+#EXTINF:-1 tvg-id="stg-djazz-dja003-paris" tvg-name="DJAZZ" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/djazz-2.png" group-title="Live",DJAZZ
+https://lotus.stingray.com/manifest/djazz-dja003-paris/samsungtvplus/934b40ba-a069-3e50-b0aa-cae4dc7a7553/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-djazz-djaads-paris" tvg-name="DJAZZ" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/djazz.png" group-title="Live",DJAZZ
+https://lotus.stingray.com/manifest/djazz-djaads-paris/samsungtvplus/d553aa79-d208-39ca-bb0f-9e9cb1a50ea7/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-djazz-dja003-saopaulo" tvg-name="DJAZZ" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/djazz-2.png" group-title="Live",DJAZZ
+https://lotus.stingray.com/manifest/djazz-dja003-saopaulo/samsungtvplus/c15eb04e-7749-3fdd-beec-2f8d13c2d977/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-djazz-djaads-chicago" tvg-name="DJAZZ" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/djazz.png" group-title="Live",DJAZZ
+https://lotus.stingray.com/manifest/djazz-djaads-chicago/samsungtvplus/6493d244-111b-3dc4-9e57-6147d4c4b303/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-djazz-djaads-sydney" tvg-name="DJAZZ" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/djazz.png" group-title="Live",DJAZZ
+https://lotus.stingray.com/manifest/djazz-djaads-sydney/samsungtvplus/68d8d704-6e3c-37ab-8644-0bd50ea45802/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="tik-tok-radio-by-stingray-brasil-br" tvg-name="TikTok Radio" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/tiktok-radio.png" group-title="Videoclipes",TikTok Radio
+https://lotus.stingray.com/manifest/tiktok-385ads_tt000-montreal/lgchannels/8479a16b-18ff-3b4b-afce-8b51932f0603/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="tiktok-185ads" tvg-name="TikTok Radio" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/tiktok-radio-us.png" group-title="Videoclipes",TikTok Radio
+https://lotus.stingray.com/manifest/tiktok-185ads_tt000-montreal/lgchannels/59e8fc5e-4432-3ce3-a741-63c47c979907/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-tiktok-radio-brasil" tvg-name="TikTok Radio Brasil" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/tiktok-radio-brasil.png" group-title="Videoclipes",TikTok Radio Brasil
+https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8
+#EXTINF:-1 tvg-id="stg-tiktok-radio-en-espanol" tvg-name="TikTok Radio en Español" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/tiktok-radio-en-espanol.png" group-title="Videoclipes",TikTok Radio en Español
+https://lotus.stingray.com/manifest/tiktok-285ads_tt000-montreal/lgchannels/34913ca0-4f7e-3713-8315-d771d3337da5/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="88814594" tvg-name="TikTok Radio" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/tiktok-radio.png" group-title="Videoclipes",TikTok Radio
+https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594
+#EXTINF:-1 tvg-id="movie-music-by-stingray" tvg-name="Movie Music" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/movie-music.png" group-title="Videoclipes",Movie Music
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/lgchannels/f13887e4-3af9-3ae8-82f1-ad50c8754e50/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="moviemusic_cet" tvg-name="Movie Music" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/movie-music-cet.png" group-title="Videoclipes",Movie Music
+https://lotus.stingray.com/manifest/cmusic-cme004-paris/whaletv/964d09c4-8898-39ec-af31-7378456724c8/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-free-riding" tvg-name="Free Riding" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/free-riding.png" group-title="Videoclipes",Free Riding
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99993078
+#EXTINF:-1 tvg-id="stg-just-for-laughs-stand-up" tvg-name="Just For Laughs Stand-up" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/just-for-laughs-stand-up.png" group-title="Videoclipes",Just For Laughs Stand-up
+https://jmp2.uk/stvp-AU5000003B9
+#EXTINF:-1 tvg-id="NZ5000003UE" tvg-name="Just For Laughs Stand-up" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/just-for-laughs-stand-up.png" group-title="Videoclipes",Just For Laughs Stand-up
+https://d1si3n1st4nkgb.cloudfront.net/10502/89809015/hls/master.m3u8?ads.xumo_channelId=89809015
+#EXTINF:-1 tvg-id="stg-stingray-hooked" tvg-name="Hooked" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/hooked.png" group-title="Videoclipes",Hooked
+https://lotus.stingray.com/manifest/hooked-hook001-paris/lgchannels/a32fc2de-6d86-307b-94da-f235fcda3e66/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-hooked-hook001-montreal" tvg-name="Hooked" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/hooked.png" group-title="Videoclipes",Hooked
+https://lotus.stingray.com/manifest/hooked-hook001-montreal/samsungtvplus/0b8b6ff9-e3f0-3fd2-88d6-32fc2183be76/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-ultimate-trivia-by-stingray" tvg-name="Ultimate Trivia" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/ultimate-trivia.png" group-title="Videoclipes",Ultimate Trivia
+https://lotus.stingray.com/manifest/trivia-tri001-montreal/orkatv/d20a9250-00c7-37ab-9864-6ac275e5f5b3/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-trivia-tri001-paris" tvg-name="Ultimate Trivia" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/ultimate-trivia.png" group-title="Videoclipes",Ultimate Trivia
+https://lotus.stingray.com/manifest/trivia-tri001-paris/samsungtvplus/69cbf811-cf6d-3238-8b28-921fc9076ebc/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="99993066" tvg-name="LGC Trivia" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/lgc-trivia.png" group-title="Videoclipes",LGC Trivia
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99993066
+#EXTINF:-1 tvg-id="99989719" tvg-name="Total Hits Portugal" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/total-hits-portugal.png" group-title="Portugal",Total Hits Portugal
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989719
+#EXTINF:-1 tvg-id="99989720" tvg-name="Fado Classics" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/fado-classics.png" group-title="Portugal",Fado Classics
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989720
+#EXTINF:-1 tvg-id="stingray-hinos-de-futebol-br" tvg-name="Hinos de Futebol" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/hinos-de-futebol.png" group-title="Portugal",Hinos de Futebol
+https://lotus.stingray.com/manifest/ose-347ads-montreal/lgchannels/16fda8fb-c9de-3dec-9d30-cbbb95baba6a/1815719/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-the-spa" tvg-name="The Spa" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/the-spa.png" group-title="Calmo",The Spa
+https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/3db6a047-c610-359d-a79d-87adf9dc89cc/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="99987009" tvg-name="The Spa" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/the-spa.png" group-title="Calmo",The Spa
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99987009
+#EXTINF:-1 tvg-id="stg-ose-122ads-paris" tvg-name="The Spa" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/the-spa.png" group-title="Calmo",The Spa
+https://lotus.stingray.com/manifest/ose-122ads-paris/samsungtvplus/2fb268c3-b1cb-3389-94ae-4d37d577438a/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-ose-122ads-chicago" tvg-name="The Spa" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/the-spa.png" group-title="Calmo",The Spa
+https://lotus.stingray.com/manifest/ose-122ads-chicago/samsungtvplus/323dd8a5-c39a-3718-a3da-d5caa851593c/2225314/manifest.m3u8
+#EXTINF:-1 tvg-id="99989708" tvg-name="Easy Listening" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/easy-listening.png" group-title="Calmo",Easy Listening
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989708
+#EXTINF:-1 tvg-id="4457" tvg-name="Easy Listening" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/easy-listening.png" group-title="Calmo",Easy Listening
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4457
+#EXTINF:-1 tvg-id="stg-stingray-soft-hits" tvg-name="Soft Hits" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/soft-hits.png" group-title="Calmo",Soft Hits
+https://lotus.stingray.com/manifest/ose-237ads-montreal/samsungtvplus/494382c3-5967-3dfe-8fc8-d48a0bbb5967/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-smooth-jazz" tvg-name="Smooth Jazz" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/smooth-jazz.png" group-title="Calmo",Smooth Jazz
+https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/e2d052eb-8636-3304-b427-f98cc0be8a10/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-ose-140ads-chicago" tvg-name="Smooth Jazz" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/smooth-jazz.png" group-title="Calmo",Smooth Jazz
+https://lotus.stingray.com/manifest/ose-140ads-chicago/samsungtvplus/a6959a35-9374-3efe-ab49-ae2d67269387/1843461/manifest.m3u8
+#EXTINF:-1 tvg-id="4455" tvg-name="Smooth Jazz" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/smooth-jazz.png" group-title="Calmo",Smooth Jazz
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4455
+#EXTINF:-1 tvg-id="stg-stingray-peaceful-piano" tvg-name="Peaceful Piano" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/peaceful-piano.png" group-title="Calmo",Peaceful Piano
+https://lotus.stingray.com/manifest/ose-807ads-montreal/samsungtvplus/08743786-1b74-3603-8645-3d30d42d812f/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-music-for-focus" tvg-name="Music For Focus" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/music-for-focus.png" group-title="Calmo",Music For Focus
+https://lotus.stingray.com/manifest/ose-814ads-montreal/samsungtvplus/aa04598e-97b5-3260-8a16-2e36401f8e50/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-green-noise" tvg-name="Green Noise" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/green-noise.png" group-title="Calmo",Green Noise
+https://lotus.stingray.com/manifest/ose-815ads-montreal/samsungtvplus/fc424c2c-8dbf-3dad-b932-58e4ce6b692e/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-popular-classical" tvg-name="Popular Classical" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/popular-classical.png" group-title="Calmo",Popular Classical
+https://lotus.stingray.com/manifest/ose-124ads-montreal/samsungtvplus/0398595c-700b-3602-aef7-d1fb81fa1361/1715601/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-chillout" tvg-name="Chillout" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/chillout.png" group-title="Calmo",Chillout
+https://lotus.stingray.com/manifest/ose-mc0080ads-montreal/samsungtvplus/64ccd3a8-1341-3b7a-9653-91af7abb93c7/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="99989712" tvg-name="Hit List" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/hit-list.png" group-title="Pop",Hit List
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989712
+#EXTINF:-1 tvg-id="stg-hit-list-ose107" tvg-name="Hit List" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/hit-list.png" group-title="Pop",Hit List
+https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/7f5c4019-53d1-3ece-aad4-eeab2919c146/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-ose-107ads-chicago" tvg-name="Hit List" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/hit-list.png" group-title="Pop",Hit List
+https://lotus.stingray.com/manifest/ose-107ads-chicago/samsungtvplus/1440ebb5-e11f-34c5-9e27-fa11a5511c3b/1692313/manifest.m3u8
+#EXTINF:-1 tvg-id="stingray-greatest-hits" tvg-name="Greatest Hits" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/greatest-hits.png" group-title="Pop",Greatest Hits
+https://lotus.stingray.com/manifest/ose-455ads-montreal/samsungtvplus/85c809c3-73d8-32e5-8c51-d83516e0b00b/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="88883156" tvg-name="Greatest Hits UK" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/greatest-hits-uk.png" group-title="Pop",Greatest Hits UK
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883156
+#EXTINF:-1 tvg-id="stg-ose-455ads-paris" tvg-name="Greatest Hits" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/greatest-hits.png" group-title="Pop",Greatest Hits
+https://lotus.stingray.com/manifest/ose-455ads-paris/samsungtvplus/e30d253e-833f-3714-bea6-2359bdafebf2/2370319/manifest.m3u8
+#EXTINF:-1 tvg-id="4009" tvg-name="Greatest Hits" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/greatest-hits.png" group-title="Pop",Greatest Hits
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4009
+#EXTINF:-1 tvg-id="stg-todays-global-hits" tvg-name="Today's Global Hits" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/todays-global-hits.png" group-title="Pop",Today's Global Hits
+https://lotus.stingray.com/manifest/ose-352ads-montreal/samsungtvplus/86cae68d-fc32-3ddf-9b0b-2f3dca223fd3/1880734/manifest.m3u8
+#EXTINF:-1 tvg-id="88883161" tvg-name="Total Hits UK" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/total-hits-uk.png" group-title="Pop",Total Hits UK
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883161
+#EXTINF:-1 tvg-id="99989715" tvg-name="Pop Adult" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/pop-adult.png" group-title="Pop",Pop Adult
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989715
+#EXTINF:-1 tvg-id="stg-stingray-euro-hits" tvg-name="Euro Hits" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/euro-hits.png" group-title="Pop",Euro Hits
+https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/88ca249d-6ba5-3f94-b2a3-afdd3a482d20/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stingray-brazilian-pop" tvg-name="Brazilian Pop" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/brazilian-pop.png" group-title="Pop",Brazilian Pop
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/bb3311a60bfc4354bcfdcc56f132c6e6/manifest_abr/99d569d9-9ccf-4270-a6c4-8e23a361d7ec/946cafd578f628eba5b742ec27dd1e98/1.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-hits-brasileiros" tvg-name="Hits Brasileiros" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/hits-brasileiros.png" group-title="Pop",Hits Brasileiros
+https://jmp2.uk/plu-6a74c036a311e7c50e8c1ba6.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-thai-pop" tvg-name="Thai Pop" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/thai-pop.png" group-title="Pop",Thai Pop
+https://lotus.stingray.com/manifest/ose-314ads-montreal/samsungtvplus/b838bffe-23e2-3d78-9b36-2ef0cdcd4165/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-today-s-kpop" tvg-name="Today's K-Pop" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/todays-k-pop.png" group-title="Pop",Today's K-Pop
+https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/7f580049-e104-34da-bf75-65c1708e6c1f/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-franco-pop" tvg-name="Franco Pop" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/franco-pop.png" group-title="Pop",Franco Pop
+https://lotus.stingray.com/manifest/ose-013ads-montreal/samsungtvplus/48a0fcbf-5aca-37a6-8745-5ab6488fb41f/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-le-palmares" tvg-name="Le Palmarès" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/le-palmares.png" group-title="Pop",Le Palmarès
+https://lotus.stingray.com/manifest/ose-060ads-montreal/samsungtvplus/8df49e26-4e2b-33da-a3e1-37182fc4443b/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-nostalgie" tvg-name="Nostalgie" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/nostalgie.png" group-title="Pop",Nostalgie
+https://lotus.stingray.com/manifest/ose-014ads-montreal/samsungtvplus/e7a41efb-b739-33f1-bb60-830bdd2d9628/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-souvenirs" tvg-name="Souvenirs" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/souvenirs.png" group-title="Pop",Souvenirs
+https://lotus.stingray.com/manifest/ose-012ads-montreal/samsungtvplus/ae6ffba7-df51-3a86-9b78-51f4b5d06124/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-jukebox-oldies" tvg-name="Jukebox Oldies" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/jukebox-oldies.png" group-title="Pop",Jukebox Oldies
+https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/80cbeada-625d-3904-9f0d-48bcf5a420ec/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-flashback-70s" tvg-name="Flashback 70s" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/flashback-70s.png" group-title="Pop",Flashback 70s
+https://lotus.stingray.com/manifest/ose-115ads-montreal/lgchannels/a1253824-f34f-34cc-a0c6-6c7023f03700/2567467/manifest.m3u8
+#EXTINF:-1 tvg-id="99989716" tvg-name="Remember the 80s" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/remember-the-80s.png" group-title="Pop",Remember the 80s
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989716
+#EXTINF:-1 tvg-id="4456" tvg-name="Remember the 80s" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/remember-the-80s.png" group-title="Pop",Remember the 80s
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4456
+#EXTINF:-1 tvg-id="4017" tvg-name="Remember the 80s" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/remember-the-80s.png" group-title="Pop",Remember the 80s
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4017
+#EXTINF:-1 tvg-id="stg-stingray-everything-80s" tvg-name="Everything 80s" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/everything-80s.png" group-title="Pop",Everything 80s
+https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/82f53b7b-ca5e-3494-9844-c2faca0e2ad7/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-ose-128ads-chicago" tvg-name="Everything 80s" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/everything-80s.png" group-title="Pop",Everything 80s
+https://lotus.stingray.com/manifest/ose-128ads-chicago/samsungtvplus/c79cf968-c95a-3f47-b0e1-9000f56effd2/1859340/manifest.m3u8
+#EXTINF:-1 tvg-id="99989714" tvg-name="Nothin' but '90s" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/nothin-but-90s.png" group-title="Pop",Nothin' but '90s
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989714
+#EXTINF:-1 tvg-id="88884595" tvg-name="Nothin' but '90s" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/nothin-but-90s.png" group-title="Pop",Nothin' but '90s
+https://d3f4oii5n0oeqi.cloudfront.net/11701/88884595/hls/master.m3u8?ads.xumo_channelId=88884595
+#EXTINF:-1 tvg-id="stg-stingray-2000s" tvg-name="2000s" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/2000s.png" group-title="Pop",2000s
+https://lotus.stingray.com/manifest/ose-232ads-montreal/samsungtvplus/b5ea7995-b9f5-30f8-9193-c7de60a4c2b7/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-y2k" tvg-name="Y2K" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/y2k.png" group-title="Pop",Y2K
+https://lotus.stingray.com/manifest/ose-232ads-montreal/samsungtvplus/b5ea7995-b9f5-30f8-9193-c7de60a4c2b7/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-dancefloor-fillers" tvg-name="Dancefloor Fillers" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/dancefloor-fillers.png" group-title="Pop",Dancefloor Fillers
+https://lotus.stingray.com/manifest/ose-mc0008ads-montreal/samsungtvplus/2302acc8-af7c-31c5-87c3-c4b8c34c0b6f/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="99989707" tvg-name="Classic Rock" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/classic-rock.png" group-title="Rock",Classic Rock
+https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/91f1e420-bb65-3ca7-97bd-d01df1ad4df1/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-ose-101ads-chicago" tvg-name="Classic Rock" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/classic-rock.png" group-title="Rock",Classic Rock
+https://lotus.stingray.com/manifest/ose-101ads-chicago/samsungtvplus/8b07950d-d687-3f56-a690-b3ba79a3a9a8/2435779/manifest.m3u8
+#EXTINF:-1 tvg-id="99989717" tvg-name="Rock Alternative" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/rock-alternative.png" group-title="Rock",Rock Alternative
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989717
+#EXTINF:-1 tvg-id="stg-stingray-alternative" tvg-name="Alternative" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/alternative.png" group-title="Rock",Alternative
+https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/86c450ed-9e6a-3c4f-9b87-08174d04fab6/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-rock-en-espanol" tvg-name="Rock en Español" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/rock-en-espanol.png" group-title="Rock",Rock en Español
+https://lotus.stingray.com/manifest/ose-201ads-montreal/samsungtvplus/acd9e87e-185f-352a-a2c7-c6ac9461d2b4/1729875/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-hot-country" tvg-name="Hot Country" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/hot-country.png" group-title="Country",Hot Country
+https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/f15587f1-baba-3453-92b5-c95316b3966b/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-ose-108ads-chicago" tvg-name="Hot Country" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/hot-country.png" group-title="Country",Hot Country
+https://lotus.stingray.com/manifest/ose-108ads-chicago/samsungtvplus/178e25c5-1fe5-3da1-aec4-67464c7eb915/1700827/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-country-greats" tvg-name="Country Greats" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/country-greats.png" group-title="Country",Country Greats
+https://lotus.stingray.com/manifest/ose-109ads-montreal/samsungtvplus/76bc700a-e766-3ca8-b16e-1f65818d2051/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-franco-country" tvg-name="Franco Country" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/franco-country.png" group-title="Country",Franco Country
+https://lotus.stingray.com/manifest/ose-010ads-montreal/samsungtvplus/42905e01-fa69-3e13-985c-ea7f628f5449/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="99989711" tvg-name="Hip Hop" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/hip-hop.png" group-title="Hip Hop, R&B e Soul",Hip Hop
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989711
+#EXTINF:-1 tvg-id="stg-stingray-hip-hop-r-b" tvg-name="Hip Hop R&B" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/hip-hop-r-b.png" group-title="Hip Hop, R&B e Soul",Hip Hop R&B
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989711
+#EXTINF:-1 tvg-id="stg-stingray-soul-storm" tvg-name="Soul Storm" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/soul-storm.png" group-title="Hip Hop, R&B e Soul",Soul Storm
+https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/33357341-efb9-3b26-b81b-f78a0f4b7617/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="99989709" tvg-name="Éxitos del Momento" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/exitos-del-momento.png" group-title="Latino",Éxitos del Momento
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989709
+#EXTINF:-1 tvg-id="stingray-today-s-latin-pop-br" tvg-name="Today's Latin Pop" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/todays-latin-pop.png" group-title="Latino",Today's Latin Pop
+https://lotus.stingray.com/manifest/ose-190ads-montreal/lgchannels/e460b632-0d10-3b94-a679-a7e39d5bf0da/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-romance-latino" tvg-name="Romance Latino" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/romance-latino.png" group-title="Latino",Romance Latino
+https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/c48b76a5-f00b-3a50-954b-ef72b1f0bd41/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-reggaeton" tvg-name="Reggaeton" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/reggaeton.png" group-title="Latino",Reggaeton
+https://lotus.stingray.com/manifest/ose-176ads-montreal/samsungtvplus/a11d2ee3-df83-31bf-a5e2-67742785ac65/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-exitos-regional-mexicanos" tvg-name="Éxitos Regional Mexicanos" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/exitos-regional-mexicanos.png" group-title="Latino",Éxitos Regional Mexicanos
+https://lotus.stingray.com/manifest/ose-226ads-montreal/samsungtvplus/79278113-dd67-31e2-bede-24117cf4f12b/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="85cd1245cb426c4f6d1a98700b2a3ca1" tvg-name="Pop Mexicano 80s" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/pop-mexicano-80s.png" group-title="Latino",Pop Mexicano 80s
+https://lotus.stingray.com/manifest/ose-218ads-montreal/lgchannels/7d02701c-12e1-3744-a49b-b2629b4501af/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="722672e3c9dafb6d2f9002caa9901ee3" tvg-name="Época Dorada del Cine Mexicano" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/epoca-dorada-del-cine-mexicano.png" group-title="Latino",Época Dorada del Cine Mexicano
+https://lotus.stingray.com/manifest/ose-219ads-montreal/lgchannels/52b10329-0c30-3a93-b0d8-3dc6027f27e7/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="88883154" tvg-name="Éxitos Latinos" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/exitos-latinos.png" group-title="Latino",Éxitos Latinos
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883154
+#EXTINF:-1 tvg-id="99989817" tvg-name="Soft Hits NL" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/soft-hits-nl.png" group-title="Mundo e Línguas",Soft Hits NL
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989817
+#EXTINF:-1 tvg-id="stg-stingray-total-hits-spain" tvg-name="Total Hits Spain" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/total-hits-spain.png" group-title="Mundo e Línguas",Total Hits Spain
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99994463
+#EXTINF:-1 tvg-id="99994451" tvg-name="Total Hits France" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/total-hits-france.png" group-title="Mundo e Línguas",Total Hits France
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99994451
+#EXTINF:-1 tvg-id="99992606" tvg-name="Total Hits Italy" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/total-hits-italy.png" group-title="Mundo e Línguas",Total Hits Italy
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992606
+#EXTINF:-1 tvg-id="99989025" tvg-name="Total Hits Sweden" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/total-hits-sweden.png" group-title="Mundo e Línguas",Total Hits Sweden
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989025
+#EXTINF:-1 tvg-id="99987016" tvg-name="Total Hits Poland" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/total-hits-poland.png" group-title="Mundo e Línguas",Total Hits Poland
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99987016
+#EXTINF:-1 tvg-id="stg-total-hits-brazil" tvg-name="Total Hits Brazil" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/total-hits-brazil.png" group-title="Mundo e Línguas",Total Hits Brazil
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/b444ca4654c446598727cd4bb906e28c/manifest_abr/bb7b6b00-5550-4abd-9258-18457b88946a/946cafd578f628eba5b742ec27dd1e98/1.m3u8
+#EXTINF:-1 tvg-id="99993075" tvg-name="'80s & '90s Pop Germany" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/80s-90s-pop-germany.png" group-title="Mundo e Línguas",'80s & '90s Pop Germany
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99993075
+#EXTINF:-1 tvg-id="99989026" tvg-name="'80s & '90s Pop Sweden" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/80s-90s-pop-sweden.png" group-title="Mundo e Línguas",'80s & '90s Pop Sweden
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989026
+#EXTINF:-1 tvg-id="stg-stingray-italo-disco" tvg-name="Italo Disco" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/italo-disco.png" group-title="Mundo e Línguas",Italo Disco
+https://lotus.stingray.com/manifest/ose-311ads-montreal/samsungtvplus/addb4957-0cf2-3bfa-a7fa-d7d1ac3b91dc/1656002/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-ose-311ads-paris" tvg-name="Italo Disco" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/italo-disco.png" group-title="Mundo e Línguas",Italo Disco
+https://lotus.stingray.com/manifest/ose-311ads-paris/samsungtvplus/88f904a3-edba-3e66-b07c-296eb7ca8881/1679541/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-mpb" tvg-name="MPB" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/mpb.png" group-title="Mundo e Línguas",MPB
+https://lotus.stingray.com/manifest/ose-204ads-montreal/samsungtvplus/6f3b9e8c-c10e-3bd9-93f2-3ba522d9cb6c/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-franco-retro" tvg-name="Franco Retro" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/franco-retro.png" group-title="Mundo e Línguas",Franco Retro
+https://lotus.stingray.com/manifest/ose-043ads-montreal/samsungtvplus/91eb8347-9be9-3f45-8d5b-bcd47e961ce0/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="99994452" tvg-name="Chansons" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/chansons.png" group-title="Mundo e Línguas",Chansons
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99994452
+#EXTINF:-1 tvg-id="99994462" tvg-name="Schlager" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/schlager.png" group-title="Mundo e Línguas",Schlager
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99994462
+#EXTINF:-1 tvg-id="99989818" tvg-name="PiratenHits" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/piratenhits.png" group-title="Mundo e Línguas",PiratenHits
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989818
+#EXTINF:-1 tvg-id="stg-stingray-arabic-classics" tvg-name="Arabic Classics" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/arabic-classics.png" group-title="Mundo e Línguas",Arabic Classics
+https://lotus.stingray.com/manifest/ose-948ads-montreal/lgchannels/2a59464e-17d7-30a5-b026-fe46605a96db/1663014/manifest.m3u8
+#EXTINF:-1 tvg-id="NLBB3900003PC" tvg-name="Grootste Hits" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/grootste-hits.png" group-title="Mundo e Línguas",Grootste Hits
+https://jmp2.uk/stvp-NLBB3900003PC
+#EXTINF:-1 tvg-id="SEBB3900004KC" tvg-name="Största Hits" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/storsta-hits.png" group-title="Mundo e Línguas",Största Hits
+https://jmp2.uk/stvp-SEBB3900004KC
+#EXTINF:-1 tvg-id="AU1300002I7" tvg-name="Greatest Holiday Hits" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/greatest-holiday-hits.png" group-title="Época e Festas",Greatest Holiday Hits
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989710
+#EXTINF:-1 tvg-id="stg-stingray-holiday-hits" tvg-name="Holiday Hits" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/holiday-hits.png" group-title="Época e Festas",Holiday Hits
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989710
+#EXTINF:-1 tvg-id="CABD1200025IX" tvg-name="Hot Country Christmas" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/hot-country-christmas.png" group-title="Época e Festas",Hot Country Christmas
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989713
+#EXTINF:-1 tvg-id="974-stingray-soul-storm-christmas" tvg-name="Soul Storm Christmas" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/soul-storm-christmas.png" group-title="Época e Festas",Soul Storm Christmas
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989718
+#EXTINF:-1 tvg-id="stg-stingray-christian-hits" tvg-name="Christian Hits" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/christian-hits.png" group-title="Cristão",Christian Hits
+https://lotus.stingray.com/manifest/ose-144ads-montreal/samsungtvplus/ec0500e0-754c-3db9-8545-36d0ea481860/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-soccer-anthems" tvg-name="Soccer Anthems" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/soccer-anthems.png" group-title="Desporto",Soccer Anthems
+https://lotus.stingray.com/manifest/ose-347ads-montreal/samsungtvplus/c24477ce-a767-3e34-b2f8-8bd7e78272ba/2051553/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-ose-347ads-paris" tvg-name="Soccer Anthems" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/soccer-anthems.png" group-title="Desporto",Soccer Anthems
+https://lotus.stingray.com/manifest/ose-347ads-paris/samsungtvplus/55ecc481-c5cc-3e17-9ca9-d3e8f4d81d20/1790800/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-stingray-karaoke" tvg-name="Karaoke" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/karaoke.png" group-title="Karaoke",Karaoke
+https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/c92ba6bd-21aa-39b1-8f4a-8d02bef17886/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-karaoke-fr" tvg-name="Karaoke" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/karaoke-fr.png" group-title="Karaoke",Karaoke
+https://lotus.stingray.com/manifest/karaoke-kar002-paris/vidaa/ba45f005-8789-34f8-b358-780e8a7cf465/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-karaoke-it" tvg-name="Karaoke" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/karaoke-it.png" group-title="Karaoke",Karaoke
+https://lotus.stingray.com/manifest/karaoke-kar002-paris/vidaa/ba45f005-8789-34f8-b358-780e8a7cf465/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-karaoke-south" tvg-name="Karaoke South" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/karaoke-south.png" group-title="Karaoke",Karaoke South
+https://lotus.stingray.com/manifest/karaoke-kar003-montreal/vidaa/fe38b4fa-d994-37f7-a458-d058c7c12cd7/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="stg-karaoke-kar000-paris" tvg-name="Karaoke" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/karaoke.png" group-title="Karaoke",Karaoke
+https://lotus.stingray.com/manifest/karaoke-kar000-paris/samsungtvplus/aff954ed-4c4f-3236-9ed5-3621d1122157/3291200/manifest.m3u8
+#EXTINF:-1 tvg-id="4018" tvg-name="Karaoke" tvg-logo="https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos-stg/karaoke.png" group-title="Karaoke",Karaoke
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4018

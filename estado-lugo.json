@@ -1,0 +1,1509 @@
+{
+ "lista": "canais-lugo",
+ "guia": "lugo-epg.xml.gz",
+ "total_fonte": 164,
+ "aceites_teste_completo": 164,
+ "geo_pt_sem_teste_local": 0,
+ "incluidos_decisao": 0,
+ "geo_recusados": 0,
+ "recusados": 0,
+ "retidos_falhas": 0,
+ "excluidos_decisao": 0,
+ "canais": [
+  {
+   "nome": "Em Família",
+   "tvg_id": "rtv_pt_6213",
+   "stream": "https://family-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6213-playout/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Documentários",
+   "tvg_id": "rtv_pt_6222",
+   "stream": "https://documentaries-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6222-playout/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Documentários",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Nolly Africa",
+   "tvg_id": "nollyafricahd_amg02784c2_pt",
+   "stream": "https://amg02784-amg02784c2-amgplt0041.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0041/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "K-DRAMA by MBC",
+   "tvg_id": "newid_311",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_311",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Séries",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "FailArmy",
+   "tvg_id": "pt-jukin_failarmy_international_1",
+   "stream": "https://5855c654.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctcHRfRmFpbEFybXlfSExT/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "The Pet Collective",
+   "tvg_id": "pt-jukin_thepetcollective_1",
+   "stream": "https://9ae53677.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctcHRfVGhlUGV0Q29sbGVjdGl2ZV9ITFM/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Documentários",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "People Are Awesome",
+   "tvg_id": "pt-jukin_peopleareawesome_international_4",
+   "stream": "https://e54d5aa4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctcHRfUGVvcGxlQXJlQXdlc29tZV9ITFM/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Crime Scene TV",
+   "tvg_id": "99989702",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989702",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Séries",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Jade Fever",
+   "tvg_id": "99989705",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989705",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Ice Pilots NWT",
+   "tvg_id": "99989704",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989704",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "SPEEDVISION",
+   "tvg_id": "FREQ1683-PT",
+   "stream": "https://linear-1683.frequency.stream/dist/lg-pt/1683/hls/master/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Go Wild",
+   "tvg_id": "99989703",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989703",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Documentários",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Space Live",
+   "tvg_id": "FREQ1224-PT",
+   "stream": "https://linear-1224.frequency.stream/dist/lg-pt/1224/hls/master/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Documentários",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Gusto TV",
+   "tvg_id": "pt-gustotv_gustotv_2",
+   "stream": "https://2fabb829.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctcHRfR3VzdG9UVl9ITFM/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Estilo de vida",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "WeatherSpy",
+   "tvg_id": "pt-jukin_weatherspy_4",
+   "stream": "https://96fabe66.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctcHRfV2VhdGhlclNweV9ITFM/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Notícias",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "FIFA+",
+   "tvg_id": "pt-sysdata_s_p_a_fifa_1",
+   "stream": "https://9b663bb2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctcHRfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Desporto",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Tennis TV",
+   "tvg_id": "tennistv_ttvc_PT",
+   "stream": "https://amg01470-atpmedia-amg01470c1-lg-gb-11535.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01470-atpmediaoperationsltdfast-tennistvclassics-lggb/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Desporto",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Pacdel Time TV",
+   "tvg_id": "padeltimetv_amg01715c1_pt",
+   "stream": "https://amg01715-amg01715c1-amgplt0041.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01715-amg01715c1-amgplt0041/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "MTRSPT1",
+   "tvg_id": "mtrspt1_mtsp1_PT",
+   "stream": "https://amg02873-amg02873c1-lg-pt-10580.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02873-kravemediafast-mtrspt1-lgpt/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "MMA TV",
+   "tvg_id": "ES_TVUP_mmatv",
+   "stream": "https://daiconnect.com/live/hls/tvup/lg-mma/.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Desporto",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Triton Poker",
+   "tvg_id": "tritonpoker_tripo_PT",
+   "stream": "https://amg12058-c15studio-amg12058c9-lg-pt-8423.playouts.now.amagi.tv/playlist/amg12058-c15medianetworkslimitedfast-tritonpokercc-lgpt/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Desporto",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "World Billiards TV",
+   "tvg_id": "newid_003",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_003",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Desporto",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "eClutch Access",
+   "tvg_id": "eclutchaccess_amg01715c4_pt",
+   "stream": "https://amg01715-amg01715c4-amgplt0041.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01715-amg01715c4-amgplt0041/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "eClutch Live1",
+   "tvg_id": "eclutchlive1_amg01715c2_pt",
+   "stream": "https://amg01715-amg01715c2-amgplt0041.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01715-amg01715c2-amgplt0041/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "eClutch Live2",
+   "tvg_id": "eclutchlive2_amg01715c3_pt",
+   "stream": "https://amg01715-amg01715c3-amgplt0041.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01715-amg01715c3-amgplt0041/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "My Sassy Girl",
+   "tvg_id": "newid_146",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_146",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "The Heirs",
+   "tvg_id": "newid_094",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_094",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Something in the Rain",
+   "tvg_id": "newid_221",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_221",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Fiery Priest",
+   "tvg_id": "newid_167",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_167",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Strong Girl Bong-soon",
+   "tvg_id": "newid_192",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_192",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "While You Were Sleeping",
+   "tvg_id": "newid_159",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_159",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Lovers of the Red Sky",
+   "tvg_id": "newid_160",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_160",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "The Secret Romantic Guesthouse",
+   "tvg_id": "newid_163",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_163",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Where Stars Land",
+   "tvg_id": "newid_162",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_162",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Graceful Family",
+   "tvg_id": "newid_161",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_161",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Kongsuni",
+   "tvg_id": "newid_105",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_105",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "TOBOT",
+   "tvg_id": "newid_106",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_106",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Robocar POLI",
+   "tvg_id": "newid_108",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_108",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Winx Club TV",
+   "tvg_id": "winxclubtv_amg27847c1_pt",
+   "stream": "https://amg27847-amg27847c1-amgplt0041.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg27847-amg27847c1-amgplt0041/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Infantil",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "@K-MUSIC",
+   "tvg_id": "newid_040",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_040",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "YG TV",
+   "tvg_id": "newid_005",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_005",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "SBS Inkigayo",
+   "tvg_id": "newid_157",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_157",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Free Riding",
+   "tvg_id": "99989725",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989725",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Loupe Art",
+   "tvg_id": "99989724",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989724",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Cityscapes",
+   "tvg_id": "99989723",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989723",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Cozy Cafe",
+   "tvg_id": "99989721",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989721",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Stargaze",
+   "tvg_id": "99989722",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989722",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "that's 80s",
+   "tvg_id": "now80ses_now80ses_PT",
+   "stream": "https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "that’s christmas",
+   "tvg_id": "now70ses_now70ses_PT",
+   "stream": "https://amg01076-lightning-amg01076c1-lg-pt-3980.playouts.now.amagi.tv/playlist/amg01076-lightning-now70s-lgpt/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Qwest TV",
+   "tvg_id": "qwestjazzpt_qwjazpt_PT",
+   "stream": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00447-qwesttv-qwestjazz-lgpt/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Total Hits Portugal",
+   "tvg_id": "99989719",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989719",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Hit List",
+   "tvg_id": "99989712",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989712",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Greatest Holiday Hits",
+   "tvg_id": "AU1300002I7",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989710",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Pop Adult",
+   "tvg_id": "99989715",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989715",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Rock Alternative",
+   "tvg_id": "99989717",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989717",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Classic Rock",
+   "tvg_id": "99989707",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989707",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Nothin' but '90s",
+   "tvg_id": "99989714",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989714",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Remember the 80s",
+   "tvg_id": "99989716",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989716",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Hot Country Christmas",
+   "tvg_id": "CABD1200025IX",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989713",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Hip Hop",
+   "tvg_id": "99989711",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989711",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Soul Storm Christmas",
+   "tvg_id": "974-stingray-soul-storm-christmas",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989718",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Qello Concerts by Stingray",
+   "tvg_id": "99989706",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989706",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Easy Listening",
+   "tvg_id": "99989708",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989708",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Exitos del Momento",
+   "tvg_id": "99989709",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989709",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Fado Classics",
+   "tvg_id": "99989720",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989720",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "NBC News NOW",
+   "tvg_id": "99989700",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989700",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Notícias",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Bloomberg TV+",
+   "tvg_id": "pt-bloomberg_bloombergtv_3",
+   "stream": "https://d96f88d6.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctcHRfQmxvb21iZXJnVFZQbHVzX0hMUw/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Notícias",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Bloomberg Originals",
+   "tvg_id": "pt-bloomberg_bloombergoriginals_6",
+   "stream": "https://ca95ba6f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctcHRfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Notícias",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "DW",
+   "tvg_id": "lgelc6000022980_PT",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16658",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Notícias",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "CNBC",
+   "tvg_id": "cnbcpe_cnbcpe_PT",
+   "stream": "https://amg01079-nbcuuk-amg01079c1-lg-pt-2035.playouts.now.amagi.tv/playlist/amg01079-nbcuukfast-cnbcpe-lgpt/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Notícias",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "CNN Headlines International",
+   "tvg_id": "cnnfastpt_cnnfastpt_PT",
+   "stream": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00405-rakutentv-cnnfastlg-rakuten-lgpt/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Notícias",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Breaking News",
+   "tvg_id": "breakingnewseurope_amg02703c48_pt",
+   "stream": "https://amg02703-amg02703c48-amgplt0041.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02703-amg02703c48-amgplt0041/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Notícias",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Breaking Sports News",
+   "tvg_id": "breakingsportsnewseurope_amg02703c47_pt",
+   "stream": "https://amg02703-amg02703c47-amgplt0041.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02703-amg02703c47-amgplt0041/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Notícias",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Top Movies",
+   "tvg_id": "rtv_pt_6741",
+   "stream": "https://top-movies-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6741-playout/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Filmes",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Veja+",
+   "tvg_id": "veja-br",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15964",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "CNN Brasil",
+   "tvg_id": "cnn-money-br",
+   "stream": "https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Notícias",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Times Brasil",
+   "tvg_id": "times-brasil-br",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=17316",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Bandeirantes",
+   "tvg_id": "bandeirantes-br",
+   "stream": "https://amg29547-amg29547c3-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg29547-amg29547c3-amgplt0026/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "USA TODAY News",
+   "tvg_id": "usa-today-news-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/playlist.m3u8?ads.xumo_channelId=99992484",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Notícias",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Superfinanças",
+   "tvg_id": "superfinancas-br",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=17293",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "AuriVerde Brasil",
+   "tvg_id": "auriverde-brasil-br",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=17395",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "NewBrasil",
+   "tvg_id": "newbrasil-br",
+   "stream": "https://d558d23b.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfTmV3Y28tTmV3QnJhc2lsX0hMUw/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Terraviva",
+   "tvg_id": "terraviva-br",
+   "stream": "https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Documentários",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Fish TV",
+   "tvg_id": "fish-tv-br",
+   "stream": "https://63aedfd7.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfTmV3Y28tRmlzaFRWX0hMUw/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "The Walking Dead by AMC",
+   "tvg_id": "the-walking-dead-by-amc-br",
+   "stream": "https://amg01822-amc-amg01822c1-lg-br-8375.playouts.now.amagi.tv/playlist/amg01822-amcnetworkslatinamericallcfast-thewalkingdeadbyamcbr-lgbr/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "FilmRise Séries Gratuitas",
+   "tvg_id": "filmrise-series-gratuitas-br",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992531",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Filmes",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Misty",
+   "tvg_id": "misty-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_233",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "ROMCOM K-Drama",
+   "tvg_id": "romcom-k-drama-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_232",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Séries",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "PlayTV",
+   "tvg_id": "playtv-br",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15039",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Kwai",
+   "tvg_id": "kwai-br",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=17486",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Podpah",
+   "tvg_id": "podpah-br",
+   "stream": "https://eb3aa53e.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfUG9kcGFoX0hMUw/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "AdoroCinema",
+   "tvg_id": "adorocinema-br",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=17549",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Filmes",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "TVPS",
+   "tvg_id": "tvps-br",
+   "stream": "https://amg31225-amg31225c1-amgplt0026.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg31225-amg31225c1-amgplt0026/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Sabor & Arte",
+   "tvg_id": "sabor-arte-br",
+   "stream": "https://acfefcd2.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfTmV3Y28tU2Fib3JBcnRlX0hMUw/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "NEW KFOOD",
+   "tvg_id": "new-kfood-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_002",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Estilo de vida",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "TRAVEL PLUS",
+   "tvg_id": "travel-plus-br",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16313",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Estilo de vida",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "FashionTV",
+   "tvg_id": "fashiontv-br",
+   "stream": "https://amg01546-fashiontv-amg01546c1-lg-br-9558.playouts.now.amagi.tv/playlist/amg01546-fashiontv-fashiontv-lgbr/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Estilo de vida",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "WhE Play",
+   "tvg_id": "whe-play-br",
+   "stream": "https://6bde67eb.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfV2hFUGxheV9ITFM/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "This Old House",
+   "tvg_id": "this-old-house-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992247",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "JOURNY TV",
+   "tvg_id": "journy-tv-br",
+   "stream": "https://linear-252.frequency.stream/dist/lg-br/252/hls/master/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Trace Sport Stars",
+   "tvg_id": "trace-sport-stars-br",
+   "stream": "https://tracetv-tracesportsstar-lgbr.amagi.tv/hls/amagi_hls_data_tracetvAA-trace-sportstars-lg-br/CDN/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Desporto",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "My Little Pet",
+   "tvg_id": "my-little-pet-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_118",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "We Play",
+   "tvg_id": "we-play-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_041",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Nature Time",
+   "tvg_id": "nature-time-br",
+   "stream": "https://amg01515-amg01515c30-lg-br-9221.playouts.now.amagi.tv/playlist/amg01515-blueskyeentertainment-naturetimelatam-lgbr/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Documentários",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "WedoAmorPielSalvaje",
+   "tvg_id": "wedoamorpielsalvaje-br",
+   "stream": "https://amg00735-amg00735c49-lg-latam-10821.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamorpielsalvajepor-lglatam/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Fatos Desconhecidos",
+   "tvg_id": "fatos-desconhecidos-br",
+   "stream": "https://ef9ba9d5.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfRmF0b3NEZXNjb25oZWNpZG9zX0hMUw/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Weekly Idol",
+   "tvg_id": "weekly-idol-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_038",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "SMTOWN",
+   "tvg_id": "smtown-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_381",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "PBS Digital Studios",
+   "tvg_id": "pbs-digital-studios-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992244",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "NatureVision",
+   "tvg_id": "naturevision-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992489",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Documentários",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Arirang",
+   "tvg_id": "arirang-br",
+   "stream": "https://amg02040-lguplus-amg02040c12-lg-br-10254.playouts.now.amagi.tv/playlist/amg02040-lguplus-arirang-lgbr/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "YTN",
+   "tvg_id": "ytn-br",
+   "stream": "https://amg01614-amg01614c1-amgplt0026.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg01614-amg01614c1-amgplt0026/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Newsmax2",
+   "tvg_id": "newsmax2-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/index.m3u8?ads.xumo_channelId=99992483",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Notícias",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Highway To Heaven Brazil",
+   "tvg_id": "highway-to-heaven-brazil-br",
+   "stream": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992533",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "NEW KPOP",
+   "tvg_id": "new-kpop-br",
+   "stream": "https://d1243acc59954ef9bdd02bd9d13025cb.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/LG-br_NewKPop/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "This Is Happening",
+   "tvg_id": "this-is-happening-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992146",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Powernation",
+   "tvg_id": "powernation-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992491",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "K-STAR GOLF",
+   "tvg_id": "k-star-golf-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_172",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Desporto",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Refresh my Soul CBS",
+   "tvg_id": "refresh-my-soul-cbs-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_158",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "KBS World",
+   "tvg_id": "kbs-world-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_rt100",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Turma Da Monica",
+   "tvg_id": "turma-da-monica-br",
+   "stream": "https://amg00740-sofa-amg00740c9-lg-br-7304.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-turmadamonicaportuguese-lgbr/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "El Reino Infantil POR",
+   "tvg_id": "el-reino-infantil-por-br",
+   "stream": "https://amg17724-amg17724c3-lg-br-11389.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg17724-purodigitalandstudioslu-elreinoinfantilerpor-lgbr/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Infantil",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Dove Channel",
+   "tvg_id": "dove-channel-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/playlist.m3u8?ads.xumo_channelId=99992492",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Nickelodeon Clássico",
+   "tvg_id": "nickelodeon-classico-br",
+   "stream": "https://jmp2.uk/plu-5f12151794c1800007a8ae63.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Infantil",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Baby Einstein",
+   "tvg_id": "baby-einstein-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992129",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Infantil",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Cocobi",
+   "tvg_id": "cocobi-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_104",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Good Game",
+   "tvg_id": "good-game-br",
+   "stream": "https://e3acb9ce.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfR29vZEdhbWVfSExT/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "N Sports",
+   "tvg_id": "n-sports-br",
+   "stream": "https://9dddda88.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfTlNwb3J0c19ITFM/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Desporto",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Desimpedidos",
+   "tvg_id": "desimpedidos-br",
+   "stream": "https://697bdb92.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfRGVzaW1wZWRpZG9zX0hMUw/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "CazeTV",
+   "tvg_id": "cazetv-br",
+   "stream": "https://amg17930-amg17930c2-amgplt0026.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg17930-amg17930c2-amgplt0026/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "GPTV",
+   "tvg_id": "gptv-br",
+   "stream": "https://ed9e7add.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfR1BUVl9ITFM/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Acelerados",
+   "tvg_id": "acelerados-br",
+   "stream": "https://b25a2627.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfQWNlbGVyYWRvc19ITFM/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Red Bull TV",
+   "tvg_id": "red-bull-tv-br",
+   "stream": "https://3f0d735c961943e3938c424c08ae5a1a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-LG_BR/1026/lgtv/hls/avc/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "EASL TV",
+   "tvg_id": "easl-tv-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_391",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Fit Dance",
+   "tvg_id": "fit-dance-br",
+   "stream": "https://ef35c2de.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfRml0RGFuY2VfSExT/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Billiard TV",
+   "tvg_id": "billiard-tv-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/billi.m3u8?ads.xumo_channelId=99992250",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Waypoint TV",
+   "tvg_id": "waypoint-tv-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/playlist.m3u8?ads.xumo_channelId=99992493",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "GLORY Kickboxing",
+   "tvg_id": "glory-kickboxing-br",
+   "stream": "https://932b672f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfR2xvcnlLaWNrYm94aW5nX0hMUw/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Desporto",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Mubeat",
+   "tvg_id": "mubeat-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_004",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Show Champion",
+   "tvg_id": "show-champion-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_037",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "K-ASMR",
+   "tvg_id": "k-asmr-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_263",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "essential;",
+   "tvg_id": "essential-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_247",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Hinos de Futebol",
+   "tvg_id": "stingray-hinos-de-futebol-br",
+   "stream": "https://lotus.stingray.com/ads/ose-347ads-montreal/lgchannels/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Desporto",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Stingray Today's Latin Pop",
+   "tvg_id": "stingray-today-s-latin-pop-br",
+   "stream": "https://lotus.stingray.com/ads/ose-190ads-montreal/lgchannels/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "TikTok Radio",
+   "tvg_id": "tik-tok-radio-by-stingray-brasil-br",
+   "stream": "https://lotus.stingray.com/ads/tiktok-385ads_tt000-montreal/lgchannels/master.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Música",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Minha Vênus",
+   "tvg_id": "minha-venus-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_205",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Friendly Rivalry",
+   "tvg_id": "friendly-rivalry-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_209",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Mi identificación es Belleza de Gangnam",
+   "tvg_id": "mi-identificacion-es-belleza-de-gangnam-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_208",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Herdeiros",
+   "tvg_id": "herdeiros-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_207",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "K-Vibe",
+   "tvg_id": "k-vibe-br",
+   "stream": "https://amg30822-amg30822c1-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg30822-amg30822c1-amgplt0026/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Xumo Filmes Grátis",
+   "tvg_id": "xumo-filmes-gratis-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992307",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Filmes",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "NEW KMOVIES",
+   "tvg_id": "new-kmovies-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_012",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Filmes",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "American Classics",
+   "tvg_id": "american-classics-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992241",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Dark Matter TV Brazil",
+   "tvg_id": "dark-matter-tv-brazil-br",
+   "stream": "https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992147",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "CinEspanto",
+   "tvg_id": "cinespanto-br",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=11823",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Filmes",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Runtime Crime",
+   "tvg_id": "runtime-crime-br",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=11824",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Séries",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Runtime Romance",
+   "tvg_id": "runtime-romance-br",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=11828",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Runtime Familia",
+   "tvg_id": "runtime-familia-br",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=11826",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Runtime Comédia",
+   "tvg_id": "runtime-comedia-br",
+   "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13230",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Sessao Trash",
+   "tvg_id": "sessao-trash-br",
+   "stream": "https://amg00711-amg00711c11-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00711-amg00711c11-amgplt0026/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Cindie TV",
+   "tvg_id": "cindie-tv-br",
+   "stream": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_id=newid_rt077",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Entretenimento",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Filmelier TV Vida Real",
+   "tvg_id": "filmelier-tv-vida-real-br",
+   "stream": "https://amg00740-sofa-amg00740c16-lg-br-9132.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-vidareal-lgbr/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Filmes",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Filmelier TV Paixão",
+   "tvg_id": "filmelier-tv-paixao-br",
+   "stream": "https://amg00740-sofa-amg00740c17-lg-br-8613.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-filmeliertvpaixao-lgbr/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Filmes",
+   "teste": "sem_verificacao_epg"
+  },
+  {
+   "nome": "Sony One Cinema",
+   "tvg_id": "sony-one-cinema-br",
+   "stream": "https://030a58d4abe245219e65752f7f51ad25.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-br_SonyOneCinema/playlist.m3u8",
+   "falhas_consecutivas": 0,
+   "origem": "publicado",
+   "grupo": "Filmes",
+   "teste": "sem_verificacao_epg"
+  }
+ ],
+ "recusados_detalhe": [],
+ "excluidos_detalhe": [],
+ "guia_so_lista": {
+  "canais": 328,
+  "retirados": 4,
+  "acrescentados": 4,
+  "programas": 2920,
+  "nomes_limpos": 6,
+  "epg_extra": {
+   "cnn-money-br": {
+    "fonte": "https://raw.githubusercontent.com/riverpso/listas-portugal/main/mpt-epg.xml.gz",
+    "id_fonte": "CNNBrasil.br",
+    "programas": 116,
+    "sobreposicoes_removidas": 0
+   }
+  },
+  "sobreposicoes_removidas": 0
+ },
+ "nomes_guia_limpos": 6
+}

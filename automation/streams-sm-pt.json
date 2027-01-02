@@ -1,0 +1,372 @@
+{
+  "fonte": "grelha oficial PT de 44 canais lida em samsung.com/pt a 2026-12-20; entregas provadas ao vivo em Portugal no navegador do utilizador (master, variante e segmentos, masters sem parametros de consulta); API oficial exige pedido assinado e recusou com code 4000",
+  "grelha_total": 44,
+  "canais": {
+    "euronews-live-por": {
+      "nome": "Euronews LIVE",
+      "numero": 4004,
+      "grupo": "Notícias",
+      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/afd1ed10-22b0-42b9-928b-a6621c4d1ea6.png",
+      "logo_cor": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/74a45a90-1f39-43cb-b8c6-62f9c10cb998.jpeg",
+      "url": "https://euronews-live-por-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6572-restreaming/bitok/eyJzdGlkIjoiYjUyNzljZjMtNzE2MC00NjJjLWExNjQtZTg3MzdhZTE1YzljIiwibWt0IjoicHQiLCJjaCI6NjU3MiwicHRmIjo1fQ%3D%3D/live/eds/euronews-pt/26035/euronews-pt.m3u8",
+      "fonte_epg": "euronews-live-por",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "limpa",
+        "data": "2026-12-20"
+      }
+    },
+    "young-hollywood": {
+      "nome": "Young Hollywood",
+      "numero": 4219,
+      "grupo": "Entretenimento",
+      "logo": "https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos/sm-young-hollywood-branco.png",
+      "logo_cor": "https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos/sm-young-hollywood.png",
+      "url": "https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8",
+      "fonte_epg": null,
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "limpa",
+        "data": "2026-12-20"
+      }
+    },
+    "wedotv-pele-salvagem": {
+      "nome": "Piel Salvaje",
+      "numero": 4270,
+      "grupo": "Documentários",
+      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/51f08761-d5d1-4afa-9255-768279bfe5f8.png",
+      "logo_cor": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7c669c95-5795-482e-b424-e9287e5b612b.jpeg",
+      "url": "https://amg00735-amg00735c49-rakuten-pt-8599.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamorpielsalvajepor-rakutenpt/playlist.m3u8",
+      "fonte_epg": "wedotv-pele-salvagem",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "master limpo",
+        "data": "2026-12-20"
+      }
+    },
+    "documentaries-rakuten-tv": {
+      "nome": "Documentários - Rakuten TV",
+      "numero": 4434,
+      "grupo": "Documentários",
+      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/59852d7d-c8fc-4967-962d-febe2e6897e2.png",
+      "logo_cor": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/2018ce05-6c8e-47e9-9e17-de564954ba5c.jpeg",
+      "url": "https://documentaries-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6222-playout/master.m3u8",
+      "fonte_epg": "documentaries-rakuten-tv",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "master limpo",
+        "data": "2026-12-20"
+      }
+    },
+    "travelxp-pt": {
+      "nome": "Travelxp",
+      "numero": 4524,
+      "grupo": "Lifestyle",
+      "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/b5eb4388-b705-425d-90f9-2e05491e1df2.png",
+      "logo_cor": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/388df9de-0bf1-4d6b-95a3-63cd433860b5.jpeg",
+      "url": "https://b3cc72d0160f4e168712e880c78c4dcc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pt_TravelXP/playlist.m3u8",
+      "fonte_epg": "travelxp-pt",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "limpa",
+        "data": "2026-12-20"
+      }
+    },
+    "africanews-eng": {
+      "nome": "Africanews",
+      "numero": 4563,
+      "grupo": "Notícias",
+      "logo": "https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/8e7c8df9-a7ff-4ed9-a8c1-760f8064ac0a.png",
+      "logo_cor": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/7ccdfe2a-385a-4ba4-af56-6cdcb85aa494.jpeg",
+      "url": "https://africanews-eng-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6576-restreaming/bitok/eyJzdGlkIjoiMzIzNTRmNWItYTlkZS00ZmY3LTlhZmYtNTBmMmUyZWVhMjM3IiwibWt0IjoicHQiLCJjaCI6NjU4MywicHRmIjo1fQ%3D%3D/live/eds/africanews-en/26036/africanews-en.m3u8",
+      "fonte_epg": "africanews-eng",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "limpa",
+        "data": "2026-12-20"
+      }
+    },
+    "bloomberg-tv-plus": {
+      "nome": "Bloomberg TV+",
+      "numero": 4572,
+      "grupo": "Notícias",
+      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/eda4d06b-6685-44ea-887d-985839dd1463.png",
+      "logo_cor": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/80bb6ac5-9dbf-44fb-8716-dd84aec360f8.jpeg",
+      "url": "https://86ebec83.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ1RWUGx1c19ITFM/playlist.m3u8",
+      "fonte_epg": "bloomberg-tv-plus",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "limpa",
+        "data": "2026-12-20"
+      }
+    },
+    "the-reuters-60": {
+      "nome": "Reuters",
+      "numero": 4575,
+      "grupo": "Notícias",
+      "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/6f3cdcb7-ad53-489a-b2f2-7e234189f90a.png",
+      "logo_cor": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/c3defe95-3188-4b5d-9cf6-68ca7b3e1767.jpeg",
+      "url": "https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8",
+      "fonte_epg": "the-reuters-60",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "master limpo",
+        "data": "2026-12-20"
+      }
+    },
+    "bloomberg-originals-new": {
+      "nome": "Bloomberg Originals",
+      "numero": 4590,
+      "grupo": "Notícias",
+      "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/8da643c7-9c7c-4a73-84b1-96824c200c6e.png",
+      "logo_cor": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/d6c3cf95-3570-44fa-a3db-ca215ded6396.jpeg",
+      "url": "https://e96a7526.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ09yaWdpbmFsc19ITFM/playlist.m3u8",
+      "fonte_epg": "bloomberg-originals-new",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "limpa",
+        "data": "2026-12-20"
+      }
+    },
+    "tennis-plus": {
+      "nome": "Tennis TV",
+      "numero": 4608,
+      "grupo": "Desporto",
+      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/24966fb1-d4f0-4d97-90a3-f7d50684feb0.png",
+      "logo_cor": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/a0922c6a-1c35-4fe3-a0cd-688efa948a68.jpeg",
+      "url": "https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0165/playlist.m3u8",
+      "fonte_epg": "tennis-plus",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "master limpo",
+        "data": "2026-12-20"
+      }
+    },
+    "red-bull-tv-eu-new": {
+      "nome": "Red Bull TV",
+      "numero": 4609,
+      "grupo": "Desporto",
+      "logo": "https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/aa0ecafe-837f-4350-9de0-02cf0576182d.png",
+      "logo_cor": "https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/06a787cf-35c5-40c9-9182-7a0f5ac9cd4c.jpeg",
+      "url": "https://5dd0aa61d6924de0a2558657f5beaef7.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-641-WORBEUENFAST-RAKUTEN_EU/641/rakuten/hls/master/playlist.m3u8",
+      "fonte_epg": "red-bull-tv-eu-new",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "limpa",
+        "data": "2026-12-20"
+      }
+    },
+    "top-barca-eng": {
+      "nome": "Barça 24H",
+      "numero": 4639,
+      "grupo": "Desporto",
+      "logo": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/d7e84c82-f43c-4de0-8d25-6d276f88ac8e.png",
+      "logo_cor": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/8b76cb89-0649-4faa-909c-a8ae8acc14f7.png",
+      "url": "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
+      "fonte_epg": "top-barca-eng",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "master limpo",
+        "data": "2026-12-20"
+      }
+    },
+    "inter-24-7-eng": {
+      "nome": "INTER 24/7",
+      "numero": 4643,
+      "grupo": "Desporto",
+      "logo": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/9863bd8c-3eec-475f-a4de-ff079eb1f771.png",
+      "logo_cor": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/b842a4f0-b1f9-463e-a6e8-d9a6ed5742ca.jpeg",
+      "url": "https://amg27604-amg27604c1-amgplt0165.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0165/playlist.m3u8",
+      "fonte_epg": "inter-24-7-eng",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "master limpo",
+        "data": "2026-12-20"
+      }
+    },
+    "racer-international": {
+      "nome": "MAVTV Motorsports Network",
+      "numero": 4660,
+      "grupo": "Desporto",
+      "logo": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/72a78bf8-e524-4c3b-aa8a-0cb53f10b1cd.png",
+      "logo_cor": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e99fd425-48f6-4ced-b550-a9faca315a4d.jpeg",
+      "url": "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8",
+      "fonte_epg": "racer-international",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "master limpo",
+        "data": "2026-12-20"
+      }
+    },
+    "metal-rocks": {
+      "nome": "Metal.Rocks",
+      "numero": 4745,
+      "grupo": "Música e ambiente",
+      "logo": "https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/a54c2bde-fc93-426c-a78b-6ad08a2affc6.png",
+      "logo_cor": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/d87dc825-59c3-42cd-b973-a619c211f3a3.jpeg",
+      "url": "https://amg00771-amg00771c5-rakuten-gb-9713.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00771-kochfilmsfast-metalrocks-rakutengb/playlist.m3u8",
+      "fonte_epg": "metal-rocks",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "master limpo",
+        "data": "2026-12-20"
+      }
+    },
+    "qwest-tv": {
+      "nome": "Qwest TV",
+      "numero": 4754,
+      "grupo": "Música e ambiente",
+      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/e416d800-d9aa-438f-a527-04dcaba97ec0.png",
+      "logo_cor": "https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/ea0298dc-538a-44b7-b58c-fa23625ff1a0.jpeg",
+      "url": "https://qwest-jazz-rakuten-samsung.amagi.tv/playlist.m3u8",
+      "fonte_epg": null,
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "limpa",
+        "data": "2026-12-20"
+      }
+    },
+    "brat-tv": {
+      "nome": "Brat TV",
+      "numero": 4816,
+      "grupo": "Entretenimento",
+      "logo": "https://raw.githubusercontent.com/riverpso/listas-portugal/main/logos/sm-brat-tv.png",
+      "logo_cor": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC240001823_20241014T232222SQUARE.png",
+      "url": "https://brat-rakuten-samsung.amagi.tv/playlist.m3u8",
+      "fonte_epg": null,
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "limpa (reprodução nativa)",
+        "data": "2026-12-20"
+      }
+    },
+    "barbie-friends-rakuten-tv": {
+      "nome": "Barbie & Friends",
+      "numero": 4818,
+      "grupo": "Infantil",
+      "logo": "https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/30ea1160-54da-49ad-b690-bbe1d93976b4.png",
+      "logo_cor": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/f92d34dd-f528-40a4-b9d3-5fd96865254e.jpeg",
+      "url": "https://barbie-friends-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7636-playout/master.m3u8",
+      "fonte_epg": "barbie-friends-rakuten-tv",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "master limpo",
+        "data": "2026-12-20"
+      }
+    },
+    "pingu-rakuten-tv": {
+      "nome": "Pingu",
+      "numero": 4820,
+      "grupo": "Infantil",
+      "logo": "https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/e06b8708-3564-42dc-ac57-985bb3c42a45.png",
+      "logo_cor": "https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/f2292d8b-1aea-4b6f-a650-a5fd415fdcbb.jpeg",
+      "url": "https://pingu-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7632-playout/master.m3u8",
+      "fonte_epg": "pingu-rakuten-tv",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "master limpo",
+        "data": "2026-12-20"
+      }
+    },
+    "family-rakuten-tv": {
+      "nome": "Em família - Rakuten TV",
+      "numero": 4842,
+      "grupo": "Séries de TV",
+      "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/476faeb2-0128-4709-8a60-67c1b253a55e.png",
+      "logo_cor": "https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/fd22d8fd-d843-4e28-b1d4-650dbe5f8bda.jpeg",
+      "url": "https://family-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6213-playout/master.m3u8",
+      "fonte_epg": "family-rakuten-tv",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "master limpo",
+        "data": "2026-12-20"
+      }
+    },
+    "top-movies-rakuten-tv": {
+      "nome": "Top Movies - Rakuten TV",
+      "numero": 4998,
+      "grupo": "Filmes",
+      "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/b92a85cc-d53a-4ccd-af24-b985ce3db702.png",
+      "logo_cor": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/291c370f-b4e3-41ed-b5b4-d5b35d52ebb0.jpeg",
+      "url": "https://top-movies-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6741-playout/master.m3u8",
+      "fonte_epg": "top-movies-rakuten-tv",
+      "prova_pt": {
+        "master": 200,
+        "variante": 200,
+        "segmento": 206,
+        "forma": "master limpo",
+        "data": "2026-12-20"
+      }
+    }
+  },
+  "sem_entrega": [
+    "Conan O'Brien TV",
+    "Dhar Mann TV",
+    "Mark Rober TV",
+    "Quantum Makers",
+    "Crime Scene TV",
+    "Ice Pilots",
+    "Jade Fever",
+    "Homeful",
+    "INFAST",
+    "Waterbear",
+    "NatureTime",
+    "Journy TV",
+    "CNN Headlines International",
+    "Sky News International",
+    "Rolling Stones Takeover",
+    "Cozy Vibes",
+    "Storm Vibes",
+    "Rainy Day Vibes",
+    "Fall Vibes",
+    "Island Vibes",
+    "Ocean Vibes",
+    "Fireplace Vibes",
+    "MyTime Movie Network"
+  ],
+  "notas_epg": {
+    "qwest-tv": "guia rk traz blocos horarios genericos sem resumo; sem fonte de programas reais localizada",
+    "young-hollywood": "sem fonte de programas localizada",
+    "brat-tv": "sem fonte de programas localizada"
+  }
+}

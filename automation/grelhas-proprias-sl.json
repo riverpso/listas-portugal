@@ -1,0 +1,1813 @@
+{
+ "recolha": {
+  "data": "2026-12-20",
+  "periodicidade": "semanal",
+  "nota": "Horários semanais publicados pelos próprios canais nos sítios oficiais, recolhidos página a página com a prova de cada horário. A recolha repete-se semanalmente: reler as fontes registadas, actualizar programas e a data. Sem episódios nem datas inventadas. TV Difusão: grelha lida ao vivo a 2026-12-20 em tvdifusao.com.br/programas.php, blocos de uma hora das 00h às 24h todos os dias, CINE DIFUSÃO, resumo «Sessão de filmes» no bloco das 00h de segunda a sexta; fuso não indicado na página, canal brasileiro de cobertura nacional, America/Sao_Paulo com conversão para UTC."
+ },
+ "canais": {
+  "soul-348": {
+   "nome": "TV DA QUEBRADA",
+   "fuso": "America/Sao_Paulo",
+   "fonte": "https://www.tvdaquebrada.com.br/",
+   "programas": [
+    {
+     "titulo": "Bom Dia Quebrada",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "06:00",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.tvdaquebrada.com.br/"
+    },
+    {
+     "titulo": "Papo Reto",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "09:00",
+     "fim": null,
+     "resumo": "Conversas sem roteiro com quem faz a quebrada acontecer: empreendedores, artistas e lideranças da comunidade.",
+     "prova": "https://www.tvdaquebrada.com.br/"
+    },
+    {
+     "titulo": "QB News",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "11:30",
+     "fim": null,
+     "resumo": "A notícia com a cara da periferia: o que acontece no bairro, na cidade e no mundo, direto ao ponto.",
+     "prova": "https://www.tvdaquebrada.com.br/"
+    },
+    {
+     "titulo": "Muro Falado",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "13:00",
+     "fim": null,
+     "resumo": "Grafite, arte de rua e os artistas que transformam os muros da cidade em galeria a céu aberto.",
+     "prova": "https://www.tvdaquebrada.com.br/"
+    },
+    {
+     "titulo": "Várzea Total",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "15:00",
+     "fim": null,
+     "resumo": "O futebol de várzea como ele é: jogos da comunidade, craques do bairro e toda a emoção da pelada de domingo.",
+     "prova": "https://www.tvdaquebrada.com.br/"
+    },
+    {
+     "titulo": "Várzea Total",
+     "dias": [
+      5
+     ],
+     "inicio": "08:00",
+     "fim": null,
+     "resumo": "O futebol de várzea como ele é: jogos da comunidade, craques do bairro e toda a emoção da pelada de domingo.",
+     "prova": "https://www.tvdaquebrada.com.br/"
+    },
+    {
+     "titulo": "Passinho em Cena",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "17:00",
+     "fim": null,
+     "resumo": "Batalhas de passinho, breaking e os novos talentos da dança urbana disputando o respeito da pista.",
+     "prova": "https://www.tvdaquebrada.com.br/"
+    },
+    {
+     "titulo": "Funk na Quebrada",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "19:00",
+     "fim": null,
+     "resumo": "O som que nasce na periferia direto para a sua tela: shows ao vivo, lançamentos e os MCs que estão estourando no baile.",
+     "prova": "https://www.tvdaquebrada.com.br/"
+    },
+    {
+     "titulo": "QB News Noite",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "21:00",
+     "fim": null,
+     "resumo": "A notícia com a cara da periferia: o que acontece no bairro, na cidade e no mundo, direto ao ponto.",
+     "prova": "https://www.tvdaquebrada.com.br/"
+    },
+    {
+     "titulo": "Sessão Quebrada",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "22:00",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.tvdaquebrada.com.br/"
+    },
+    {
+     "titulo": "Madrugada QB",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "00:00",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.tvdaquebrada.com.br/"
+    }
+   ]
+  },
+  "soul-69": {
+   "nome": "VRT Channel",
+   "fuso": "America/Sao_Paulo",
+   "fonte": "https://vrtchannel.tv.br",
+   "programas": [
+    {
+     "titulo": "DESENHOS",
+     "dias": [
+      0
+     ],
+     "inicio": "12:00",
+     "fim": "14:00",
+     "resumo": "2 Horas de Desenhos Clássicos: Uma Viagem no Tempo! Reviva momentos nostálgicos com 2 horas de desenhos antigos, perfeitos para os mais velhos relembrar suas infâncias e para as crianças se divertirem com histórias atemporais.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "ASTROLOGUÊS",
+     "dias": [
+      0
+     ],
+     "inicio": "14:00",
+     "fim": "14:30",
+     "resumo": "O Programa ASTROLOGUES apresentado por Jaqueline Cordeiro. Todas as segundas-feiras, ela oferece valiosos insights para ajudá-lo a ter uma semana mais equilibrada e harmoniosa. Prepare-se para receber orientações que iluminam seu caminho e potencializam suas decisões! Não perca as leituras astrológicas e de tarô de Jaqueline Cordeiro!",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "DESTINO LATIM AMERICA",
+     "dias": [
+      0
+     ],
+     "inicio": "15:00",
+     "fim": "15:30",
+     "resumo": "Programa Turistico sobre diferentes paises e locais turisticos da America Latina. Todo em espanhol com legenda em Português.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "DoBalacobaco 2.Zé",
+     "dias": [
+      0
+     ],
+     "inicio": "17:00",
+     "fim": "19:00",
+     "resumo": "O programa Do Balacobaco 2.Zé, exibido pela 89FM (A Rádio Rock – 89,1 MHz em São Paulo)é uma atração focada em humor, variedades, notícias e muita interatividade com o ouvinte, indo ao ar de segunda a sexta-feira. O programa é comandado por Zé Luiz, Yuri Danka e Rafaella Rondelli.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "ASTROLOGUÊS",
+     "dias": [
+      0
+     ],
+     "inicio": "19:00",
+     "fim": "19:20",
+     "resumo": "O Programa ASTROLOGUES apresentado por Jaqueline Cordeiro. Todas as segundas-feiras, ela oferece valiosos insights para ajudá-lo a ter uma semana mais equilibrada e harmoniosa. Prepare-se para receber orientações que iluminam seu caminho e potencializam suas decisões! Não perca as leituras astrológicas e de tarô de Jaqueline Cordeiro!",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "Volta ao Mundo",
+     "dias": [
+      0
+     ],
+     "inicio": "20:00",
+     "fim": "20:30",
+     "resumo": "Narrada por Guga Dias (Diário de Motocicleta), viagens de motocicleta, por diferentes partes do mundo. Ele narra as escolhas, os caminhos, os destinos e os perrengues de quem viaja pelo mundo dirigindo uma motocicleta.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "CONEXÃO VRT",
+     "dias": [
+      0
+     ],
+     "inicio": "21:00",
+     "fim": "21:30",
+     "resumo": "Drica Lopes conduz entrevistas inspiradoras com empresários e empreendedores de diversas categorias, explorando suas visões únicas sobre o mercado, carreira e inovação. Neste programa, você terá a oportunidade de ouvir histórias fascinantes e insights valiosos que revelam como cada um deles enfrenta os desafios do mundo dos negócios. Prepare-se para se inspirar com ideias inovadoras […]",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "SESSÃO DE DESENHO",
+     "dias": [
+      1
+     ],
+     "inicio": "12:00",
+     "fim": "13:59",
+     "resumo": "Seleção de desenhos que foram sucesso a algumas decadas.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "Blitz Cultural",
+     "dias": [
+      1
+     ],
+     "inicio": "14:00",
+     "fim": "15:00",
+     "resumo": "Apresentado por Daniel Marx, o programa traz entrevistas com artistas, músicos, escritores e artistas plásticos. Em cada episódio, Daniel explora o universo criativo de seus convidados, proporcionando conversas profundas e inspiradoras que revelam suas trajetórias, processos artísticos e visões únicas sobre a cultura.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "TEMPERO DO JAPA",
+     "dias": [
+      1
+     ],
+     "inicio": "15:00",
+     "fim": "14:30",
+     "resumo": "O programa “Tempero do Japa” é apresentado pelo chef Marcelo Assakawa, que traz à tona a rica culináriaE suas diversas variedades. Com uma abordagem envolvente, Marcelo compartilha receitas autênticas, dicas práticas e curiosidades sobre a cultura gastronômica enquanto entrevista diferentes personalidades.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "Do Balacobaco 2.Zé",
+     "dias": [
+      1
+     ],
+     "inicio": "17:00",
+     "fim": "19:00",
+     "resumo": "O programa Do Balacobaco 2.Zé, produzido pela 89FM (A Rádio Rock – 89,1 MHz em São Paulo)é uma atração focada em humor, variedades, notícias e muita interatividade com o ouvinte, indo ao ar de segunda a sexta-feira às 17h. O programa é comandado por Zé Luiz, Yuri Danka e Rafaella Rondelli.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "VIDA ARRETADA",
+     "dias": [
+      1
+     ],
+     "inicio": "19:00",
+     "fim": "19:29",
+     "resumo": "Travel Embarque nesse programa e acompanhe viagens, histórias e relatos sobre aventuras do Brasil e ao redor do mundo, com dicas preciosas de um casal que ama viajar e escolheu compartilhar tudo isso com você.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "A MENSAGEIRA",
+     "dias": [
+      1
+     ],
+     "inicio": "20:00",
+     "fim": "20:31",
+     "resumo": "GUGA da respostas rápidas as perguntas relativas a viagens de moto.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "SEU ESPAÇO – TRANSFORMANDO AMBIENTES",
+     "dias": [
+      1
+     ],
+     "inicio": "21:00",
+     "fim": "21:30",
+     "resumo": "Apresentado por Cátia Ferreira, o programa explora como a arquitetura, o design e o urbanismo podem transformar nossas vidas e identidades. Através de entrevistas com especialistas, locações inspiradoras e episódios de “faça você mesmo”, cada edição revela como os espaços que habitamos podem ser criados, adaptados e apropriados de maneira criativa, funcional e autêntica. Prepare-se […]",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "Sessão de desenhos",
+     "dias": [
+      2
+     ],
+     "inicio": "12:30",
+     "fim": "13:59",
+     "resumo": "Seleção de desenhos que foram sucesso no passado.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "CIÊNCIA E CULTURA VAMOS BRINCAR",
+     "dias": [
+      2
+     ],
+     "inicio": "14:00",
+     "fim": "14:30",
+     "resumo": "Programa voltado as crianças e adolescentes com foco na ciência e cultura.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "Do Balacobaco 2.Zé",
+     "dias": [
+      2
+     ],
+     "inicio": "17:00",
+     "fim": "19:00",
+     "resumo": "O programa Do Balacobaco 2.Zé, exibido pela 89FM (A Rádio Rock – 89,1 MHz em São Paulo)é uma atração focada em humor, variedades, notícias e muita interatividade com o ouvinte, indo ao ar de segunda a sexta-feira. O programa é comandado por Zé Luiz, Yuri Danka e Rafaella Rondelli.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "VIAJANDO PELO BRASIL",
+     "dias": [
+      2
+     ],
+     "inicio": "19:00",
+     "fim": "19:30",
+     "resumo": "Programa de viagem, feito pelo Brasil pos pandemia.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "Vértice",
+     "dias": [
+      2
+     ],
+     "inicio": "21:00",
+     "fim": "21:40",
+     "resumo": "No programa apresentado por Suellen Arrigo, mulheres incríveis compartilham suas histórias inspiradoras e valiosas lições de vida. Em um ambiente descontraído e repleto de bom humor, Suellen aborda as diversas necessidades e desafios enfrentados pelas mulheres, promovendo diálogos autênticos e enriquecedores. Prepare-se para se inspirar com relatos que emocionam e empoderam, enquanto você descobre novas […]",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "MODA COM HISTÓRIA",
+     "dias": [
+      2
+     ],
+     "inicio": "21:00",
+     "fim": "21:20",
+     "resumo": "No programa de 2022, Laura Wie aborda o universo da moda e sua evolução ao longo dos anos. Com uma perspectiva única, ela analisa as transformações nas tendências, estilos e influências que moldaram a indústria, oferecendo insights valiosos sobre como a moda reflete e impacta a sociedade contemporânea.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "ALÉM DA MAKE",
+     "dias": [
+      2
+     ],
+     "inicio": "22:00",
+     "fim": "23:50",
+     "resumo": "Apresentado por Claudia Zanni, este talk show reúne celebridades e influenciadores em conversas descontraídas e divertidas. Cada episódio aborda desafios, descobertas pessoais e uma infinidade de outros temas interessantes, proporcionando um espaço leve e envolvente para explorar as histórias e experiências de nossos convidados. Prepare-se para se inspirar e se divertir!",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "CINE ARTE VARIETY",
+     "dias": [
+      2
+     ],
+     "inicio": "23:00",
+     "fim": "23:31",
+     "resumo": "Apresentado por Aymara Limma, diretamente de Veneza, o programa traz semanalmente as últimas novidades dos festivais internacionais de cinema e das exposições de arte plástica na Europa. Com um olhar atento às tendências, você ficará por dentro das principais atualizações e eventos do mundo artístico e cinematográfico, sempre repleto de surpresas e descobertas fascinantes. E […]",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "Sessão de desenhos",
+     "dias": [
+      3
+     ],
+     "inicio": "12:00",
+     "fim": "13:59",
+     "resumo": "Diferentes desenhos que fizeram sucesso no passado.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "CASAMENTO SOB MEDIDA",
+     "dias": [
+      3
+     ],
+     "inicio": "14:00",
+     "fim": "14:30",
+     "resumo": "Sabrina Borgo nos apresenta o universo fascinante por trás dos casamentos, tudo de maneira divertida e descontraída. Em cada episódio, ela explora os detalhes, as tradições e as tendências que envolvem essa celebração, proporcionando dicas e insights valiosos para tornar o grande dia ainda mais especial.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "GIVEBACK",
+     "dias": [
+      3
+     ],
+     "inicio": "15:00",
+     "fim": "15:30",
+     "resumo": "Marina Martins apresenta pessoas que atuam no terceiro setor, destacando as mudanças impactantes que elas promovem e as histórias inspiradoras que têm para contar. Em cada episódio, Marina mergulha nas experiências de indivíduos dedicados a causas sociais, revelando como suas ações transformam vidas e comunidades, e inspirando todos nós a contribuir para um mundo melhor.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "Do Balacobaco 2.Zé",
+     "dias": [
+      3
+     ],
+     "inicio": "17:00",
+     "fim": "19:00",
+     "resumo": "O programa Do Balacobaco 2.Zé, exibido pela 89FM (A Rádio Rock – 89,1 MHz em São Paulo)é uma atração focada em humor, variedades, notícias e muita interatividade com o ouvinte, indo ao ar de segunda a sexta-feira. O programa é comandado por Zé Luiz, Yuri Danka e Rafaella Rondelli.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "VRT BEAUTY",
+     "dias": [
+      3
+     ],
+     "inicio": "19:00",
+     "fim": "19:30",
+     "resumo": "Kim Khalil e Márcio Grimaldi apresentam o programa VRT Beauty, que traz um bate-papo leve sobre beleza. Nele, você encontrará dicas de maquiagem ao vivo e orientações para o cuidado dos cabelos no dia a dia. Se você quer aprender truques, tirar dúvidas sobre maquiagem e cabelo, não perca! Fique por dentro das tendências, mudanças […]",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "COMER ME FAZ FELIZ",
+     "dias": [
+      3
+     ],
+     "inicio": "20:00",
+     "fim": "20:30",
+     "resumo": "Michele Pontes explora as histórias fascinantes por trás das comidas e suas origens. Em cada episódio, ela investiga como pratos icônicos, revelando as tradições, culturas e narrativas que tornam cada receita única e especial. Prepare-se para uma jornada deliciosa que combina gastronomia e história!",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "SONHO MEU",
+     "dias": [
+      3
+     ],
+     "inicio": "21:00",
+     "fim": "21:30",
+     "resumo": "No programa “Em Sonho Meu”, Walter Feldman recebe convidados de destaque para explorar temas cruciais da contemporaneidade, como modernidade, democracia, política, saúde e muito mais. Com uma abordagem leve e bem-humorada, Feldman conduz diálogos envolventes que oferecem novas perspectivas e reflexões sobre questões atuais. Prepare-se para uma experiência informativa e descontraída que enriquece o entendimento […]",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "Sessão de desenhos",
+     "dias": [
+      4
+     ],
+     "inicio": "12:00",
+     "fim": "13:59",
+     "resumo": "Desenhos antigos que foram sucesso.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "DIALOGOS DA JOALHERIA",
+     "dias": [
+      4
+     ],
+     "inicio": "14:00",
+     "fim": "14:30",
+     "resumo": "O programa destaca tanto novas quanto antigas marcas de design, explorando suas inovações e legados. Com uma abordagem envolvente, cada episódio apresenta tendências, histórias inspiradoras e o impacto dessas marcas no mundo do design, celebrando a criatividade e a evolução estética ao longo do tempo.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "VIVA A PERCUSSÃO",
+     "dias": [
+      4
+     ],
+     "inicio": "15:00",
+     "fim": "15:30",
+     "resumo": "Apresentado por Marcelo Amaro, cantor, compositor, ritmista e educador, o programa celebra a música raiz brasileira com autenticidade e paixão. Marcelo ensina sobre os ritmos, timbres e histórias que fundamentam essa rica tradição musical, proporcionando uma experiência envolvente e educativa que conecta os espectadores às suas raízes culturais.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "Do Balacobaco 2.Zé",
+     "dias": [
+      4
+     ],
+     "inicio": "17:00",
+     "fim": "19:00",
+     "resumo": "O programa Do Balacobaco 2.Zé, exibido pela 89FM (A Rádio Rock – 89,1 MHz em São Paulo)é uma atração focada em humor, variedades, notícias e muita interatividade com o ouvinte, indo ao ar de segunda a sexta-feira. O programa é comandado por Zé Luiz, Yuri Danka e Rafaella Rondelli.",
+     "prova": "https://vrtchannel.tv.br"
+    },
+    {
+     "titulo": "TV MINAS 360",
+     "dias": [
+      4
+     ],
+     "inicio": "19:30",
+     "fim": "20:30",
+     "resumo": "Programa produzido em Minas Gerais, com foco nos empresários locais. Através de entrevistas, o programa destaca as histórias, desafios e conquistas dos empreendedores da região, promovendo a valorização do comércio local e a troca de experiências que inspiram a comunidade empresarial.",
+     "prova": "https://vrtchannel.tv.br"
+    }
+   ]
+  },
+  "soul-265": {
+   "nome": "Vivax",
+   "fuso": "America/Sao_Paulo",
+   "fonte": "https://vivaxtv.com.br/",
+   "programas": [
+    {
+     "titulo": "Série Retrô",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "07:00",
+     "fim": null,
+     "resumo": "Clássicos que atravessaram gerações e seguem encantando fãs. As séries retrô trazem de volta personagens marcantes, tramas inesquecíveis e o charme das produções que fizeram história na TV. Uma viagem no tempo repleta de nostalgia, emoção e boas lembranças.",
+     "prova": "https://vivaxtv.com.br/serie-retro/"
+    },
+    {
+     "titulo": "Série Retrô",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "11:00",
+     "fim": null,
+     "resumo": "Clássicos que atravessaram gerações e seguem encantando fãs. As séries retrô trazem de volta personagens marcantes, tramas inesquecíveis e o charme das produções que fizeram história na TV. Uma viagem no tempo repleta de nostalgia, emoção e boas lembranças.",
+     "prova": "https://vivaxtv.com.br/serie-retro/"
+    },
+    {
+     "titulo": "Série Retrô",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "inicio": "19:30",
+     "fim": null,
+     "resumo": "Clássicos que atravessaram gerações e seguem encantando fãs. As séries retrô trazem de volta personagens marcantes, tramas inesquecíveis e o charme das produções que fizeram história na TV. Uma viagem no tempo repleta de nostalgia, emoção e boas lembranças.",
+     "prova": "https://vivaxtv.com.br/serie-retro/"
+    },
+    {
+     "titulo": "Devoção sertaneja",
+     "dias": [
+      4
+     ],
+     "inicio": "20:00",
+     "fim": null,
+     "resumo": "Um encontro com as raízes da música sertaneja. O programa valoriza modas de viola, causos do interior, histórias de artistas consagrados e talentos locais, celebrando a autenticidade, os costumes e os sons que marcaram gerações no campo e na cidade.",
+     "prova": "https://vivaxtv.com.br/devocao-sertaneja/"
+    },
+    {
+     "titulo": "Devoção sertaneja",
+     "dias": [
+      6
+     ],
+     "inicio": "09:00",
+     "fim": null,
+     "resumo": "Um encontro com as raízes da música sertaneja. O programa valoriza modas de viola, causos do interior, histórias de artistas consagrados e talentos locais, celebrando a autenticidade, os costumes e os sons que marcaram gerações no campo e na cidade.",
+     "prova": "https://vivaxtv.com.br/devocao-sertaneja/"
+    },
+    {
+     "titulo": "Cine retrô",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "12:30",
+     "fim": null,
+     "resumo": "Um espaço dedicado aos clássicos que marcaram época. O Cine Retrô resgata filmes antigos que atravessaram gerações e deixaram sua marca na história do cinema. Uma seleção especial para quem valoriza boas histórias, atuações memoráveis e o charme das produções de outros tempos.",
+     "prova": "https://vivaxtv.com.br/cine-retro/"
+    },
+    {
+     "titulo": "Cine retrô",
+     "dias": [
+      5,
+      6
+     ],
+     "inicio": "11:30",
+     "fim": null,
+     "resumo": "Um espaço dedicado aos clássicos que marcaram época. O Cine Retrô resgata filmes antigos que atravessaram gerações e deixaram sua marca na história do cinema. Uma seleção especial para quem valoriza boas histórias, atuações memoráveis e o charme das produções de outros tempos.",
+     "prova": "https://vivaxtv.com.br/cine-retro/"
+    },
+    {
+     "titulo": "Cine retrô",
+     "dias": [
+      0
+     ],
+     "inicio": "21:00",
+     "fim": null,
+     "resumo": "Um espaço dedicado aos clássicos que marcaram época. O Cine Retrô resgata filmes antigos que atravessaram gerações e deixaram sua marca na história do cinema. Uma seleção especial para quem valoriza boas histórias, atuações memoráveis e o charme das produções de outros tempos.",
+     "prova": "https://vivaxtv.com.br/cine-retro/"
+    },
+    {
+     "titulo": "Cine retrô",
+     "dias": [
+      1,
+      4
+     ],
+     "inicio": "22:00",
+     "fim": null,
+     "resumo": "Um espaço dedicado aos clássicos que marcaram época. O Cine Retrô resgata filmes antigos que atravessaram gerações e deixaram sua marca na história do cinema. Uma seleção especial para quem valoriza boas histórias, atuações memoráveis e o charme das produções de outros tempos.",
+     "prova": "https://vivaxtv.com.br/cine-retro/"
+    },
+    {
+     "titulo": "Cine retrô",
+     "dias": [
+      5
+     ],
+     "inicio": "22:30",
+     "fim": null,
+     "resumo": "Um espaço dedicado aos clássicos que marcaram época. O Cine Retrô resgata filmes antigos que atravessaram gerações e deixaram sua marca na história do cinema. Uma seleção especial para quem valoriza boas histórias, atuações memoráveis e o charme das produções de outros tempos.",
+     "prova": "https://vivaxtv.com.br/cine-retro/"
+    },
+    {
+     "titulo": "Arena Sertaneja",
+     "dias": [
+      5
+     ],
+     "inicio": "21:00",
+     "fim": null,
+     "resumo": "O melhor da música sertaneja em um palco só. Artistas convidados dividem histórias, sucessos e bastidores em entrevistas vibrantes que celebram a cultura sertaneja e aproximam o público das raízes musicais do Brasil.",
+     "prova": "https://vivaxtv.com.br/arena-sertaneja/"
+    },
+    {
+     "titulo": "Arena Sertaneja",
+     "dias": [
+      6
+     ],
+     "inicio": "14:00",
+     "fim": null,
+     "resumo": "O melhor da música sertaneja em um palco só. Artistas convidados dividem histórias, sucessos e bastidores em entrevistas vibrantes que celebram a cultura sertaneja e aproximam o público das raízes musicais do Brasil.",
+     "prova": "https://vivaxtv.com.br/arena-sertaneja/"
+    },
+    {
+     "titulo": "Vivax Notícias",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "19:00",
+     "fim": null,
+     "resumo": "Um panorama completo das notícias que impactam o dia a dia da população. Com apuração rigorosa, o programa traz informação confiável e os fatos mais relevantes da atualidade.",
+     "prova": "https://vivaxtv.com.br/vivax-noticias/"
+    },
+    {
+     "titulo": "Sabor em foco",
+     "dias": [
+      2,
+      3
+     ],
+     "inicio": "14:00",
+     "fim": null,
+     "resumo": "Mais do que receitas, um encontro com a gastronomia afetiva. O programa apresenta pratos fáceis de preparar, entrevistas com convidados especiais e dicas que tornam a cozinha um espaço de afeto, criatividade e prazer.",
+     "prova": "https://vivaxtv.com.br/sabor-em-foco/"
+    },
+    {
+     "titulo": "Jornal do Boris",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "11:50",
+     "fim": null,
+     "resumo": "Um panorama direto, crítico e independente dos principais fatos do dia. Com décadas de experiência no jornalismo, Boris Casoy apresenta análises precisas e comentários sobre os temas que movimentam o país, sempre com clareza, responsabilidade e compromisso com a verdade.",
+     "prova": "https://vivaxtv.com.br/jornal-do-boris/"
+    },
+    {
+     "titulo": "Backstage",
+     "dias": [
+      5
+     ],
+     "inicio": "22:00",
+     "fim": null,
+     "resumo": "Muito além do palco, o Backstage revela o que acontece por trás dos grandes eventos culturais de São Paulo. Com acesso exclusivo, o programa acompanha bastidores, entrevistas com artistas e organizadores, além de mostrar toda a movimentação que faz o espetáculo acontecer.",
+     "prova": "https://vivaxtv.com.br/backstage/"
+    },
+    {
+     "titulo": "Semana Pop",
+     "dias": [
+      3
+     ],
+     "inicio": "20:00",
+     "fim": null,
+     "resumo": "Tudo o que bomba na cultura pop em um só lugar. Com linguagem leve, visual marcante e ritmo dinâmico, o programa traz curiosidades, entrevistas e reviews sobre filmes, séries, animes, HQs, games, música e muito mais. Um mergulho divertido no universo geek e nas tendências da semana.",
+     "prova": "https://vivaxtv.com.br/semana-pop/"
+    },
+    {
+     "titulo": "Semana Pop",
+     "dias": [
+      5
+     ],
+     "inicio": "17:00",
+     "fim": null,
+     "resumo": "Tudo o que bomba na cultura pop em um só lugar. Com linguagem leve, visual marcante e ritmo dinâmico, o programa traz curiosidades, entrevistas e reviews sobre filmes, séries, animes, HQs, games, música e muito mais. Um mergulho divertido no universo geek e nas tendências da semana.",
+     "prova": "https://vivaxtv.com.br/semana-pop/"
+    },
+    {
+     "titulo": "Revista rural",
+     "dias": [
+      0
+     ],
+     "inicio": "16:30",
+     "fim": null,
+     "resumo": "Um programa informativo voltado ao universo do campo. Com conteúdos sobre o cotidiano rural, produção, cultura e curiosidades do interior, a programação traz notícias que ajudam a entender melhor a vida fora dos grandes centros.",
+     "prova": "https://vivaxtv.com.br/revista-rural/"
+    },
+    {
+     "titulo": "Revista rural",
+     "dias": [
+      6
+     ],
+     "inicio": "08:00",
+     "fim": null,
+     "resumo": "Um programa informativo voltado ao universo do campo. Com conteúdos sobre o cotidiano rural, produção, cultura e curiosidades do interior, a programação traz notícias que ajudam a entender melhor a vida fora dos grandes centros.",
+     "prova": "https://vivaxtv.com.br/revista-rural/"
+    },
+    {
+     "titulo": "Bem melhor",
+     "dias": [
+      3
+     ],
+     "inicio": "20:30",
+     "fim": null,
+     "resumo": "Viajar, experimentar sabores e ouvir boas histórias. O programa é um convite a aproveitar o melhor da vida com dicas de destinos, entrevistas e sugestões gastronômicas que despertam a vontade de viver novas experiências.",
+     "prova": "https://vivaxtv.com.br/bem-melhor/"
+    },
+    {
+     "titulo": "Bem melhor",
+     "dias": [
+      5
+     ],
+     "inicio": "18:30",
+     "fim": null,
+     "resumo": "Viajar, experimentar sabores e ouvir boas histórias. O programa é um convite a aproveitar o melhor da vida com dicas de destinos, entrevistas e sugestões gastronômicas que despertam a vontade de viver novas experiências.",
+     "prova": "https://vivaxtv.com.br/bem-melhor/"
+    },
+    {
+     "titulo": "Pais & Filhos",
+     "dias": [
+      0
+     ],
+     "inicio": "17:00",
+     "fim": null,
+     "resumo": "Um espaço de escuta, acolhimento e troca sobre os desafios da criação nos tempos atuais. Especialistas, mães e pais compartilham vivências reais sobre educação, saúde emocional, vínculos familiares e muito mais em conversas que informam e acolhem.",
+     "prova": "https://vivaxtv.com.br/pais-filhos/"
+    },
+    {
+     "titulo": "Pais & Filhos",
+     "dias": [
+      4
+     ],
+     "inicio": "21:00",
+     "fim": null,
+     "resumo": "Um espaço de escuta, acolhimento e troca sobre os desafios da criação nos tempos atuais. Especialistas, mães e pais compartilham vivências reais sobre educação, saúde emocional, vínculos familiares e muito mais em conversas que informam e acolhem.",
+     "prova": "https://vivaxtv.com.br/pais-filhos/"
+    },
+    {
+     "titulo": "Vai com garra",
+     "dias": [
+      2
+     ],
+     "inicio": "21:00",
+     "fim": null,
+     "resumo": "Transformações que inspiram. O programa destaca histórias de superação, mudança de vida e força de vontade, com entrevistas e relatos que mostram como é possível recomeçar com coragem e determinação.",
+     "prova": "https://vivaxtv.com.br/vai-com-garra/"
+    },
+    {
+     "titulo": "Vai com garra",
+     "dias": [
+      6
+     ],
+     "inicio": "22:00",
+     "fim": null,
+     "resumo": "Transformações que inspiram. O programa destaca histórias de superação, mudança de vida e força de vontade, com entrevistas e relatos que mostram como é possível recomeçar com coragem e determinação.",
+     "prova": "https://vivaxtv.com.br/vai-com-garra/"
+    },
+    {
+     "titulo": "Todo santo dia",
+     "dias": [
+      3
+     ],
+     "inicio": "21:00",
+     "fim": null,
+     "resumo": "Reflexões cotidianas para inspirar novos começos. O programa fala sobre mudanças de vida, propósito e motivação, com mensagens que fortalecem a fé e alimentam o espírito em qualquer momento do dia.",
+     "prova": "https://vivaxtv.com.br/todo-santo-dia/"
+    },
+    {
+     "titulo": "Todo santo dia",
+     "dias": [
+      6
+     ],
+     "inicio": "23:30",
+     "fim": null,
+     "resumo": "Reflexões cotidianas para inspirar novos começos. O programa fala sobre mudanças de vida, propósito e motivação, com mensagens que fortalecem a fé e alimentam o espírito em qualquer momento do dia.",
+     "prova": "https://vivaxtv.com.br/todo-santo-dia/"
+    },
+    {
+     "titulo": "Igreja Betel",
+     "dias": [
+      6
+     ],
+     "inicio": "18:00",
+     "fim": null,
+     "resumo": "Transmissão de culto da Igreja Batista Betel, que compartilha mensagens de fé, ensino bíblico, oração e comunhão. Em cada encontro, a Palavra de Deus é proclamada com clareza e amor, fortalecendo a caminhada cristã e anunciando a esperança do evangelho.",
+     "prova": "https://vivaxtv.com.br/igreja-betel/"
+    },
+    {
+     "titulo": "Evidências",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "19:00",
+     "fim": null,
+     "resumo": "Uma jornada emocionante por fatos, histórias e descobertas. Rodrigo Silva conduz uma investigação sobre as evidências históricas e arqueológicas da Bíblia, enquanto Laura Silva compartilha curiosidades culturais do cenário dessas narrativas. Um programa que une fé, ciência e reflexão.",
+     "prova": "https://vivaxtv.com.br/evidencias/"
+    },
+    {
+     "titulo": "Resenha Jurídica",
+     "dias": [
+      3
+     ],
+     "inicio": "19:00",
+     "fim": null,
+     "resumo": "Direito de um jeito simples e direto. O programa traduz leis, notícias e temas jurídicos que fazem parte do dia a dia. Uma resenha informativa que responde dúvidas, esclarece assuntos complexos e traz entrevistas com especialistas, mostrando que entender o Direito é, sim, um direito de todos.",
+     "prova": "https://vivaxtv.com.br/resenha-juridica/"
+    },
+    {
+     "titulo": "Resenha Jurídica",
+     "dias": [
+      6
+     ],
+     "inicio": "14:00",
+     "fim": null,
+     "resumo": "Direito de um jeito simples e direto. O programa traduz leis, notícias e temas jurídicos que fazem parte do dia a dia. Uma resenha informativa que responde dúvidas, esclarece assuntos complexos e traz entrevistas com especialistas, mostrando que entender o Direito é, sim, um direito de todos.",
+     "prova": "https://vivaxtv.com.br/resenha-juridica/"
+    },
+    {
+     "titulo": "Oração do terço",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "06:00",
+     "fim": null,
+     "resumo": "Um momento de pausa e recolhimento para fortalecer o espírito e o emocional. A tradicional oração do terço conduzida pelo padre Mário José é acompanhada de mensagens que acolhem, inspiram e renovam a espiritualidade no dia a dia.",
+     "prova": "https://vivaxtv.com.br/oracao-do-terco/"
+    },
+    {
+     "titulo": "Oração do terço",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "15:00",
+     "fim": null,
+     "resumo": "Um momento de pausa e recolhimento para fortalecer o espírito e o emocional. A tradicional oração do terço conduzida pelo padre Mário José é acompanhada de mensagens que acolhem, inspiram e renovam a espiritualidade no dia a dia.",
+     "prova": "https://vivaxtv.com.br/oracao-do-terco/"
+    },
+    {
+     "titulo": "Eai Maria",
+     "dias": [
+      5
+     ],
+     "inicio": "22:00",
+     "fim": null,
+     "resumo": "Culinária com humor, personalidade e identidade. Voltado para donas de casa, o programa une receitas práticas, dicas de cozinha e conversas espontâneas com uma dupla que entende bem do universo doméstico com leveza e autenticidade.",
+     "prova": "https://vivaxtv.com.br/eai-maria/"
+    },
+    {
+     "titulo": "Podvivax",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "00:00",
+     "fim": null,
+     "resumo": "Conversas que informam, inspiram e provocam reflexão. O PodVivax reúne episódios com convidados e especialistas para discutir temas relevantes da atualidade, sempre com uma abordagem acessível, dinâmica e plural. Um espaço de troca para quem busca conteúdo de qualidade, em áudio e vídeo.",
+     "prova": "https://vivaxtv.com.br/podvivax/"
+    },
+    {
+     "titulo": "Podvivax",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "18:00",
+     "fim": null,
+     "resumo": "Conversas que informam, inspiram e provocam reflexão. O PodVivax reúne episódios com convidados e especialistas para discutir temas relevantes da atualidade, sempre com uma abordagem acessível, dinâmica e plural. Um espaço de troca para quem busca conteúdo de qualidade, em áudio e vídeo.",
+     "prova": "https://vivaxtv.com.br/podvivax/"
+    },
+    {
+     "titulo": "Revisitando com Elias Jó",
+     "dias": [
+      5
+     ],
+     "inicio": "16:00",
+     "fim": null,
+     "resumo": "Um reencontro com os grandes nomes da música brasileira que marcaram época. A cada edição, o programa revive memórias afetivas, histórias de bastidores e performances inesquecíveis, aproximando gerações por meio de entrevistas com artistas consagrados.",
+     "prova": "https://vivaxtv.com.br/revisitando-com-elias-jo/"
+    },
+    {
+     "titulo": "Revisitando com Elias Jó",
+     "dias": [
+      6
+     ],
+     "inicio": "14:00",
+     "fim": null,
+     "resumo": "Um reencontro com os grandes nomes da música brasileira que marcaram época. A cada edição, o programa revive memórias afetivas, histórias de bastidores e performances inesquecíveis, aproximando gerações por meio de entrevistas com artistas consagrados.",
+     "prova": "https://vivaxtv.com.br/revisitando-com-elias-jo/"
+    },
+    {
+     "titulo": "Nas asas da Vivax",
+     "dias": [
+      5
+     ],
+     "inicio": "20:00",
+     "fim": null,
+     "resumo": "Entrevistas que tocam, motivam e provocam novos olhares. O programa oferece conversas sinceras com pessoas que compartilham experiências marcantes e trajetórias que despertam empatia, força e inspiração.",
+     "prova": "https://vivaxtv.com.br/nas-asas-da-vivax/"
+    },
+    {
+     "titulo": "Josi pra você",
+     "dias": [
+      0,
+      1,
+      5
+     ],
+     "inicio": "14:00",
+     "fim": null,
+     "resumo": "Misturando sabor, conversa e boas histórias, o programa combina culinária com entrevistas descontraídas. Josi recebe convidados especiais para compartilhar receitas práticas e momentos de troca, criando uma atmosfera acolhedora e saborosa para o público.",
+     "prova": "https://vivaxtv.com.br/josi-pra-voce/"
+    },
+    {
+     "titulo": "Movimente-se mais",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "08:00",
+     "fim": null,
+     "resumo": "Corpo em movimento, mente ativa e bem-estar em dia! O programa propõe rotinas de treinos diários, inclusive com adaptações para diferentes perfis e idades, e traz conteúdos sobre saúde física, motivação e qualidade de vida para quem busca mais disposição no dia a dia.",
+     "prova": "https://vivaxtv.com.br/movimente-se-mais/"
+    },
+    {
+     "titulo": "Movimente-se mais",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "16:00",
+     "fim": null,
+     "resumo": "Corpo em movimento, mente ativa e bem-estar em dia! O programa propõe rotinas de treinos diários, inclusive com adaptações para diferentes perfis e idades, e traz conteúdos sobre saúde física, motivação e qualidade de vida para quem busca mais disposição no dia a dia.",
+     "prova": "https://vivaxtv.com.br/movimente-se-mais/"
+    },
+    {
+     "titulo": "Santa Missa",
+     "dias": [
+      6
+     ],
+     "inicio": "10:00",
+     "fim": null,
+     "resumo": "Transmissão da Santa Missa diretamente da Paróquia São José, no Jardim Europa, em São Paulo. Um convite à renovação da fé e à vivência da espiritualidade por meio da oração, da escuta da palavra e da comunhão com a comunidade.",
+     "prova": "https://vivaxtv.com.br/santa-missa/"
+    },
+    {
+     "titulo": "RR News",
+     "dias": [
+      2
+     ],
+     "inicio": "20:00",
+     "fim": null,
+     "resumo": "Informação de qualidade para quem vive e acompanha o campo. O RR News traz notícias, reportagens e entrevistas sobre produção agrícola, pecuária, tecnologia no agro e iniciativas que impactam o setor. Um jornal direto, atual e conectado às principais tendências do agronegócio.",
+     "prova": "https://vivaxtv.com.br/rr-news/"
+    },
+    {
+     "titulo": "RR News",
+     "dias": [
+      6
+     ],
+     "inicio": "17:00",
+     "fim": null,
+     "resumo": "Informação de qualidade para quem vive e acompanha o campo. O RR News traz notícias, reportagens e entrevistas sobre produção agrícola, pecuária, tecnologia no agro e iniciativas que impactam o setor. Um jornal direto, atual e conectado às principais tendências do agronegócio.",
+     "prova": "https://vivaxtv.com.br/rr-news/"
+    },
+    {
+     "titulo": "Bar Brahma",
+     "dias": [
+      2,
+      3
+     ],
+     "inicio": "22:00",
+     "fim": null,
+     "resumo": "Direto do bar mais tradicional de São Paulo, o programa leva ao público os shows que embalam a casa. Uma celebração da música ao vivo, com performances marcantes e muita emoção na voz de grandes artistas brasileiros.",
+     "prova": "https://vivaxtv.com.br/bar-brahma/"
+    },
+    {
+     "titulo": "Experiência de Deus",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "inicio": "10:00",
+     "fim": null,
+     "resumo": "Um espaço sagrado de encontro interior. Conduzido pelo padre Reginaldo Manzotti, o programa reúne orações, reflexões e leituras da palavra de Deus, promovendo conexão espiritual, fortalecimento emocional e renovação da fé.",
+     "prova": "https://vivaxtv.com.br/experiencia-de-deus/"
+    }
+   ]
+  },
+  "soul-54": {
+   "nome": "Assim é Portugal",
+   "fuso": "America/Sao_Paulo",
+   "fonte": "https://assimeportugal.com/",
+   "programas": [
+    {
+     "titulo": "Assim é Portugal",
+     "dias": [
+      6
+     ],
+     "inicio": "14:00",
+     "fim": "15:00",
+     "resumo": "Destinos conhecidos e desconhecidos de Portugal, música e eventos no Brasil e em Portugal. Apresentação de José Carlos Pereira.",
+     "prova": "https://assimeportugal.com/"
+    },
+    {
+     "titulo": "Assim é Portugal",
+     "dias": [
+      0
+     ],
+     "inicio": "22:00",
+     "fim": "23:00",
+     "resumo": "Destinos conhecidos e desconhecidos de Portugal, música e eventos no Brasil e em Portugal. Apresentação de José Carlos Pereira. Reprise.",
+     "prova": "https://assimeportugal.com/"
+    },
+    {
+     "titulo": "Assim é Portugal",
+     "dias": [
+      3
+     ],
+     "inicio": "17:00",
+     "fim": "18:00",
+     "resumo": "Destinos conhecidos e desconhecidos de Portugal, música e eventos no Brasil e em Portugal. Apresentação de José Carlos Pereira. Reprise.",
+     "prova": "https://assimeportugal.com/"
+    }
+   ],
+   "preenchimento": {
+    "titulo": "🎵🎶 A melhor música de Portugal 🎶🎵",
+    "bloco_horas": 1,
+    "nota": "Preenchimento das horas sem programa provado por decisão do utilizador a 2026-12-20."
+   }
+  },
+  "soul-129": {
+   "nome": "Tv Life America",
+   "fuso": "America/Sao_Paulo",
+   "fonte": "https://tvlifeamerica.com/programas/",
+   "programas": [
+    {
+     "titulo": "Felicidade Empreendedora",
+     "dias": [
+      0
+     ],
+     "inicio": "21:30",
+     "fim": null,
+     "resumo": "Entrevistas sobre empreendedorismo, lucro e liberdade, com Marcos Alexandre.",
+     "prova": "https://www.youtube.com/watch?v=PObnw0iHh9Q"
+    },
+    {
+     "titulo": "É Sobre Comportamento",
+     "dias": [
+      3
+     ],
+     "inicio": "15:40",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/DgfUpl4xswE/"
+    },
+    {
+     "titulo": "Revista Rural",
+     "dias": [
+      5
+     ],
+     "inicio": "08:30",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/Dg0mXhiBz3t/"
+    },
+    {
+     "titulo": "Família Zoreia",
+     "dias": [
+      5
+     ],
+     "inicio": "09:00",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/Dgi1_szBJFJ/"
+    },
+    {
+     "titulo": "É Sobre Comportamento",
+     "dias": [
+      5
+     ],
+     "inicio": "09:30",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/Dg0aXobhqXd/"
+    },
+    {
+     "titulo": "Life Business",
+     "dias": [
+      5
+     ],
+     "inicio": "10:35",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/DhGEjTEROkF/"
+    },
+    {
+     "titulo": "Felicidade Empreendedora",
+     "dias": [
+      5
+     ],
+     "inicio": "11:00",
+     "fim": null,
+     "resumo": "Entrevistas sobre empreendedorismo, lucro e liberdade, com Marcos Alexandre.",
+     "prova": "https://www.instagram.com/reel/Dg0iayGNJ-9/"
+    },
+    {
+     "titulo": "Direção Retrô",
+     "dias": [
+      5
+     ],
+     "inicio": "13:00",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/DgSJu7UhrfS/"
+    },
+    {
+     "titulo": "Escolinha na TV",
+     "dias": [
+      5
+     ],
+     "inicio": "13:30",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/Dg2jOd-Rrh6/"
+    },
+    {
+     "titulo": "Bem Melhor",
+     "dias": [
+      5
+     ],
+     "inicio": "14:00",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/DgidXeIhVlN/"
+    },
+    {
+     "titulo": "Giro da Gastronomia com Raquel Auzier",
+     "dias": [
+      5
+     ],
+     "inicio": "15:00",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/DhGsBBQBIOX/"
+    },
+    {
+     "titulo": "A História da Foto",
+     "dias": [
+      5
+     ],
+     "inicio": "16:00",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/Dg07i5aBoh3/"
+    },
+    {
+     "titulo": "Studio Fly",
+     "dias": [
+      5
+     ],
+     "inicio": "16:22",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/DhGwlEbBTZp/"
+    },
+    {
+     "titulo": "Frequência Aberta",
+     "dias": [
+      5
+     ],
+     "inicio": "18:45",
+     "fim": null,
+     "resumo": "Notícias, entrevistas e conversas sobre política, saúde, esporte e entretenimento, com Walter Junior.",
+     "prova": "https://linhaaberta.com/walter-junior-estreia-o-frequencia-aberta-na-tv-life-america/"
+    },
+    {
+     "titulo": "HuB360",
+     "dias": [
+      5
+     ],
+     "inicio": "18:55",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/Dg2QUI1BsKa/"
+    },
+    {
+     "titulo": "Encontro no Getsêmani",
+     "dias": [
+      6
+     ],
+     "inicio": "08:00",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/DekjBagh558/"
+    },
+    {
+     "titulo": "Congresso da Família",
+     "dias": [
+      6
+     ],
+     "inicio": "22:15",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.instagram.com/reel/Dej63FqPI5J/"
+    },
+    {
+     "titulo": "Felicidade Empreendedora",
+     "dias": [
+      6
+     ],
+     "inicio": "23:15",
+     "fim": null,
+     "resumo": "Entrevistas sobre empreendedorismo, lucro e liberdade, com Marcos Alexandre.",
+     "prova": "https://www.youtube.com/watch?v=PObnw0iHh9Q"
+    }
+   ]
+  },
+  "soul-226": {
+   "nome": "TV Difusão",
+   "fuso": "America/Sao_Paulo",
+   "fonte": "https://tvdifusao.com.br/programas.php",
+   "programas": [
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "00:00",
+     "fim": "01:00",
+     "resumo": "Sessão de filmes",
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      5,
+      6
+     ],
+     "inicio": "00:00",
+     "fim": "01:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "01:00",
+     "fim": "02:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "02:00",
+     "fim": "03:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "03:00",
+     "fim": "04:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "04:00",
+     "fim": "05:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "05:00",
+     "fim": "06:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "06:00",
+     "fim": "07:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "07:00",
+     "fim": "08:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "08:00",
+     "fim": "09:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "09:00",
+     "fim": "10:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "10:00",
+     "fim": "11:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "11:00",
+     "fim": "12:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "12:00",
+     "fim": "13:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "13:00",
+     "fim": "14:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "14:00",
+     "fim": "15:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "15:00",
+     "fim": "16:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "16:00",
+     "fim": "17:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "17:00",
+     "fim": "18:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "18:00",
+     "fim": "19:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "19:00",
+     "fim": "20:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "20:00",
+     "fim": "21:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "21:00",
+     "fim": "22:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "22:00",
+     "fim": "23:00",
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    },
+    {
+     "titulo": "CINE DIFUSÃO",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "inicio": "23:00",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://tvdifusao.com.br/programas.php"
+    }
+   ]
+  },
+  "soul-215": {
+   "nome": "40 gtv",
+   "fuso": "America/Sao_Paulo",
+   "fonte": "https://www.40gtv.com.br/",
+   "programas": [
+    {
+     "titulo": "Cadê o Síndico Podcast",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "22:30",
+     "fim": null,
+     "resumo": "Entrevistas, especialistas, informações e discussões sobre o universo condominial.",
+     "prova": "https://www.cadeosindico.com.br/artigo-inter/podcast/cade-o-sindico-amplia-presenca-na-tv-e-consolida-atuacao-multicanal-"
+    },
+    {
+     "titulo": "Cadê o Síndico Podcast",
+     "dias": [
+      6
+     ],
+     "inicio": "10:00",
+     "fim": null,
+     "resumo": "Entrevistas, especialistas, informações e discussões sobre o universo condominial.",
+     "prova": "https://www.cadeosindico.com.br/artigo-inter/podcast/cade-o-sindico-amplia-presenca-na-tv-e-consolida-atuacao-multicanal-"
+    },
+    {
+     "titulo": "Programa Giro da Gastronomia com Raquel Auzier",
+     "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "inicio": "21:16",
+     "fim": null,
+     "resumo": "Mais uma grande novidade para você que ama boa comida e histórias que inspiram!",
+     "prova": "https://www.instagram.com/p/Daypr-ooPcL/"
+    }
+   ]
+  },
+  "soul-290": {
+   "nome": "Kanuca TV Brasil",
+   "fuso": "Africa/Luanda",
+   "fonte": "https://www.facebook.com/kanucatv/posts/pfbid028FTpHC6zpKb8oA5nQiRyNnqVFCSVxwqvibDp6yyh6WwM4Q4sZqFU6iPQsbdspvsMl",
+   "programas": [
+    {
+     "titulo": "Superbook",
+     "dias": [
+      5
+     ],
+     "inicio": "10:00",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.facebook.com/kanucatv/posts/pfbid028FTpHC6zpKb8oA5nQiRyNnqVFCSVxwqvibDp6yyh6WwM4Q4sZqFU6iPQsbdspvsMl"
+    },
+    {
+     "titulo": "Cultivar Faz Bem",
+     "dias": [
+      5
+     ],
+     "inicio": "10:30",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.facebook.com/kanucatv/posts/pfbid028FTpHC6zpKb8oA5nQiRyNnqVFCSVxwqvibDp6yyh6WwM4Q4sZqFU6iPQsbdspvsMl"
+    },
+    {
+     "titulo": "Palavras Que Rimam",
+     "dias": [
+      5
+     ],
+     "inicio": "11:00",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.facebook.com/kanucatv/posts/pfbid028FTpHC6zpKb8oA5nQiRyNnqVFCSVxwqvibDp6yyh6WwM4Q4sZqFU6iPQsbdspvsMl"
+    },
+    {
+     "titulo": "Contas Na Kanuca",
+     "dias": [
+      5
+     ],
+     "inicio": "11:30",
+     "fim": null,
+     "resumo": null,
+     "prova": "https://www.facebook.com/kanucatv/posts/pfbid028FTpHC6zpKb8oA5nQiRyNnqVFCSVxwqvibDp6yyh6WwM4Q4sZqFU6iPQsbdspvsMl"
+    }
+   ]
+  },
+  "soul-332": {
+   "nome": "TV Judaica",
+   "fuso": "America/Sao_Paulo",
+   "fonte": "https://tvjudaica.com/",
+   "programas": []
+  }
+ }
+}
